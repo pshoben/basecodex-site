@@ -16,7 +16,7 @@
         "width": 1080,
         "height": 2348,
         "seconds": 36.3,
-        "bytes": 17354004
+        "bytes": 17403088
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-tune-your-ear",
       "weight": 1
@@ -31,7 +31,7 @@
         "width": 2048,
         "height": 1536,
         "seconds": 36.3,
-        "bytes": 21300257
+        "bytes": 21286919
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-tune-your-ear-ipad",
       "weight": 1
@@ -46,7 +46,7 @@
         "width": 1080,
         "height": 2348,
         "seconds": 34.3,
-        "bytes": 16212193
+        "bytes": 16230652
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-remember-more",
       "weight": 1
@@ -61,7 +61,7 @@
         "width": 2048,
         "height": 1536,
         "seconds": 34.3,
-        "bytes": 19968281
+        "bytes": 19978344
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-remember-more-ipad",
       "weight": 1
@@ -76,7 +76,7 @@
         "width": 1080,
         "height": 2348,
         "seconds": 39.2,
-        "bytes": 18944175
+        "bytes": 19035905
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-gcse-french",
       "weight": 1
@@ -91,7 +91,7 @@
         "width": 2048,
         "height": 1536,
         "seconds": 39.2,
-        "bytes": 23366188
+        "bytes": 23374220
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-gcse-french-ipad",
       "weight": 1
@@ -127,5 +127,5 @@
       "weight": 1
     }
   ],
-  "version": "8c75e8120649"
+  "version": "d27c2d544b7b"
 }

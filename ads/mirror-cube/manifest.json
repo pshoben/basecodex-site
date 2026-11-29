@@ -16,7 +16,7 @@
         "width": 1080,
         "height": 2348,
         "seconds": 36.3,
-        "bytes": 17354004
+        "bytes": 17403088
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-tune-your-ear",
       "weight": 1
@@ -31,7 +31,7 @@
         "width": 1080,
         "height": 2348,
         "seconds": 34.3,
-        "bytes": 16212193
+        "bytes": 16230652
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-remember-more",
       "weight": 1
@@ -46,7 +46,7 @@
         "width": 1080,
         "height": 2348,
         "seconds": 39.2,
-        "bytes": 18944175
+        "bytes": 19035905
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-gcse-french",
       "weight": 1
@@ -67,5 +67,5 @@
       "weight": 1
     }
   ],
-  "version": "3f53ddfa8938"
+  "version": "bb97b6ff2d87"
 }
