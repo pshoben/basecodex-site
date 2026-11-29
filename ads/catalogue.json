@@ -122,6 +122,10 @@
         {
           "ad": "podyglot-gcse-french",
           "weight": 1
+        },
+        {
+          "ad": "podyglot-14-days",
+          "weight": 1
         }
       ]
     },
@@ -141,6 +145,10 @@
         },
         {
           "ad": "podyglot-gcse-french",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-14-days",
           "weight": 1
         }
       ]
