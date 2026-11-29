@@ -15,8 +15,8 @@
         "device": "iphone",
         "width": 1080,
         "height": 2348,
-        "seconds": 36.3,
-        "bytes": 17403088
+        "seconds": 39.3,
+        "bytes": 19213287
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-tune-your-ear",
       "weight": 1
@@ -30,8 +30,8 @@
         "device": "ipad",
         "width": 2048,
         "height": 1536,
-        "seconds": 36.3,
-        "bytes": 21286919
+        "seconds": 39.3,
+        "bytes": 23399053
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-tune-your-ear-ipad",
       "weight": 1
@@ -45,8 +45,8 @@
         "device": "iphone",
         "width": 1080,
         "height": 2348,
-        "seconds": 34.3,
-        "bytes": 16230652
+        "seconds": 37.3,
+        "bytes": 17892690
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-remember-more",
       "weight": 1
@@ -60,8 +60,8 @@
         "device": "ipad",
         "width": 2048,
         "height": 1536,
-        "seconds": 34.3,
-        "bytes": 19978344
+        "seconds": 37.3,
+        "bytes": 22078319
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-remember-more-ipad",
       "weight": 1
@@ -75,8 +75,8 @@
         "device": "iphone",
         "width": 1080,
         "height": 2348,
-        "seconds": 39.2,
-        "bytes": 19035905
+        "seconds": 42.2,
+        "bytes": 20529184
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-gcse-french",
       "weight": 1
@@ -90,8 +90,8 @@
         "device": "ipad",
         "width": 2048,
         "height": 1536,
-        "seconds": 39.2,
-        "bytes": 23374220
+        "seconds": 42.2,
+        "bytes": 25084498
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-gcse-french-ipad",
       "weight": 1
@@ -105,8 +105,8 @@
         "device": "iphone",
         "width": 1080,
         "height": 2348,
-        "seconds": 19.5,
-        "bytes": 11417596
+        "seconds": 22.1,
+        "bytes": 11900149
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-14-days",
       "weight": 1
@@ -127,5 +127,5 @@
       "weight": 1
     }
   ],
-  "version": "d27c2d544b7b"
+  "version": "2079c85dc22e"
 }
