@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "app": {
+    "id": "advert-viewer",
+    "name": "Advert Viewer",
+    "bundleId": "com.basecodex.AdvertViewer"
+  },
+  "ads": [
+    {
+      "id": "podyglot-tune-your-ear",
+      "product": "Podyglot",
+      "title": "Understand spoken French: tune your ear",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 36.3,
+        "bytes": 17354004
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-tune-your-ear",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-tune-your-ear-ipad",
+      "product": "Podyglot",
+      "title": "Understand spoken French: tune your ear (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-ipad.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 36.3,
+        "bytes": 21300257
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-tune-your-ear-ipad",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-remember-more",
+      "product": "Podyglot",
+      "title": "Remember more, learn faster: spaced repetition",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-remember-more-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 34.3,
+        "bytes": 16212193
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-remember-more",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-remember-more-ipad",
+      "product": "Podyglot",
+      "title": "Remember more, learn faster: spaced repetition (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-remember-more-ipad.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 34.3,
+        "bytes": 19968281
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-remember-more-ipad",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-gcse-french",
+      "product": "Podyglot",
+      "title": "GCSE French: mock exams and listening",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-gcse-french-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 39.2,
+        "bytes": 18944175
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-gcse-french",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-gcse-french-ipad",
+      "product": "Podyglot",
+      "title": "GCSE French: mock exams and listening (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-gcse-french-ipad.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 39.2,
+        "bytes": 23366188
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-gcse-french-ipad",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-14-days",
+      "product": "Podyglot",
+      "title": "14 days free for all your household",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-14-days-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 19.5,
+        "bytes": 11417596
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-14-days",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-44-days",
+      "product": "Podyglot",
+      "title": "44 days free for all your household (retired: needs a passes code)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-44-days-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 19.5,
+        "bytes": 10482660
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-44-days",
+      "weight": 1
+    }
+  ],
+  "version": "8c75e8120649"
+}

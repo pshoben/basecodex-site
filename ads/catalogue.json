@@ -152,6 +152,46 @@
           "weight": 1
         }
       ]
+    },
+    {
+      "id": "advert-viewer",
+      "name": "Advert Viewer",
+      "bundleId": "com.basecodex.AdvertViewer",
+      "about": "The owner's viewer (Podyglot repo, wordprep/ads/AdvertViewer): every advert in the library, iPhone and iPad cuts, one button each, played by the games' own player.",
+      "ads": [
+        {
+          "ad": "podyglot-tune-your-ear",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-tune-your-ear-ipad",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-remember-more",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-remember-more-ipad",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-gcse-french",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-gcse-french-ipad",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-14-days",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-44-days",
+          "weight": 1
+        }
+      ]
     }
   ]
 }
