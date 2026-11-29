@@ -1,3 +1,15 @@
 # basecodex.com
 
-The BaseCodex website. Static, served by GitHub Pages.
+The BaseCodex website. Static, served by GitHub Pages. No cookies, no
+analytics, no third-party requests: every script, picture and video is
+served from this repository.
+
+- `index.html`: the home page, a grid of the apps (one for now: Podyglot).
+- `podyglot/index.html`: the Podyglot product page. The launch splash
+  (`splash.mp4`) plays behind everything; the App Store badge
+  (`app-store-badge.svg`, Apple's own artwork) is locked in the top bar; each
+  feature plays a recording from the app (`podyglot/media/*.mp4`) in a phone
+  frame as it scrolls into view.
+- The recordings come from the app repository's
+  `PodyglotUITests/WebsiteShotTests.swift` (`test_3_stepAndRecord`,
+  `test_5_recordEarTraining`), recorded with `xcrun simctl io recordVideo`.
