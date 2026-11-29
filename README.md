@@ -9,7 +9,10 @@ served from this repository.
   (`splash.mp4`) plays behind everything; the App Store badge
   (`app-store-badge.svg`, Apple's own artwork) is locked in the top bar; each
   feature plays a recording from the app (`podyglot/media/*.mp4`) in a phone
-  frame as it scrolls into view.
+  frame as it scrolls into view. A tour scrolls itself from piece to piece,
+  saying each one's spiel (Serena Premium, rendered on an iPhone:
+  `podyglot/voice/*.m4a`, shown as a caption until the visitor taps for
+  sound), and loops back to the top for ever.
 - The recordings come from the app repository's
   `PodyglotUITests/WebsiteShotTests.swift` (`test_3_stepAndRecord`,
   `test_5_recordEarTraining`), recorded with `xcrun simctl io recordVideo`.

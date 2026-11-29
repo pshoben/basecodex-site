@@ -40,7 +40,9 @@
   a { color: inherit; }
 
   /* ---------- the splash, behind everything ---------- */
-  .backdrop { position: fixed; inset: 0; z-index: 0; overflow: hidden; background: #050b1c; }
+  /* UNDER THE BAR, NOT BEHIND IT (owner, 29 Nov 2026: the word LEARN was
+     clipped by the bar on a phone) */
+  .backdrop { position: fixed; left: 0; right: 0; bottom: 0; top: calc(var(--bar-h) + env(safe-area-inset-top)); z-index: 0; overflow: hidden; background: #050b1c; }
   .backdrop video, .backdrop img { position: absolute; display: block; }
   /* a blurred, enlarged copy fills a window of any shape */
   .backdrop .wash {
@@ -61,7 +63,7 @@
     transition: background .2s linear;
   }
   @media (max-aspect-ratio: 720/1290) {
-    .backdrop .crisp { width: 100%; height: 100%; object-fit: cover; left: 0; transform: none; box-shadow: none; }
+    .backdrop .crisp { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; left: 0; transform: none; box-shadow: none; }
   }
 
   /* ---------- the bar, locked at the top ---------- */
@@ -165,7 +167,7 @@
   }
   .phone video, .phone img.poster {
     display: block; width: 100%; height: 100%; object-fit: cover;
-    border-radius: 12.4% / 5.7%; background: #e9f1f7;
+    border-radius: 12.4% / 5.7%; background: #0a1630 var(--poster) center / cover no-repeat;
   }
   .glow {
     position: absolute; inset: 10% -12%; z-index: -1; border-radius: 50%;
@@ -257,13 +259,23 @@
     .tag { font-size: 12px; }
     .tag.t1 { left: -2%; } .tag.t2 { right: -2%; }
     .copy > p { font-size: 17px; }
+    /* the opening card clear of the splash's words, the tour's controls
+       below it */
+    .hero { padding-bottom: 96px; }
+    .hero .card { padding: 20px 18px 20px; border-radius: 24px; }
+    h1 { font-size: 30px; }
+    .lede { font-size: 15.5px; margin-bottom: 16px; }
+    .cta .store img { height: 46px; }
+    .scroll-cue { display: none; }
+    /* a phone frame that fits above the caption */
+    .phone { width: min(66vw, 300px, calc((100svh - 250px) * 540 / 1174)); }
   }
   /* ---------- an iPad, or a narrow window ---------- */
   @media (min-width: 700px) {
     .row { grid-template-columns: 1.05fr .95fr; gap: 56px; }
     .feature.flip .copy { order: 2; }
     .feature.flip .stage { order: 1; }
-    .phone { width: min(36vw, 310px); }
+    .phone { width: min(36vw, 310px, calc((100vh - 300px) * 540 / 1174)); }
     .store img { height: 48px; }
   }
   /* ---------- a laptop or a desktop ---------- */
@@ -271,17 +283,56 @@
     :root { --bar-h: 76px; }
     .store img { height: 56px; }
     .brand img { width: 44px; height: 44px; border-radius: 10px; }
-    .feature { padding: 130px 40px; min-height: 92vh; display: flex; align-items: center; }
+    .feature { padding: 110px 40px 190px; min-height: 92vh; display: flex; align-items: center; }
     .row { width: 100%; grid-template-columns: 1.1fr .9fr; gap: 90px; }
-    .phone { width: 330px; }
+    .phone { width: min(330px, calc((100vh - 330px) * 540 / 1174)); }
     .hero .card { padding: 36px 40px 32px; }
   }
   @media (min-width: 1100px) and (hover: hover) {
     .stage:hover .phone { --ry: 0deg !important; --rx: 0deg !important; }
   }
 
+  .loop-wrap { position: relative; z-index: 1; }
+  .loop-wrap .hero { pointer-events: none; }
+  .tour {
+    position: fixed; z-index: 30; left: 50%; transform: translateX(-50%);
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    width: min(94vw, 620px);
+    display: flex; flex-direction: column; align-items: center; gap: 10px;
+    pointer-events: none;
+  }
+  .caption {
+    margin: 0; padding: 12px 18px; border-radius: 18px;
+    background: rgba(4,7,15,.78); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border: 1px solid var(--rule); color: #eef2f9; font-size: 16px; line-height: 1.45; text-align: center;
+    opacity: 0; transform: translateY(10px); transition: opacity .45s, transform .45s;
+  }
+  .caption.on { opacity: 1; transform: none; }
+  .controls { display: flex; gap: 10px; pointer-events: auto; }
+  .controls button {
+    display: inline-flex; align-items: center; gap: 8px;
+    font: 600 14px/1 inherit; font-family: inherit; color: var(--ink);
+    padding: 10px 16px; border-radius: 999px; cursor: pointer;
+    background: rgba(4,7,15,.78); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border: 1px solid var(--rule);
+    transition: background .25s, border-color .25s, transform .2s;
+  }
+  .controls button:hover { border-color: rgba(79,199,188,.6); }
+  .controls button:active { transform: scale(.96); }
+  .controls #sound[aria-pressed="false"] { border-color: rgba(79,199,188,.75); box-shadow: 0 0 0 0 rgba(79,199,188,.6); animation: beckon 2.2s ease-out infinite; }
+  @keyframes beckon { 0% { box-shadow: 0 0 0 0 rgba(79,199,188,.55); } 80%, 100% { box-shadow: 0 0 0 14px rgba(79,199,188,0); } }
+  .controls #sound[aria-pressed="true"] { background: rgba(15,139,130,.85); }
+  /* a laptop: one slim bar along the foot, the buttons at its end */
+  @media (min-width: 1100px) {
+    .tour { flex-direction: row; align-items: center; width: min(1100px, 92vw); gap: 12px; }
+    .caption { flex: 1; text-align: left; font-size: 15px; padding: 11px 18px; }
+    .controls { flex: none; }
+  }
+  @media (max-width: 699px) { .caption { font-size: 13.5px; line-height: 1.4; padding: 9px 13px; } .controls button { font-size: 13px; padding: 9px 13px; } }
+
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
+    .controls #sound { animation: none; }
     .reveal { opacity: 1; transform: none; filter: none; transition: none; }
     .scroll-cue i { animation: none; }
     .backdrop video { display: none; }
@@ -316,7 +367,7 @@
 
 <main>
 
-  <section class="hero">
+  <section class="hero" data-piece="hero">
     <div class="card reveal in">
       <p class="kicker">For iPhone and iPad</p>
       <h1>Understand French <em>as it is really spoken.</em></h1>
@@ -332,7 +383,7 @@
   </section>
 
   <!-- 1. LISTEN AND LEARN -->
-  <section class="feature" style="--accent: var(--teal)" id="listen">
+  <section class="feature" style="--accent: var(--teal)" id="listen" data-piece="listen">
     <div class="float" data-speed="-0.18" style="top:8%;left:-2%;font-size:min(18vw,220px)">j&rsquo;ai</div>
     <div class="float" data-speed="0.12" style="bottom:4%;right:-4%;font-size:min(14vw,170px)">j&rsquo;aurai</div>
     <div class="row">
@@ -349,7 +400,7 @@
       <div class="stage reveal d1">
         <div class="glow"></div>
         <div class="phone" data-tilt>
-          <video muted playsinline preload="none" poster="media/words.jpg" data-playlist="media/words.mp4 media/quiz.mp4"
+          <video muted playsinline preload="none" poster="media/words.jpg" style="--poster: url(media/words.jpg)" data-playlist="media/words.mp4 media/quiz.mp4"
                  aria-label="Podyglot's Listen and Learn: today's words appear as they are spoken, then a quiz asks what each one means"></video>
         </div>
         <div class="tag t1">J&rsquo;aurai neuf ans.</div>
@@ -359,7 +410,7 @@
   </section>
 
   <!-- 2. EAR TRAINING -->
-  <section class="feature flip" style="--accent: var(--orange)" id="ear">
+  <section class="feature flip" style="--accent: var(--orange)" id="ear" data-piece="ear">
     <div class="float" data-speed="0.16" style="top:6%;right:-2%;font-size:min(17vw,210px)">été</div>
     <div class="float" data-speed="-0.14" style="bottom:6%;left:-3%;font-size:min(17vw,210px)">est</div>
     <div class="row">
@@ -376,7 +427,7 @@
       <div class="stage reveal d1">
         <div class="glow"></div>
         <div class="phone" data-tilt>
-          <video muted playsinline loop preload="none" poster="media/ear.jpg" data-src="media/ear.mp4"
+          <video muted playsinline loop preload="none" poster="media/ear.jpg" style="--poster: url(media/ear.jpg)" data-src="media/ear.mp4"
                  aria-label="Podyglot's Ear Training: a sound falls between two lanes, été and est, and the learner chooses its side"></video>
         </div>
         <div class="tag t1">&eacute;t&eacute; &middot; est</div>
@@ -386,7 +437,7 @@
   </section>
 
   <!-- 3. SPACED REPETITION -->
-  <section class="feature" style="--accent: var(--blue)" id="memory">
+  <section class="feature" style="--accent: var(--blue)" id="memory" data-piece="memory">
     <div class="row">
       <div class="copy">
         <div class="label reveal">Spaced repetition</div>
@@ -422,7 +473,7 @@
   </section>
 
   <!-- 4. GCSE MODE -->
-  <section class="feature flip" style="--accent: var(--gold)" id="gcse">
+  <section class="feature flip" style="--accent: var(--gold)" id="gcse" data-piece="gcse">
     <div class="float" data-speed="-0.12" style="top:10%;right:-3%;font-size:min(13vw,160px)">GCSE</div>
     <div class="row">
       <div class="copy">
@@ -438,7 +489,7 @@
       <div class="stage reveal d1">
         <div class="glow"></div>
         <div class="phone" data-tilt>
-          <video muted playsinline loop preload="none" poster="media/papers.jpg" data-src="media/papers.mp4"
+          <video muted playsinline loop preload="none" poster="media/papers.jpg" style="--poster: url(media/papers.jpg)" data-src="media/papers.mp4"
                  aria-label="Podyglot's Mock Exams: the 2019 Foundation paper is chosen, its questions are stepped through, and the paper is started"></video>
         </div>
         <div class="tag t1">2019 Foundation &middot; 12 questions</div>
@@ -448,7 +499,7 @@
   </section>
 
   <!-- 5. BACKGROUND LISTEN -->
-  <section class="feature" style="--accent: #b69cff" id="background">
+  <section class="feature" style="--accent: #b69cff" id="background" data-piece="background">
     <div class="float" data-speed="0.14" style="top:8%;left:-3%;font-size:min(15vw,190px)">&agrave; l&rsquo;&eacute;coute</div>
     <div class="row">
       <div class="copy">
@@ -464,7 +515,7 @@
       <div class="stage reveal d1">
         <div class="glow"></div>
         <div class="phone" data-tilt>
-          <video muted playsinline loop preload="none" poster="media/background.jpg" data-src="media/background.mp4"
+          <video muted playsinline loop preload="none" poster="media/background.jpg" style="--poster: url(media/background.jpg)" data-src="media/background.mp4"
                  aria-label="Podyglot's Background Listen: today's sentences play in turn, each highlighted as it is spoken"></video>
         </div>
         <div class="tag t1">Screen off, still learning</div>
@@ -472,7 +523,7 @@
     </div>
   </section>
 
-  <section class="final">
+  <section class="final" data-piece="final">
     <img class="icon reveal" src="../podyglot.png" alt="Podyglot app icon: a cartoon face wearing headphones">
     <h2 class="reveal d1">Start listening today.</h2>
     <p class="reveal d2">Free to start, with a subscription for the full course. For iPhone and iPad.</p>
@@ -491,6 +542,32 @@
   <a href="https://pshoben.github.io/podyglot-support/">Support</a>
 </footer>
 
+<div class="loop-wrap">
+  <section class="hero loop-clone" aria-hidden="true" inert>
+    <div class="card reveal in">
+      <p class="kicker">For iPhone and iPad</p>
+      <h1>Understand French <em>as it is really spoken.</em></h1>
+      <p class="lede">A few minutes a day, by ear, at native speed. Daily listening, ear training and spaced recall, with a complete GCSE French listening course built in.</p>
+      <div class="cta">
+        <a class="store" href="https://apps.apple.com/gb/app/podyglot/id6775258823" aria-label="Download Podyglot on the App Store">
+          <img src="app-store-badge.svg" alt="Download on the App Store">
+        </a>
+        <small>Free to start</small>
+      </div>
+    </div>
+    <div class="scroll-cue">See how it works<i></i></div>
+  </section>
+</div>
+
+<!-- THE TOUR: the spiel for each piece, said and shown, and its controls -->
+<div class="tour" aria-live="polite">
+  <p class="caption" id="caption"></p>
+  <div class="controls">
+    <button type="button" id="sound" aria-pressed="false"><span class="ico" aria-hidden="true">&#128264;</span><span class="txt">Tap for sound</span></button>
+    <button type="button" id="play" aria-pressed="true"><span class="ico" aria-hidden="true">&#10074;&#10074;</span><span class="txt">Pause tour</span></button>
+  </div>
+</div>
+
 <script>
 (() => {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -501,15 +578,21 @@
   }), { rootMargin: '0px 0px -12% 0px' });
   document.querySelectorAll('.reveal:not(.in)').forEach(el => io.observe(el));
 
-  // THE PHONES play only while they can be seen
+  // THE PHONES: each video is fetched well before it is reached (two
+  // screens ahead, or by the tour as it sets off), so it is ready to play
+  // the moment it shows; it plays only while it can be seen
+  const loaders = new Map();
   document.querySelectorAll('.phone video').forEach(v => {
     const list = (v.dataset.playlist || v.dataset.src || '').split(' ').filter(Boolean);
     let i = 0, loaded = false;
-    const load = () => { v.src = list[i]; v.load(); loaded = true; };
+    const load = () => { if (loaded) return; loaded = true; v.preload = 'auto'; v.src = list[i]; v.load(); };
+    loaders.set(v.closest('[data-piece]'), load);
     if (list.length > 1) v.addEventListener('ended', () => { i = (i + 1) % list.length; v.src = list[i]; v.play().catch(() => {}); });
+    new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) load(); }),
+      { rootMargin: '200% 0px' }).observe(v);
     if (still) return;
     new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) { if (!loaded) load(); v.play().catch(() => {}); }
+      if (e.isIntersecting) { load(); v.play().catch(() => {}); }
       else if (loaded) v.pause();
     }), { threshold: .35 }).observe(v);
   });
@@ -606,6 +689,144 @@
       if (e.isIntersecting && !running) { running = true; requestAnimationFrame(run); }
     }), { threshold: .45 }).observe(svg);
   }
+
+  // THE TOUR (owner, 29 Nov 2026: "Add auto scroll after a few seconds,
+  // smoothly scroll to the next piece, pause long enough to speak the speil
+  // for that piece, then auto scroll to the next, when you finish the last
+  // scroll down but end up back at the first piece, so you get an infinite
+  // loop"). Each piece's spiel is Serena (Premium), the app's tutor voice;
+  // a browser says nothing until it is tapped, so the spiel is shown as a
+  // caption and heard once the visitor taps for sound. A visitor's own
+  // scroll, swipe or key pauses the tour; it carries on after a while.
+  const SPIELS = {
+    hero: "Podyglot trains your ear to understand French as it is really spoken. A few minutes a day, at native speed, with a complete GCSE French listening course built in.",
+    listen: "Listen and Learn. Each day begins with today\u2019s words, spoken by native voices and lit up as you hear them. Then a quick quiz checks that you caught the meaning, not just the sound.",
+    ear: "Ear Training. Two French words that sound almost the same: you hear one, and tap its side before it lands. It tunes your ear to the sounds English speakers tend to merge, so real speech stops being a blur.",
+    memory: "Spaced repetition. Left alone, a new phrase fades within days. Podyglot brings it back just before you would forget. Learning, reviewing, fixing, and then it\u2019s baked, and it stays.",
+    gcse: "GCSE mode. Choose a mock exam shaped like the real CCEA paper, step through its questions, then sit it on the board\u2019s own clock, with every recording played twice.",
+    background: "Background Listen. Put today\u2019s words on repeat with the screen off, while you walk, cook or travel. Easy listening that settles what you learnt today.",
+    final: "Start listening today. Podyglot is free to start, on iPhone and iPad. Download it now on the App Store.",
+  };
+  const SECONDS = { hero: 10.3, listen: 11.5, ear: 11.1, memory: 12.0, gcse: 11.5, background: 9.0, final: 7.8 };
+  const pieces = [...document.querySelectorAll('main [data-piece]')];
+  const clone = document.querySelector('.loop-clone');
+  const caption = document.getElementById('caption');
+  const soundBtn = document.getElementById('sound'), playBtn = document.getElementById('play');
+  const voices = {};
+  pieces.forEach(p => { const a = new Audio(`voice/${p.dataset.piece}.m4a`); a.preload = 'auto'; voices[p.dataset.piece] = a; });
+  const barH = () => document.querySelector('.bar').getBoundingClientRect().height;
+  const narrow = matchMedia('(max-width: 699px)');
+  let soundOn = false, running = false, token = 0, speaking = null, idleTimer = null;
+
+  const wait = (ms, t) => new Promise(res => setTimeout(() => res(t === token), ms));
+  const ease = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+  const glide = (to, t, ms) => new Promise(res => {
+    const from = scrollY, dist = to - from;
+    const dur = ms || Math.max(900, Math.min(2000, Math.abs(dist) * .55));
+    const t0 = performance.now();
+    const step = now => {
+      if (t !== token) return res(false);
+      const k = Math.min(1, (now - t0) / dur);
+      window.scrollTo({ top: from + dist * ease(k), behavior: 'instant' });
+      if (k < 1) requestAnimationFrame(step); else res(true);
+    };
+    requestAnimationFrame(step);
+  });
+  const topOf = el => el.getBoundingClientRect().top + scrollY;
+  // where a piece is read from: its heading under the bar (the hero, the top)
+  const headTo = p => p.dataset.piece === 'hero' ? 0 : Math.max(0, topOf(p) - barH() + (narrow.matches ? 10 : 0));
+  // on a phone the picture is below the words: the tour moves on to it
+  const stageTo = p => {
+    const st = p.querySelector('.phone, .graph');
+    if (!st || !narrow.matches) return null;
+    return Math.max(0, topOf(st) - barH() - 12);
+  };
+  const say = (id, t) => new Promise(async res => {
+    caption.textContent = SPIELS[id];
+    caption.classList.toggle('on', id !== 'hero');
+    const a = voices[id];
+    let done = false, watch = null;
+    const finish = () => { if (!done) { done = true; clearInterval(watch); res(); } };
+    if (soundOn) {
+      speaking = a;
+      try { a.currentTime = 0; await a.play(); a.onended = finish; setTimeout(finish, (SECONDS[id] + 4) * 1000); }
+      catch { setTimeout(finish, SECONDS[id] * 1000); }
+    } else setTimeout(finish, SECONDS[id] * 1000);
+    watch = setInterval(() => { if (t !== token) { a.pause(); finish(); } }, 200);
+  });
+  const nearest = () => {
+    let best = 0, gap = Infinity;
+    pieces.forEach((p, i) => { const d = Math.abs(headTo(p) - scrollY); if (d < gap) { gap = d; best = i; } });
+    return best;
+  };
+  async function run(from) {
+    const t = ++token;
+    running = true; setPlay();
+    let i = from;
+    while (t === token) {
+      const p = pieces[i];
+      (loaders.get(pieces[i + 1]) || (() => {}))();
+      if (!(await glide(headTo(p), t))) return;
+      const talk = say(p.dataset.piece, t);
+      const st = stageTo(p);
+      if (st !== null && (await wait(2600, t))) await glide(st, t, 1800);
+      await talk;
+      if (t !== token || !(await wait(1100, t))) return;
+      caption.classList.remove('on');
+      if (i < pieces.length - 1) { i++; continue; }
+      // THE END OF THE LINE: down into the hero's double, then back to the
+      // top, which looks the same, and round again without a break
+      (loaders.get(pieces[1]) || (() => {}))();
+      if (!(await glide(topOf(clone), t, 2600))) return;
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      if (!(await wait(60, t))) return;
+      i = 0;
+      const t2 = t;
+      const talk2 = say(pieces[0].dataset.piece, t2);
+      await talk2;
+      if (!(await wait(1100, t))) return;
+      caption.classList.remove('on');
+      i = 1;
+    }
+  }
+  function stop(hold) {
+    token++; running = false; setPlay();
+    if (speaking) speaking.pause();
+    caption.classList.remove('on');
+    clearTimeout(idleTimer);
+    // a visitor who has stopped scrolling gets the tour back after a while
+    if (hold) idleTimer = setTimeout(() => run(nearest()), 15000);
+  }
+  function setPlay() {
+    playBtn.setAttribute('aria-pressed', running);
+    playBtn.querySelector('.ico').innerHTML = running ? '&#10074;&#10074;' : '&#9654;';
+    playBtn.querySelector('.txt').textContent = running ? 'Pause tour' : 'Play tour';
+  }
+  soundBtn.addEventListener('click', () => {
+    soundOn = !soundOn;
+    soundBtn.setAttribute('aria-pressed', soundOn);
+    soundBtn.querySelector('.ico').innerHTML = soundOn ? '&#128266;' : '&#128264;';
+    soundBtn.querySelector('.txt').textContent = soundOn ? 'Sound on' : 'Tap for sound';
+    if (!soundOn) { if (speaking) speaking.pause(); return; }
+    // the tap itself unlocks the voice; the tour starts again where it is,
+    // so the piece on screen is heard from its start
+    Object.values(voices).forEach(a => { a.muted = true; a.play().then(() => { a.pause(); a.muted = false; }).catch(() => { a.muted = false; }); });
+    clearTimeout(idleTimer);
+    setTimeout(() => run(nearest()), 120);
+  });
+  playBtn.addEventListener('click', () => { if (running) stop(false); else { clearTimeout(idleTimer); run(nearest()); } });
+  const interrupt = e => {
+    if (e.target.closest && e.target.closest('.tour')) return;
+    if (running || idleTimer) stop(true);
+  };
+  addEventListener('wheel', interrupt, { passive: true });
+  addEventListener('touchstart', interrupt, { passive: true });
+  addEventListener('keydown', interrupt);
+  addEventListener('mousedown', interrupt);
+  setPlay();
+  // the tour sets off by itself a few seconds in (not for a visitor who
+  // has asked for less motion: the play button is theirs)
+  if (!still) idleTimer = setTimeout(() => run(nearest()), 4000);
 
   if (still) return;
 
