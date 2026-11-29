@@ -201,6 +201,18 @@
   .graph .dot.on { transform: scale(1); }
   .graph .rev { fill: var(--teal); font-weight: 700; font-size: 10px; opacity: 0; transition: opacity .3s; }
   .graph .rev.on { opacity: 1; }
+  .graph .skin { stroke: rgba(4,7,15,.55); stroke-width: 1.2; }
+  .graph .eye { fill: #1b2440; }
+  .graph .mouth { fill: none; stroke: #1b2440; stroke-linecap: round; }
+  .graph .rider { filter: drop-shadow(0 4px 8px rgba(0,0,0,.45)); }
+  .graph .huh { fill: #ff8a8a; font-size: 20px; font-weight: 900; opacity: 0; transform: translateY(6px) scale(.6); transform-box: fill-box; transform-origin: center bottom; transition: opacity .4s, transform .4s cubic-bezier(.2,.8,.2,1.6); }
+  .graph .lost .huh { opacity: 1; transform: none; animation: wobble 1.6s ease-in-out .4s infinite; }
+  @keyframes wobble { 0%, 100% { rotate: 0deg; } 25% { rotate: -12deg; } 75% { rotate: 12deg; } }
+  .graph .bulb .glass { fill: #fff3a6; stroke: #f5c400; stroke-width: 1.2; filter: drop-shadow(0 0 6px rgba(255,226,92,.95)); }
+  .graph .bulb .cap { fill: #c9ccd6; }
+  .graph .bulb .rays path { stroke: #ffe066; stroke-width: 2; stroke-linecap: round; fill: none; }
+  .graph .bulb .rays { transform-box: view-box; animation: shine 1.4s ease-in-out infinite; }
+  @keyframes shine { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
   .legend { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; font-size: 13px; color: var(--muted); padding: 10px 4px 4px; }
   .legend i { display: inline-block; width: 22px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 7px; }
 
@@ -266,6 +278,7 @@
     .backdrop video { display: none; }
     .backdrop .still { display: block !important; }
     .phone { transition: none; }
+    .graph .lost .huh, .graph .bulb .rays { animation: none; }
   }
   .backdrop .still { display: none; }
 </style>
@@ -378,11 +391,11 @@
       </div>
       <div class="stage reveal d1">
         <div class="graph" id="graph">
-          <svg viewBox="0 0 520 300" role="img" aria-label="Animated chart: memory of a phrase over thirty days. Without review it falls to about one in five within a week. With reviews on days 1, 3, 7 and 15 it returns to full each time and fades more slowly, staying high.">
+          <svg viewBox="0 0 520 300" role="img" aria-label="Animated chart: memory of a phrase over thirty days. Without review it falls to about one in five within a week. With reviews on days 1, 3, 7 and 15 it returns to full each time and fades more slowly, staying high. A face rides each curve: on the reviewed one it keeps smiling under a lit bulb; without review it turns sad, with a question mark over its head.">
             <defs>
               <linearGradient id="tealblue" x1="0" x2="1"><stop offset="0" stop-color="#4fc7bc"/><stop offset="1" stop-color="#8fb8ff"/></linearGradient>
               <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fc7bc" stop-opacity=".45"/><stop offset="1" stop-color="#4fc7bc" stop-opacity="0"/></linearGradient>
-              <clipPath id="reveal"><rect id="clip" x="40" y="0" width="0" height="300"/></clipPath>
+              <clipPath id="reveal"><rect id="clip" x="74" y="0" width="0" height="300"/></clipPath>
             </defs>
             <g id="grid"></g>
             <g clip-path="url(#reveal)">
@@ -391,6 +404,7 @@
               <path class="learn" id="learn"/>
             </g>
             <g id="dots"></g>
+            <g id="riders"></g>
           </svg>
           <div class="legend"><span><i style="background:#ff6b6b"></i>Without review</span><span><i style="background:linear-gradient(90deg,#4fc7bc,#8fb8ff)"></i>With Podyglot&rsquo;s reviews</span><span><i style="width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px #4fc7bc inset"></i>A review</span></div>
         </div>
@@ -493,11 +507,22 @@
 
   // THE SPACED REPETITION GRAPH, drawn as it scrolls into view
   const svg = document.querySelector('#graph svg');
-  const X0 = 40, X1 = 505, Y0 = 260, Y1 = 20, DAYS = 30;
+  // A FACE FOR HOW WELL IT IS REMEMBERED (owner, 29 Nov 2026): a mood from
+  // -1 (lost) to 1 (all there) bends the mouth and tints the face
+  const faceSVG = rad => `<circle class="skin" r="${rad}"/><circle class="eye" cx="${-rad * .36}" cy="${-rad * .22}" r="${rad * .13}"/><circle class="eye" cx="${rad * .36}" cy="${-rad * .22}" r="${rad * .13}"/><path class="mouth" stroke-width="${(rad * .17).toFixed(2)}"/>`;
+  const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+  const setMood = (g, m, rad) => {
+    const w = rad * .5, yb = rad * .3;
+    g.querySelector('.mouth').setAttribute('d',
+      `M${-w} ${(yb - m * rad * .14).toFixed(2)} Q0 ${(yb + m * rad * .5).toFixed(2)} ${w} ${(yb - m * rad * .14).toFixed(2)}`);
+    const c = mix([143, 163, 200], [255, 211, 92], (m + 1) / 2);
+    g.querySelector('.skin').setAttribute('fill', `rgb(${c})`);
+  };
+  const X0 = 74, X1 = 505, Y0 = 264, Y1 = 56, DAYS = 30;
   const x = d => X0 + (X1 - X0) * d / DAYS, y = r => Y0 - (Y0 - Y1) * r;
   const grid = svg.querySelector('#grid');
   let g = '';
-  [0, .25, .5, .75, 1].forEach(r => g += `<line class="grid" x1="${X0}" x2="${X1}" y1="${y(r)}" y2="${y(r)}"/><text x="${X0 - 8}" y="${y(r) + 4}" text-anchor="end">${r * 100}%</text>`);
+  [0, .25, .5, .75, 1].forEach(r => g += `<line class="grid" x1="${X0}" x2="${X1}" y1="${y(r)}" y2="${y(r)}"/><text x="${X0 - 8}" y="${y(r) + 4}" text-anchor="end">${r * 100}%</text><g class="face axisface" data-r="${r}" transform="translate(16 ${y(r)})">${faceSVG(8)}</g>`);
   [0, 5, 10, 15, 20, 25, 30].forEach(d => g += `<text x="${x(d)}" y="${Y0 + 20}" text-anchor="middle">${d === 0 ? 'Day 0' : d}</text>`);
   g += `<line class="axis" x1="${X0}" x2="${X1}" y1="${Y0}" y2="${Y0}"/><line class="axis" x1="${X0}" x2="${X0}" y1="${Y1}" y2="${Y0}"/>`;
   grid.innerHTML = g;
@@ -518,6 +543,26 @@
   svg.querySelector('#forget').setAttribute('d', forget);
   svg.querySelector('#learn').setAttribute('d', learn);
   svg.querySelector('#area').setAttribute('d', learn + `L${x(DAYS)} ${Y0}L${X0} ${Y0}Z`);
+  svg.querySelectorAll('.axisface').forEach(f => setMood(f, +f.dataset.r * 2 - 1, 8));
+  const riders = svg.querySelector('#riders');
+  riders.innerHTML =
+    `<g class="face rider" id="sadder">${faceSVG(13)}<text class="huh" y="-21" text-anchor="middle">?</text></g>` +
+    `<g class="face rider" id="happier">${faceSVG(13)}<g class="bulb" transform="translate(0 -27)"><g class="rays"><path d="M0 -15V-19M10.6 -10.6L13.4 -13.4M-10.6 -10.6L-13.4 -13.4M15 0H19M-15 0H-19"/></g><path class="glass" d="M-7 1a8.5 8.5 0 1 1 14 0c-1.6 1.6-2.4 3-2.6 5h-8.8c-.2-2-1-3.4-2.6-5z"/><rect class="cap" x="-4.4" y="7" width="8.8" height="4.6" rx="1.4"/></g></g>`;
+  const happier = riders.querySelector('#happier'), sadder = riders.querySelector('#sadder');
+  const forgetAt = d => .12 + .88 * Math.exp(-d / 1.8);
+  const learnAt = d => {
+    let last = 0, k = 1.8;
+    for (const r of reviews) if (d >= r) { last = r; k *= 2.6; }
+    return .12 + .88 * Math.exp(-(d - last) / k);
+  };
+  const ride = d => {
+    const fl = forgetAt(d), ll = learnAt(d);
+    sadder.setAttribute('transform', `translate(${x(d).toFixed(1)} ${y(fl).toFixed(1)})`);
+    happier.setAttribute('transform', `translate(${x(d).toFixed(1)} ${y(ll).toFixed(1)})`);
+    setMood(sadder, Math.max(-1, fl * 2.4 - 1.3), 13);
+    setMood(happier, Math.min(1, .55 + ll * .45), 13);
+    sadder.classList.toggle('lost', fl < .5);
+  };
   const dots = svg.querySelector('#dots');
   dots.innerHTML = reviews.map(r => `<circle class="dot" cx="${x(r)}" cy="${y(1)}" r="5" data-d="${r}"/>`).join('');
   const clip = svg.querySelector('#clip');
@@ -525,7 +570,9 @@
     const d = DAYS * p;
     clip.setAttribute('width', (x(d) - X0 + 2).toFixed(1));
     dots.querySelectorAll('[data-d]').forEach(el => el.classList.toggle('on', +el.dataset.d <= d + .01));
+    ride(d);
   };
+  ride(0);
   if (still) draw(1);
   else {
     let start = null, running = false;
