@@ -259,8 +259,9 @@
         "bytes": 5902234
       },
       "tapUrl": "https://basecodex.com/?ct=advert-viewer-monoscopic-pinball-play-free",
-      "weight": 1
+      "weight": 1,
+      "hidden": true
     }
   ],
-  "version": "c7d74f759a98"
+  "version": "909e9e7c66a0"
 }

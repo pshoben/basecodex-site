@@ -276,9 +276,10 @@
       },
       "tapUrl": "https://basecodex.com/?ct=advert-viewer-monoscopic-pinball-play-free",
       "weight": 1,
+      "hidden": true,
       "length": "short",
       "lingers": 0
     }
   ],
-  "version": "cdf5cb393ac2"
+  "version": "63645ad16c4d"
 }

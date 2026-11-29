@@ -153,11 +153,12 @@
         "bytes": 5902234
       },
       "tapUrl": "https://basecodex.com/?ct=mirror-cube-monoscopic-pinball-play-free",
-      "weight": 0,
+      "weight": 1,
+      "hidden": true,
       "length": "short",
       "lingers": 0
     }
   ],
   "longEvery": 10,
-  "version": "caeec6975a59"
+  "version": "dd3cb03a0136"
 }

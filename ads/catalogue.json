@@ -1,5 +1,5 @@
 {
-  "about": "THE SOURCE OF THE ADS SECTION. Edit this, then run `python3 ads/build.py`: it checks every video and writes ads/index.html, and each target app's index.html, manifest-2.json (schema 2) and manifest.json (schema 1, without region-limited ads). Never edit those by hand. An ad may name `regions` (ISO 3166-1 alpha-2 codes, such as [\"GB\"]: shown only there) and `notRegions` (never shown there); absent, it's shown everywhere. A target with `everyRegion` true shows every ad wherever it is.",
+  "about": "THE SOURCE OF THE ADS SECTION. Edit this, then run `python3 ads/build.py`: it checks every video and writes ads/index.html, and each target app's index.html, manifest-2.json (schema 2) and manifest.json (schema 1, without region-limited ads). Never edit those by hand. An ad may name `regions` (ISO 3166-1 alpha-2 codes, such as [\"GB\"]: shown only there) and `notRegions` (never shown there); absent, it's shown everywhere. A target with `everyRegion` true shows every ad wherever it is. An ad with `hidden` true is in each target's schema 2 marked `\"hidden\": true` (the apps never download nor show it; the Advert Viewer shows it, tagged) and left out of a game's schema 1 (older apps can't read the flag). Un-hide it: remove the flag, build, push (no app update).",
   "products": {
     "podyglot": {
       "name": "Podyglot",
@@ -8,7 +8,7 @@
     "monoscopic-pinball": {
       "name": "Monoscopic Pinball",
       "store": "https://basecodex.com/",
-      "about": "No App Store listing yet (29 Nov 2026) nor a page of its own: the store link is basecodex.com until there is one, and its advert is held at weight 0 in the games. When it has an App Store id, set store to https://apps.apple.com/app/id<id> and the games' weights to 1."
+      "about": "No App Store listing yet (29 Nov 2026) nor a page of its own: the store link is basecodex.com until there is one, and its advert is hidden (the games have it in schema 2 marked hidden and never show it; the Advert Viewer shows it, tagged). When it has an App Store id, set store to https://apps.apple.com/app/id<id> and remove the advert's hidden: the games already list it at weight 1."
     }
   },
   "library": [
@@ -244,7 +244,8 @@
       "made": "2026-11-29",
       "voiceover": "None (the owner, 2026-11-29: \"Use the mad music from the game, no need for voiceover\"): the game's own music, its start tune into its LEVEL COMPLETE fanfare for each table, over the tables' own sounds; a Download on the App Store card over the end card.",
       "length": "short",
-      "lingers": 0
+      "lingers": 0,
+      "hidden": true
     }
   ],
   "targets": [
@@ -329,7 +330,7 @@
         },
         {
           "ad": "monoscopic-pinball-play-free",
-          "weight": 0
+          "weight": 1
         }
       ],
       "longEvery": 10
@@ -374,7 +375,7 @@
         },
         {
           "ad": "monoscopic-pinball-play-free",
-          "weight": 0
+          "weight": 1
         }
       ],
       "longEvery": 10

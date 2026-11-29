@@ -9,8 +9,8 @@ Adverts for our own products, shown in our free apps
   The app fetches it, then the videos it names that are for its region.
   `<target>/index.html` shows the same list to a person.
 - `<target>/manifest.json`: the same in schema 1, for apps released before
-  29 Nov 2026. They know nothing of regions and would show a region-limited
-  ad everywhere, so it leaves those ads out.
+  29 Nov 2026. They know nothing of regions or `hidden` and would show a
+  region-limited or hidden ad, so it leaves those ads out.
 - `catalogue.json`: the source of all of it. Edit it, run
   `python3 ads/build.py`, commit and push. Never edit a manifest or a page by
   hand.
@@ -52,9 +52,9 @@ the game's own play and sound, made by retroarcade
 `apps/quicksilver/tools/ads/`, its SPEC §6.0i) is in every app's list but
 Monoscopic Pinball's own (it never advertises itself), every region. The game
 has no App Store listing yet nor a page here, so its product's `store` is
-basecodex.com and the ad is held at weight 0 in the games (never downloaded
-nor shown); the Advert Viewer shows it. Once it's listed: its `store` to
-`https://apps.apple.com/app/id<id>` and the games' weights to 1.
+basecodex.com and the ad is hidden in the games (see Hidden; until then it
+was held at weight 0); the Advert Viewer shows it. Once it's listed: its
+`store` to `https://apps.apple.com/app/id<id>` and remove its `hidden`.
 
 Remade the same day (PINAD2). The owner: "The pinball ad should be 10secs
 only, no need for longer one. Use the mad music from the game, no need for
@@ -65,6 +65,34 @@ fast on its own synth) over the tables' sounds, never silent; from 8.15 s a
 "Download on the App Store" card pops in over the end card's scores and
 pulses (drawn in the badge's style, not Apple's badge: the game isn't listed
 yet). It has `lingers: 0`, so it's gone as its video ends: 10 s on screen.
+
+## Hidden (29 Nov 2026)
+
+The owner: "mark this pinball add As 'hidden' in the manifest. Games will not
+show hidden ads, but ad viewer will show them (tagged as hidden on the grid)";
+then "Update pinball (and all future games containing the ad client) to
+respect the hidden flag. We will update the manifest later to make it
+unhidden, so pinball won't need changed."
+
+An ad in the library may have `"hidden": true`. Then:
+
+- **Schema 2** (`manifest-2.json`): every target that lists it carries it,
+  with its real weight and `"hidden": true`. The app drops it as it reads the
+  manifest (Flatiron's FlatironAds, `HouseAds.decode`): never downloaded,
+  never picked, never shown.
+- **Schema 1** (`manifest.json`): a game's leaves it out. Apps released
+  before schema 2 can't read the flag and would show it.
+- **The Advert Viewer** (`"everyRegion": true`) has it in both manifests with
+  `"hidden": true`, and shows it with a HIDDEN label on its grid.
+
+**To un-hide it:** remove `"hidden": true` from the ad in `catalogue.json`,
+run `python3 ads/build.py`, commit and push. That's all: the games' schema 2
+manifests already list it at its weight, so it's shown without an app
+update, and it's back in schema 1 too.
+
+`monoscopic-pinball-play-free` is hidden (no App Store listing yet). Its
+weight in Mirror Cube and Dust Squad is 1, so it's shown there once it's
+un-hidden (set its product's `store` to the App Store link first).
 
 ## Lingers (schema 2, 29 Nov 2026)
 
@@ -93,6 +121,7 @@ Schema 1, below, with two optional fields on each ad:
 ```
 
 - `regions`, `notRegions`: as in the catalogue; absent, everywhere.
+- `hidden`: `true` on an ad no app shows (see Hidden); absent, shown.
 - An app reads `manifest-2.json`, and `manifest.json` only if that can't be
   fetched.
 

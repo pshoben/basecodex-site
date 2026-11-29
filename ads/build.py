@@ -7,7 +7,10 @@ Writes ads/index.html (the library and the target apps), and for each target
 app ads/<target>/manifest-2.json (schema 2: every ad it shows, with the regions
 an ad is limited to; what apps since 29 Nov 2026 fetch), ads/<target>/manifest.json
 (schema 1: what apps released before then fetch; it has no regions, so it leaves
-out every region-limited ad) and ads/<target>/index.html.
+out every region-limited ad) and ads/<target>/index.html. An ad marked `hidden`
+is in schema 2 with "hidden": true (the app never downloads nor shows it; the
+Advert Viewer shows it, tagged) and left out of a game's schema 1 (apps released
+before 29 Nov 2026 know nothing of `hidden`).
 Fails, writing nothing, if a video is missing, an app names an unknown ad or a
 region isn't two capital letters (ISO 3166-1 alpha-2, "GB").
 Running it twice gives the same files.
@@ -41,6 +44,8 @@ for a in cat["library"]:
             faults.append(f"library: {a['id']}'s {key} must be ISO 3166-1 alpha-2 codes such as GB, got {codes}")
     if a.get("length", "long") not in ("short", "long"):
         faults.append(f"library: {a['id']}'s length must be short or long, got {a['length']}")
+    if "hidden" in a and not isinstance(a["hidden"], bool):
+        faults.append(f"library: {a['id']}'s hidden must be true or false, got {a['hidden']}")
     if "lingers" in a and (isinstance(a["lingers"], bool) or not isinstance(a["lingers"], (int, float)) or a["lingers"] < 0):
         faults.append(f"library: {a['id']}'s lingers must be seconds (0 or more), got {a['lingers']}")
 for t in cat["targets"]:
@@ -68,6 +73,16 @@ def every_region(t):
     return t.get("everyRegion", False)
 
 
+def hidden(a):
+    """Marked hidden in the catalogue (29 Nov 2026): no game shows it, the Advert Viewer does, tagged."""
+    return a.get("hidden", False)
+
+
+def shown(t):
+    """The entries of target `t` an app shows: a game's without the hidden ads."""
+    return [e for e in t["ads"] if every_region(t) or not hidden(library[e["ad"]])]
+
+
 def region_note(a):
     if "regions" in a and "notRegions" in a:
         return f"only in {', '.join(a['regions'])}, not in {', '.join(a['notRegions'])}"
@@ -88,6 +103,10 @@ def manifest(t, schema):
         p = products[a["product"]]
         if schema == 1 and limited(a) and not every_region(t):
             continue
+        # Hidden (29 Nov 2026): in schema 2 with the flag (the app drops it: un-hidden by the manifest alone, no
+        # app update); out of a game's schema 1, whose apps can't read the flag.
+        if schema == 1 and hidden(a) and not every_region(t):
+            continue
         ad = {
             "id": a["id"],
             "product": p["name"],
@@ -105,6 +124,8 @@ def manifest(t, schema):
             "tapUrl": f"{p['store']}?ct={t['id']}-{a['id']}",
             "weight": entry.get("weight", 1),
         }
+        if hidden(a):
+            ad["hidden"] = True
         if schema == 2 and not every_region(t):
             for key in ("regions", "notRegions"):
                 if key in a:
@@ -180,7 +201,7 @@ def ad_card(a, extra=""):
     <video src="{video_url(a)}" controls playsinline preload="metadata"></video>
     <h3>{html.escape(a['title'])}</h3>
     <p>{html.escape(products[a['product']]['name'])}, {a['device']}, {a['width']} x {a['height']}, {a['seconds']} s, {mb:.1f} MB</p>
-    <p>Shown {region_note(a)}</p>
+    <p>Shown {region_note(a)}</p>{'<p><strong>HIDDEN:</strong> no game shows it (in schema 2 marked hidden, not in schema 1); the Advert Viewer shows it, tagged</p>' if hidden(a) else ''}
     <p><a href="library/{a['file']}">library/{a['file']}</a>{extra}</p>
   </div>"""
 
@@ -194,7 +215,7 @@ def write(path, text):
 # THE SECTION'S FRONT PAGE: the target apps, then the library.
 apps = "\n".join(
     f"""  <li><a href="{t['id']}/">{html.escape(t['name'])}</a>
-    <p>{html.escape(t['about'])} Shows {len(t['ads'])} ad{'s' if len(t['ads']) != 1 else ''}.
+    <p>{html.escape(t['about'])} Shows {len(shown(t))} ad{'s' if len(shown(t)) != 1 else ''}{f" ({len(t['ads']) - len(shown(t))} more hidden)" if len(shown(t)) != len(t['ads']) else ''}.
     Manifests: <code>{SITE}/{t['id']}/manifest-2.json</code> (schema 2) and
     <code>{SITE}/{t['id']}/manifest.json</code> (schema 1, no region-limited ads)</p></li>"""
     for t in cat["targets"])
@@ -221,7 +242,10 @@ for t in cat["targets"]:
     m1 = manifest(t, 1)
     write(os.path.join(HERE, t["id"], "manifest-2.json"), json.dumps(m, indent=2, ensure_ascii=False) + "\n")
     write(os.path.join(HERE, t["id"], "manifest.json"), json.dumps(m1, indent=2, ensure_ascii=False) + "\n")
-    regions = (" It shows every ad wherever it is (everyRegion)." if every_region(t) else "")
+    regions = (" It shows every ad wherever it is (everyRegion), the hidden ones too, marked hidden." if every_region(t) else "")
+    left = [library[e["ad"]]["title"] for e in t["ads"] if e not in shown(t)]
+    if left:
+        regions += f" Hidden (in schema 2 marked hidden, never shown; not in schema 1): {'; '.join(left)}."
     cards = "\n".join(
         ad_card(library[e["ad"]], f"<br>Weight {e.get('weight', 1)}").replace('href="library/', 'href="../library/')
         for e in t["ads"])
@@ -229,7 +253,7 @@ for t in cat["targets"]:
 <p class="lede">{html.escape(t['about'])} Bundle {html.escape(t['bundleId'])}.</p>
 <p class="lede">Manifest: <a href="manifest-2.json"><code>{SITE}/{t['id']}/manifest-2.json</code></a> (schema 2, version {m['version']});
 for apps released before 29 Nov 2026 <a href="manifest.json"><code>{SITE}/{t['id']}/manifest.json</code></a> (schema 1, version {m1['version']},
-{len(m1['ads'])} of its {len(m['ads'])} ads: no region-limited ones).{regions}</p>
+{len(m1['ads'])} of its {len(m['ads'])} ads: no region-limited nor hidden ones).{regions}</p>
 <section>
 <h2>Ads it shows</h2>
 <div class="ads">
