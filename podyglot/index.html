@@ -554,7 +554,7 @@
     <div class="float" data-speed="-0.16" style="top:8%;right:-3%;font-size:min(15vw,190px)">aujourd&rsquo;hui</div>
     <div class="row">
       <div class="copy">
-        <div class="label reveal">Podyglot Today</div>
+        <div class="label reveal">Podyglot Today Channel</div>
         <h2 class="reveal d1">Fresh French, every morning.</h2>
         <p class="reveal d2">News, sport and weather channels with a new edition every day, written for learners from real stories and spoken at native speed. Follow the French line by line, with the English beside it, until you no longer need it.</p>
         <ul class="benefits">
@@ -567,7 +567,7 @@
         <div class="glow"></div>
         <div class="phone" data-tilt>
           <video muted playsinline loop preload="none" poster="media/today.jpg" style="--poster: url(media/today.jpg)" data-src="media/today.mp4"
-                 aria-label="Podyglot Today: the day's sport plays, its French transcript lit up line by line with the English beside it"></video>
+                 aria-label="Podyglot Today Channel: the day's sport plays, its French transcript lit up line by line with the English beside it"></video>
         </div>
         <div class="tag t1">Aujourd&rsquo;hui &middot; France</div>
         <div class="tag t2">News &middot; Sport &middot; M&eacute;t&eacute;o</div>
@@ -735,11 +735,32 @@
   ride(0);
   if (still) draw(1);
   else {
-    let start = null, running = false;
-    const run = t => { if (!start) start = t; const p = Math.min(1, (t - start) / 4200); draw(1 - Math.pow(1 - p, 2)); if (p < 1) requestAnimationFrame(run); };
+    // IT WAITS FOR THE GRAPH TO SETTLE (owner, 29 Nov 2026: "pause starting
+    // the graph animation until a couple of seconds after the graph settles
+    // into position"): it starts 2 s after the graph is in full view and the
+    // page has stopped moving, every scroll setting the clock back; once it
+    // has left the screen it is wiped, so the tour's next lap draws it again
+    let start = null, state = 'idle', inView = false, settle = null;
+    const run = t => {
+      if (state !== 'drawing') return;
+      if (!start) start = t;
+      const p = Math.min(1, (t - start) / 4200);
+      draw(1 - Math.pow(1 - p, 2));
+      if (p < 1) requestAnimationFrame(run); else state = 'drawn';
+    };
+    const arm = () => {
+      clearTimeout(settle);
+      if (state !== 'idle' || !inView) return;
+      settle = setTimeout(() => { state = 'drawing'; start = null; requestAnimationFrame(run); }, 2000);
+    };
     new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting && !running) { running = true; requestAnimationFrame(run); }
-    }), { threshold: .45 }).observe(svg);
+      const r = e.boundingClientRect;
+      // in full view, or as much of it as the window can show
+      inView = e.isIntersecting && e.intersectionRatio >= Math.min(.9, innerHeight / r.height * .9);
+      if (!e.isIntersecting && state !== 'idle') { state = 'idle'; clip.setAttribute('width', 0); dots.querySelectorAll('[data-d]').forEach(el => el.classList.remove('on')); ride(0); }
+      arm();
+    }), { threshold: [0, .25, .5, .7, .8, .9, 1] }).observe(svg);
+    addEventListener('scroll', arm, { passive: true });
   }
 
   // THE TOUR (owner, 29 Nov 2026: "Add auto scroll after a few seconds,
@@ -766,19 +787,25 @@
       [45.27, "Available on the App Store."]],
     listen: "Listen and Learn. Each day begins with today\u2019s words, spoken by native voices and lit up as you hear them. Then a quick quiz checks that you caught the meaning, not just the sound.",
     ear: "Ear Training. Two French words that sound almost the same: you hear one, and tap its side before it lands. It tunes your ear to the sounds English speakers tend to merge, so real speech stops being a blur.",
-    memory: "Spaced repetition. Left alone, a new phrase fades within days. Podyglot brings it back just before you would forget. Learning, reviewing, fixing, and then it\u2019s baked, and it stays.",
+    // THE OWNER'S LINES ON SPACED REPETITION (29 Nov 2026), first and last
+    memory: [
+      [0.0, "Spaced repetition is a scientifically proven way to accelerate learning: remember more, and learn faster."],
+      [7.29, "Left alone, a new phrase fades within days."],
+      [10.7, "Podyglot brings it back just before you would forget."],
+      [13.98, "Learning, reviewing, fixing, and then it\u2019s baked, and it stays."],
+      [18.66, "You won\u2019t believe how quickly you learn to understand new phrases!"]],
     gcse: "GCSE mode. Choose a mock exam shaped like the real CCEA paper, step through its questions, then sit it on the board\u2019s own clock, with every recording played twice.",
     background: "Background Listen. Put today\u2019s words on repeat with the screen off, while you walk, cook or travel. Easy listening that settles what you learnt today.",
-    today: "Podyglot Today. Fresh French every morning: news, sport and weather channels, with a new edition each day, written for learners from real stories, and spoken at native speed.",
+    today: "Podyglot Today Channel. Fresh French every morning: news, sport and weather channels, with a new edition each day, written for learners from real stories, and spoken at native speed.",
     final: "Start listening today. Podyglot is free to start, on iPhone and iPad. Download it now on the App Store.",
   };
-  const SECONDS = { hero: 47.08, today: 11.9, listen: 11.5, ear: 11.1, memory: 12.0, gcse: 11.5, background: 9.0, final: 7.8 };
+  const SECONDS = { hero: 47.08, today: 12.4, listen: 11.5, ear: 13.7, memory: 22.4, gcse: 11.5, background: 9.0, final: 7.8 };
   const pieces = [...document.querySelectorAll('main [data-piece]')];
   const clone = document.querySelector('.loop-clone');
   const caption = document.getElementById('caption');
   const soundBtn = document.getElementById('sound'), playBtn = document.getElementById('play');
   const voices = {};
-  pieces.forEach(p => { const a = new Audio(`voice/${p.dataset.piece}.m4a`); a.preload = 'auto'; voices[p.dataset.piece] = a; });
+  pieces.forEach(p => { const a = new Audio(`voice/${p.dataset.piece}.m4a?v=3`); a.preload = 'auto'; voices[p.dataset.piece] = a; });
   const barH = () => document.querySelector('.bar').getBoundingClientRect().height;
   const narrow = matchMedia('(max-width: 699px)');
   let soundOn = false, running = false, token = 0, speaking = null, idleTimer = null;

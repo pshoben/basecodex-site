@@ -30,6 +30,78 @@
       "seconds": 19.5,
       "made": "2026-10-25",
       "voiceover": "Understanding spoken French at natural speed is the hardest part of learning the language. With Podyglot, you'll train your ear a few minutes a day, hearing real French at full speed, until it all starts to make sense. Claim your forty-four days free, for all your household."
+    },
+    {
+      "id": "podyglot-tune-your-ear",
+      "product": "podyglot",
+      "title": "Understand spoken French: tune your ear",
+      "file": "podyglot-tune-your-ear-iphone.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 2348,
+      "seconds": 30.6,
+      "made": "2026-11-29",
+      "voiceover": "Can't keep up when French speakers talk fast? Podyglot tunes your ear to spoken French, in just a few minutes a day. Hear today's words from native voices, lit up as they're spoken. Train your ear on the sounds English speakers mix up. Then follow fresh French news, sport and weather, every morning. Try Podyglot free today, on the App Store."
+    },
+    {
+      "id": "podyglot-tune-your-ear-ipad",
+      "product": "podyglot",
+      "title": "Understand spoken French: tune your ear (iPad, landscape)",
+      "file": "podyglot-tune-your-ear-ipad.mp4",
+      "device": "ipad",
+      "width": 2048,
+      "height": 1536,
+      "seconds": 30.6,
+      "made": "2026-11-29",
+      "voiceover": "Can't keep up when French speakers talk fast? Podyglot tunes your ear to spoken French, in just a few minutes a day. Hear today's words from native voices, lit up as they're spoken. Train your ear on the sounds English speakers mix up. Then follow fresh French news, sport and weather, every morning. Try Podyglot free today, on the App Store."
+    },
+    {
+      "id": "podyglot-remember-more",
+      "product": "podyglot",
+      "title": "Remember more, learn faster: spaced repetition",
+      "file": "podyglot-remember-more-iphone.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 2348,
+      "seconds": 34.3,
+      "made": "2026-11-29",
+      "voiceover": "Remember more. Learn faster. Podyglot is built on spaced repetition, the scientifically proven way to make new French stick. Learn today's phrases, and a quick quiz checks you've got them. Then each one comes back just before you would forget: learning, reviewing, fixing, baked! Keep it going on a walk, with Background Listen. Try it free on the App Store, with Family Sharing for your whole household."
+    },
+    {
+      "id": "podyglot-remember-more-ipad",
+      "product": "podyglot",
+      "title": "Remember more, learn faster: spaced repetition (iPad, landscape)",
+      "file": "podyglot-remember-more-ipad.mp4",
+      "device": "ipad",
+      "width": 2048,
+      "height": 1536,
+      "seconds": 34.3,
+      "made": "2026-11-29",
+      "voiceover": "Remember more. Learn faster. Podyglot is built on spaced repetition, the scientifically proven way to make new French stick. Learn today's phrases, and a quick quiz checks you've got them. Then each one comes back just before you would forget: learning, reviewing, fixing, baked! Keep it going on a walk, with Background Listen. Try it free on the App Store, with Family Sharing for your whole household."
+    },
+    {
+      "id": "podyglot-gcse-french",
+      "product": "podyglot",
+      "title": "GCSE French: mock exams and listening",
+      "file": "podyglot-gcse-french-iphone.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 2348,
+      "seconds": 29.3,
+      "made": "2026-11-29",
+      "voiceover": "GCSE French coming up? The listening paper is where marks slip away. Podyglot has interactive mock exams shaped like the real CCEA papers, with every recording played twice, just like the exam. And daily listening and ear training build the skills, a few minutes at a time. Try Podyglot free on the App Store. Family Sharing included."
+    },
+    {
+      "id": "podyglot-gcse-french-ipad",
+      "product": "podyglot",
+      "title": "GCSE French: mock exams and listening (iPad, landscape)",
+      "file": "podyglot-gcse-french-ipad.mp4",
+      "device": "ipad",
+      "width": 2048,
+      "height": 1536,
+      "seconds": 29.3,
+      "made": "2026-11-29",
+      "voiceover": "GCSE French coming up? The listening paper is where marks slip away. Podyglot has interactive mock exams shaped like the real CCEA papers, with every recording played twice, just like the exam. And daily listening and ear training build the skills, a few minutes at a time. Try Podyglot free on the App Store. Family Sharing included."
     }
   ],
   "targets": [
@@ -38,14 +110,40 @@
       "name": "Monoscopic Pinball",
       "bundleId": "com.basecodex.monoscopic.pinball",
       "about": "The free head-tracked pinball game, three tables in nine stages; an advert between stages (retroarcade/apps/quicksilver).",
-      "ads": [{"ad": "podyglot-14-days", "weight": 1}]
+      "ads": [
+        {
+          "ad": "podyglot-tune-your-ear",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-remember-more",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-gcse-french",
+          "weight": 1
+        }
+      ]
     },
     {
       "id": "mirror-cube",
       "name": "Mirror Cube",
       "bundleId": "com.pshoben.mirrorcube",
       "about": "The head-tracked cube on a mirror (retroarcade/apps/mirror-cube).",
-      "ads": [{"ad": "podyglot-14-days", "weight": 1}]
+      "ads": [
+        {
+          "ad": "podyglot-tune-your-ear",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-remember-more",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-gcse-french",
+          "weight": 1
+        }
+      ]
     }
   ]
 }

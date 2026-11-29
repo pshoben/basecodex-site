@@ -7,20 +7,50 @@
   },
   "ads": [
     {
-      "id": "podyglot-14-days",
+      "id": "podyglot-tune-your-ear",
       "product": "Podyglot",
-      "title": "14 days free for all your household",
+      "title": "Understand spoken French: tune your ear",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-14-days-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-iphone.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
-        "seconds": 19.5,
-        "bytes": 11417596
+        "seconds": 30.6,
+        "bytes": 14492327
       },
-      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-14-days",
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-tune-your-ear",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-remember-more",
+      "product": "Podyglot",
+      "title": "Remember more, learn faster: spaced repetition",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-remember-more-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 34.3,
+        "bytes": 16212193
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-remember-more",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-gcse-french",
+      "product": "Podyglot",
+      "title": "GCSE French: mock exams and listening",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-gcse-french-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 29.3,
+        "bytes": 13769680
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-gcse-french",
       "weight": 1
     }
   ],
-  "version": "b186b8c30f15"
+  "version": "1ef1f3d7cc12"
 }
