@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "app": {
+    "id": "dust-squad",
+    "name": "Dust Squad",
+    "bundleId": "com.basecodex.monoscopic.dustsquad"
+  },
+  "ads": [
+    {
+      "id": "podyglot-tune-your-ear",
+      "product": "Podyglot",
+      "title": "Understand spoken French: tune your ear",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 39.3,
+        "bytes": 19213287
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-tune-your-ear",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-remember-more",
+      "product": "Podyglot",
+      "title": "Remember more, learn faster: spaced repetition",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-remember-more-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 37.3,
+        "bytes": 17892690
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-remember-more",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-14-days",
+      "product": "Podyglot",
+      "title": "14 days free for all your household",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-14-days-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 22.1,
+        "bytes": 11900149
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-14-days",
+      "weight": 1
+    }
+  ],
+  "version": "eabc8d25d8b2"
+}

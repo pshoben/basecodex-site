@@ -160,6 +160,30 @@
       ]
     },
     {
+      "id": "dust-squad",
+      "name": "Dust Squad",
+      "bundleId": "com.basecodex.monoscopic.dustsquad",
+      "about": "The free squad battle on a dusty moon; an advert after every game (retroarcade/apps/terrain3).",
+      "ads": [
+        {
+          "ad": "podyglot-tune-your-ear",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-remember-more",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-gcse-french",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-14-days",
+          "weight": 1
+        }
+      ]
+    },
+    {
       "id": "advert-viewer",
       "name": "Advert Viewer",
       "bundleId": "com.basecodex.AdvertViewer",

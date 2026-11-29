@@ -30,7 +30,11 @@ for its region is never downloaded. A phone with no region set sees only the
 ads shown everywhere. A target with `"everyRegion": true` (the owner's Advert
 Viewer) shows every ad wherever it is, and its manifests name no regions.
 
-### The portfolio per region (Monoscopic Pinball and Mirror Cube)
+### The portfolio per region (Monoscopic Pinball, Mirror Cube and Dust Squad)
+
+Dust Squad (`dust-squad`, com.basecodex.monoscopic.dustsquad) shows an
+advert after every game (the owner, 29 Nov 2026: "Add ad shows to dust
+squad: show an ad after every game").
 
 | Region | Ads shown (equal weight) |
 |---|---|
