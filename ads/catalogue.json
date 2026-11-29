@@ -4,6 +4,11 @@
     "podyglot": {
       "name": "Podyglot",
       "store": "https://apps.apple.com/app/id6775258823"
+    },
+    "monoscopic-pinball": {
+      "name": "Monoscopic Pinball",
+      "store": "https://basecodex.com/",
+      "about": "No App Store listing yet (29 Nov 2026) nor a page of its own: the store link is basecodex.com until there is one, and its advert is held at weight 0 in the games. When it has an App Store id, set store to https://apps.apple.com/app/id<id> and the games' weights to 1."
     }
   },
   "library": [
@@ -226,6 +231,19 @@
       "made": "2026-11-29",
       "voiceover": "Learn spoken French with Podyglot. Try it free for fourteen days, with all your household.",
       "length": "short"
+    },
+    {
+      "id": "monoscopic-pinball-play-free",
+      "product": "monoscopic-pinball",
+      "title": "Monoscopic Pinball: play for free",
+      "file": "monoscopic-pinball-play-free-iphone.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 2348,
+      "seconds": 10.0,
+      "made": "2026-11-29",
+      "voiceover": "None: the game's own sound (the three tables' LEVEL COMPLETE fanfares).",
+      "length": "short"
     }
   ],
   "targets": [
@@ -307,6 +325,10 @@
         {
           "ad": "podyglot-14-days-short",
           "weight": 9
+        },
+        {
+          "ad": "monoscopic-pinball-play-free",
+          "weight": 0
         }
       ],
       "longEvery": 10
@@ -348,6 +370,10 @@
         {
           "ad": "podyglot-14-days-short",
           "weight": 9
+        },
+        {
+          "ad": "monoscopic-pinball-play-free",
+          "weight": 0
         }
       ],
       "longEvery": 10
@@ -420,6 +446,10 @@
         },
         {
           "ad": "podyglot-14-days-short-ipad",
+          "weight": 1
+        },
+        {
+          "ad": "monoscopic-pinball-play-free",
           "weight": 1
         }
       ],

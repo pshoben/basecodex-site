@@ -245,7 +245,22 @@
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-14-days-short-ipad",
       "weight": 1
+    },
+    {
+      "id": "monoscopic-pinball-play-free",
+      "product": "Monoscopic Pinball",
+      "title": "Monoscopic Pinball: play for free",
+      "video": {
+        "url": "https://basecodex.com/ads/library/monoscopic-pinball-play-free-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 10.0,
+        "bytes": 5811782
+      },
+      "tapUrl": "https://basecodex.com/?ct=advert-viewer-monoscopic-pinball-play-free",
+      "weight": 1
     }
   ],
-  "version": "a459c80d8c8b"
+  "version": "0919f16f2eeb"
 }

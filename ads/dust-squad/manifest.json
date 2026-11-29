@@ -95,7 +95,22 @@
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-14-days-short",
       "weight": 9
+    },
+    {
+      "id": "monoscopic-pinball-play-free",
+      "product": "Monoscopic Pinball",
+      "title": "Monoscopic Pinball: play for free",
+      "video": {
+        "url": "https://basecodex.com/ads/library/monoscopic-pinball-play-free-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 10.0,
+        "bytes": 5811782
+      },
+      "tapUrl": "https://basecodex.com/?ct=dust-squad-monoscopic-pinball-play-free",
+      "weight": 0
     }
   ],
-  "version": "0ea489426c88"
+  "version": "197be6a64aa7"
 }

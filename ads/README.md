@@ -42,6 +42,20 @@ squad: show an ad after every game").
 | Everywhere else | Understand spoken French: tune your ear; Remember more, learn faster; 14 days free for all your household |
 | Apps before schema 2 (any region) | as everywhere else |
 
+### Monoscopic Pinball: play for free (29 Nov 2026)
+
+The owner: "Can you make a live action ad for Monoscopic pinball, take it
+through the 3 screens, show a level complete on each, keep it short 10
+seconds. Tagline is: play for free, ad it to the ad server."
+`library/monoscopic-pinball-play-free-iphone.mp4` (10 s, `length: "short"`,
+the game's own play and sound, made by retroarcade
+`apps/quicksilver/tools/ads/`, its SPEC §6.0i) is in every app's list but
+Monoscopic Pinball's own (it never advertises itself), every region. The game
+has no App Store listing yet nor a page here, so its product's `store` is
+basecodex.com and the ad is held at weight 0 in the games (never downloaded
+nor shown); the Advert Viewer shows it. Once it's listed: its `store` to
+`https://apps.apple.com/app/id<id>` and the games' weights to 1.
+
 ## The manifest (schema 2)
 
 Schema 1, below, with two optional fields on each ad:
