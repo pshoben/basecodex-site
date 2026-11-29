@@ -408,6 +408,33 @@
     <div class="scroll-cue">See how it works<i></i></div>
   </section>
 
+  <!-- 0. THE STARTER COURSE (owner, 29 Nov 2026: "We missed out Starter Course") -->
+  <section class="feature flip" style="--accent: #6fd49b" id="starter" data-piece="starter">
+    <div class="float" data-speed="-0.16" style="top:6%;right:-3%;font-size:min(17vw,210px)">bonjour</div>
+    <div class="float" data-speed="0.12" style="bottom:5%;left:-3%;font-size:min(12vw,150px)">un, deux, trois</div>
+    <div class="row">
+      <div class="copy">
+        <div class="label reveal">Starter Course</div>
+        <h2 class="reveal d1">New to French, or coming back to it?</h2>
+        <p class="reveal d2">Learning French for the first time, or returning after some time away? Learn or refresh your core nouns and phrases, step by step, from the very first sounds.</p>
+        <ul class="benefits">
+          <li class="reveal d1"><b>Greetings, alphabet and numbers</b><span>The sounds of the letters, counting and money, and the words you say first.</span></li>
+          <li class="reveal d2"><b>Core nouns and phrases</b><span>The everyday verbs and questions every conversation leans on.</span></li>
+          <li class="reveal d3"><b>Familiar scenes</b><span>The shops, the bakery and caf&eacute;, the hotel, buses and trains: French for the places you will be.</span></li>
+        </ul>
+      </div>
+      <div class="stage reveal d1">
+        <div class="glow"></div>
+        <div class="phone" data-tilt>
+          <video muted playsinline preload="none" poster="media/starter.jpg" style="--poster: url(media/starter.jpg)" data-playlist="media/starter-list.mp4 media/starter-lesson.mp4"
+                 aria-label="Podyglot's Starter Course: its lessons from letters and numbers to common situations, then the first lesson, First Sounds, teaching the alphabet"></video>
+        </div>
+        <div class="tag t1">Bonjour&nbsp;!</div>
+        <div class="tag t2">A &middot; B &middot; C</div>
+      </div>
+    </div>
+  </section>
+
   <!-- 1. LISTEN AND LEARN -->
   <section class="feature" style="--accent: var(--teal)" id="listen" data-piece="listen">
     <div class="float" data-speed="-0.18" style="top:8%;left:-2%;font-size:min(18vw,220px)">j&rsquo;ai</div>
@@ -785,6 +812,10 @@
       [38.75, "For GCSE French learners, sit interactive Mock Exam papers."],
       [43.52, "Try it now for free!"],
       [45.27, "Available on the App Store."]],
+    starter: [
+      [0.0, "Starter Course."],
+      [1.59, "Learning French for the first time, or returning to French after some time away?"],
+      [6.37, "Learn or refresh your core nouns and phrases: greetings, the alphabet and numbers, and familiar scenes, from the shops and the caf\u00e9 to buses and trains."]],
     listen: "Listen and Learn. Each day begins with today\u2019s words, spoken by native voices and lit up as you hear them. Then a quick quiz checks that you caught the meaning, not just the sound.",
     ear: "Ear Training. Two French words that sound almost the same: you hear one, and tap its side before it lands. It tunes your ear to the sounds English speakers tend to merge, so real speech stops being a blur.",
     // THE OWNER'S LINES ON SPACED REPETITION (29 Nov 2026), first and last
@@ -799,13 +830,13 @@
     today: "Podyglot Today Channel. Fresh French every morning: news, sport and weather channels, with a new edition each day, written for learners from real stories, and spoken at native speed.",
     final: "Start listening today. Podyglot is free to start, on iPhone and iPad. Download it now on the App Store.",
   };
-  const SECONDS = { hero: 47.08, today: 12.4, listen: 11.5, ear: 13.7, memory: 22.4, gcse: 11.5, background: 9.0, final: 7.8 };
+  const SECONDS = { hero: 47.08, starter: 16.4, today: 12.4, listen: 11.5, ear: 13.7, memory: 22.4, gcse: 11.5, background: 9.0, final: 7.8 };
   const pieces = [...document.querySelectorAll('main [data-piece]')];
   const clone = document.querySelector('.loop-clone');
   const caption = document.getElementById('caption');
   const soundBtn = document.getElementById('sound'), playBtn = document.getElementById('play');
   const voices = {};
-  pieces.forEach(p => { const a = new Audio(`voice/${p.dataset.piece}.m4a?v=3`); a.preload = 'auto'; voices[p.dataset.piece] = a; });
+  pieces.forEach(p => { const a = new Audio(`voice/${p.dataset.piece}.m4a?v=4`); a.preload = 'auto'; voices[p.dataset.piece] = a; });
   const barH = () => document.querySelector('.bar').getBoundingClientRect().height;
   const narrow = matchMedia('(max-width: 699px)');
   let soundOn = false, running = false, token = 0, speaking = null, idleTimer = null;
