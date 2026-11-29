@@ -4,10 +4,15 @@
     python3 ads/build.py
 
 Writes ads/index.html (the library and the target apps), and for each target
-app ads/<target>/manifest.json (what the app fetches) and ads/<target>/index.html.
-Fails, writing nothing, if a video is missing or an app names an unknown ad.
+app ads/<target>/manifest-2.json (schema 2: every ad it shows, with the regions
+an ad is limited to; what apps since 29 Nov 2026 fetch), ads/<target>/manifest.json
+(schema 1: what apps released before then fetch; it has no regions, so it leaves
+out every region-limited ad) and ads/<target>/index.html.
+Fails, writing nothing, if a video is missing, an app names an unknown ad or a
+region isn't two capital letters (ISO 3166-1 alpha-2, "GB").
 Running it twice gives the same files.
 """
+import re
 import hashlib
 import html
 import json
@@ -30,6 +35,10 @@ for a in cat["library"]:
         a["bytes"] = os.path.getsize(path)
     if a["product"] not in products:
         faults.append(f"library: {a['id']} names unknown product {a['product']}")
+    for key in ("regions", "notRegions"):
+        codes = a.get(key)
+        if codes is not None and (not codes or any(not re.fullmatch(r"[A-Z]{2}", c) for c in codes)):
+            faults.append(f"library: {a['id']}'s {key} must be ISO 3166-1 alpha-2 codes such as GB, got {codes}")
 for t in cat["targets"]:
     for entry in t["ads"]:
         if entry["ad"] not in library:
@@ -43,12 +52,37 @@ def video_url(a):
     return f"{SITE}/library/{a['file']}"
 
 
-def manifest(t):
+def limited(a):
+    """Whether an ad is shown in some regions only (`regions`, `notRegions`)."""
+    return "regions" in a or "notRegions" in a
+
+
+def every_region(t):
+    """A target that shows every ad wherever it is (the owner's Advert Viewer)."""
+    return t.get("everyRegion", False)
+
+
+def region_note(a):
+    if "regions" in a and "notRegions" in a:
+        return f"only in {', '.join(a['regions'])}, not in {', '.join(a['notRegions'])}"
+    if "regions" in a:
+        return f"only in {', '.join(a['regions'])}"
+    if "notRegions" in a:
+        return f"everywhere but {', '.join(a['notRegions'])}"
+    return "everywhere"
+
+
+def manifest(t, schema):
+    """Schema 2: every ad, each region-limited one naming its regions. Schema 1
+    (apps released before 29 Nov 2026, which know nothing of regions and would
+    show such an ad everywhere): without the region-limited ads."""
     ads = []
     for entry in t["ads"]:
         a = library[entry["ad"]]
         p = products[a["product"]]
-        ads.append({
+        if schema == 1 and limited(a) and not every_region(t):
+            continue
+        ad = {
             "id": a["id"],
             "product": p["name"],
             "title": a["title"],
@@ -64,8 +98,13 @@ def manifest(t):
             # (App Store Connect, App Analytics, Campaigns).
             "tapUrl": f"{p['store']}?ct={t['id']}-{a['id']}",
             "weight": entry.get("weight", 1),
-        })
-    body = {"schema": 1, "app": {"id": t["id"], "name": t["name"], "bundleId": t["bundleId"]}, "ads": ads}
+        }
+        if schema == 2 and not every_region(t):
+            for key in ("regions", "notRegions"):
+                if key in a:
+                    ad[key] = a[key]
+        ads.append(ad)
+    body = {"schema": schema, "app": {"id": t["id"], "name": t["name"], "bundleId": t["bundleId"]}, "ads": ads}
     # The version changes exactly when what the app should show changes, so an
     # app can keep its cached videos until it does.
     body["version"] = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()[:12]
@@ -126,6 +165,7 @@ def ad_card(a, extra=""):
     <video src="{video_url(a)}" controls playsinline preload="metadata"></video>
     <h3>{html.escape(a['title'])}</h3>
     <p>{html.escape(products[a['product']]['name'])}, {a['device']}, {a['width']} x {a['height']}, {a['seconds']} s, {mb:.1f} MB</p>
+    <p>Shown {region_note(a)}</p>
     <p><a href="library/{a['file']}">library/{a['file']}</a>{extra}</p>
   </div>"""
 
@@ -140,7 +180,8 @@ def write(path, text):
 apps = "\n".join(
     f"""  <li><a href="{t['id']}/">{html.escape(t['name'])}</a>
     <p>{html.escape(t['about'])} Shows {len(t['ads'])} ad{'s' if len(t['ads']) != 1 else ''}.
-    Manifest: <code>{SITE}/{t['id']}/manifest.json</code></p></li>"""
+    Manifests: <code>{SITE}/{t['id']}/manifest-2.json</code> (schema 2) and
+    <code>{SITE}/{t['id']}/manifest.json</code> (schema 1, no region-limited ads)</p></li>"""
     for t in cat["targets"])
 cards = "\n".join(ad_card(a) for a in cat["library"])
 write(os.path.join(HERE, "index.html"), page("BaseCodex house ads", f"""<h1>House ads</h1>
@@ -161,14 +202,19 @@ library; each app has a manifest listing the ones it shows.</p>
 
 # EACH TARGET APP: its manifest and a page showing what it plays.
 for t in cat["targets"]:
-    m = manifest(t)
-    write(os.path.join(HERE, t["id"], "manifest.json"), json.dumps(m, indent=2, ensure_ascii=False) + "\n")
+    m = manifest(t, 2)
+    m1 = manifest(t, 1)
+    write(os.path.join(HERE, t["id"], "manifest-2.json"), json.dumps(m, indent=2, ensure_ascii=False) + "\n")
+    write(os.path.join(HERE, t["id"], "manifest.json"), json.dumps(m1, indent=2, ensure_ascii=False) + "\n")
+    regions = (" It shows every ad wherever it is (everyRegion)." if every_region(t) else "")
     cards = "\n".join(
         ad_card(library[e["ad"]], f"<br>Weight {e.get('weight', 1)}").replace('href="library/', 'href="../library/')
         for e in t["ads"])
     write(os.path.join(HERE, t["id"], "index.html"), page(f"{t['name']} house ads", f"""<h1>{html.escape(t['name'])}</h1>
 <p class="lede">{html.escape(t['about'])} Bundle {html.escape(t['bundleId'])}.</p>
-<p class="lede">Manifest: <a href="manifest.json"><code>{SITE}/{t['id']}/manifest.json</code></a> (version {m['version']})</p>
+<p class="lede">Manifest: <a href="manifest-2.json"><code>{SITE}/{t['id']}/manifest-2.json</code></a> (schema 2, version {m['version']});
+for apps released before 29 Nov 2026 <a href="manifest.json"><code>{SITE}/{t['id']}/manifest.json</code></a> (schema 1, version {m1['version']},
+{len(m1['ads'])} of its {len(m['ads'])} ads: no region-limited ones).{regions}</p>
 <section>
 <h2>Ads it shows</h2>
 <div class="ads">

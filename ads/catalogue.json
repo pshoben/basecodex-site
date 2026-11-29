@@ -1,5 +1,5 @@
 {
-  "about": "THE SOURCE OF THE ADS SECTION. Edit this, then run `python3 ads/build.py`: it checks every video and writes ads/index.html, and each target app's index.html and manifest.json. Never edit those by hand.",
+  "about": "THE SOURCE OF THE ADS SECTION. Edit this, then run `python3 ads/build.py`: it checks every video and writes ads/index.html, and each target app's index.html, manifest-2.json (schema 2) and manifest.json (schema 1, without region-limited ads). Never edit those by hand. An ad may name `regions` (ISO 3166-1 alpha-2 codes, such as [\"GB\"]: shown only there) and `notRegions` (never shown there); absent, it's shown everywhere. A target with `everyRegion` true shows every ad wherever it is.",
   "products": {
     "podyglot": {
       "name": "Podyglot",
@@ -89,7 +89,10 @@
       "height": 2348,
       "seconds": 42.2,
       "made": "2026-11-29",
-      "voiceover": "Learn spoken French with Podyglot. GCSE French coming up? The listening paper is where marks slip away. Podyglot has interactive mock exams shaped like the real CCEA papers, with every recording played twice, just like the exam. Rusty, or starting from scratch? The Starter Course brings back the basics: greetings, the alphabet, numbers and everyday scenes. And daily listening and ear training build the skills, a few minutes at a time. Try Podyglot free on the App Store. Family Sharing included."
+      "voiceover": "Learn spoken French with Podyglot. GCSE French coming up? The listening paper is where marks slip away. Podyglot has interactive mock exams shaped like the real CCEA papers, with every recording played twice, just like the exam. Rusty, or starting from scratch? The Starter Course brings back the basics: greetings, the alphabet, numbers and everyday scenes. And daily listening and ear training build the skills, a few minutes at a time. Try Podyglot free on the App Store. Family Sharing included.",
+      "regions": [
+        "GB"
+      ]
     },
     {
       "id": "podyglot-gcse-french-ipad",
@@ -101,7 +104,10 @@
       "height": 1536,
       "seconds": 42.2,
       "made": "2026-11-29",
-      "voiceover": "Learn spoken French with Podyglot. GCSE French coming up? The listening paper is where marks slip away. Podyglot has interactive mock exams shaped like the real CCEA papers, with every recording played twice, just like the exam. Rusty, or starting from scratch? The Starter Course brings back the basics: greetings, the alphabet, numbers and everyday scenes. And daily listening and ear training build the skills, a few minutes at a time. Try Podyglot free on the App Store. Family Sharing included."
+      "voiceover": "Learn spoken French with Podyglot. GCSE French coming up? The listening paper is where marks slip away. Podyglot has interactive mock exams shaped like the real CCEA papers, with every recording played twice, just like the exam. Rusty, or starting from scratch? The Starter Course brings back the basics: greetings, the alphabet, numbers and everyday scenes. And daily listening and ear training build the skills, a few minutes at a time. Try Podyglot free on the App Store. Family Sharing included.",
+      "regions": [
+        "GB"
+      ]
     }
   ],
   "targets": [
@@ -191,7 +197,8 @@
           "ad": "podyglot-44-days",
           "weight": 1
         }
-      ]
+      ],
+      "everyRegion": true
     }
   ]
 }

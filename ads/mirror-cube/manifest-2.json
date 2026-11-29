@@ -1,0 +1,74 @@
+{
+  "schema": 2,
+  "app": {
+    "id": "mirror-cube",
+    "name": "Mirror Cube",
+    "bundleId": "com.pshoben.mirrorcube"
+  },
+  "ads": [
+    {
+      "id": "podyglot-tune-your-ear",
+      "product": "Podyglot",
+      "title": "Understand spoken French: tune your ear",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 39.3,
+        "bytes": 19213287
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-tune-your-ear",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-remember-more",
+      "product": "Podyglot",
+      "title": "Remember more, learn faster: spaced repetition",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-remember-more-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 37.3,
+        "bytes": 17892690
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-remember-more",
+      "weight": 1
+    },
+    {
+      "id": "podyglot-gcse-french",
+      "product": "Podyglot",
+      "title": "GCSE French: mock exams and listening",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-gcse-french-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 42.2,
+        "bytes": 20529184
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-gcse-french",
+      "weight": 1,
+      "regions": [
+        "GB"
+      ]
+    },
+    {
+      "id": "podyglot-14-days",
+      "product": "Podyglot",
+      "title": "14 days free for all your household",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-14-days-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 22.1,
+        "bytes": 11900149
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-14-days",
+      "weight": 1
+    }
+  ],
+  "version": "27b40fe1a1d4"
+}

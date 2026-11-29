@@ -37,21 +37,6 @@
       "weight": 1
     },
     {
-      "id": "podyglot-gcse-french",
-      "product": "Podyglot",
-      "title": "GCSE French: mock exams and listening",
-      "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-gcse-french-iphone.mp4",
-        "device": "iphone",
-        "width": 1080,
-        "height": 2348,
-        "seconds": 42.2,
-        "bytes": 20529184
-      },
-      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-gcse-french",
-      "weight": 1
-    },
-    {
       "id": "podyglot-14-days",
       "product": "Podyglot",
       "title": "14 days free for all your household",
@@ -67,5 +52,5 @@
       "weight": 1
     }
   ],
-  "version": "47b397c2c8c4"
+  "version": "c9bb0730828e"
 }

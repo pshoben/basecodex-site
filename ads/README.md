@@ -5,11 +5,59 @@ Adverts for our own products, shown in our free apps
 
 - `library/`: every video, once. The Podyglot ones are made as
   `docs/HOUSE_ADS.md` in the Podyglot repository describes.
-- `<target>/manifest.json`: what one app shows. The app fetches it, then the
-  videos it names. `<target>/index.html` shows the same list to a person.
+- `<target>/manifest-2.json`: what one app shows (schema 2, with regions).
+  The app fetches it, then the videos it names that are for its region.
+  `<target>/index.html` shows the same list to a person.
+- `<target>/manifest.json`: the same in schema 1, for apps released before
+  29 Nov 2026. They know nothing of regions and would show a region-limited
+  ad everywhere, so it leaves those ads out.
 - `catalogue.json`: the source of all of it. Edit it, run
   `python3 ads/build.py`, commit and push. Never edit a manifest or a page by
   hand.
+
+## Regions (the owner, 29 Nov 2026: "Create an ad portfolio per region, eg uk devices see the GCSE Podyglot ad, but other regions do not see it")
+
+An ad in the catalogue's library may name:
+
+- `regions`: ISO 3166-1 alpha-2 codes (`["GB"]`, the whole UK, Northern
+  Ireland included). It is shown only there.
+- `notRegions`: codes where it is never shown.
+
+Neither: it is shown everywhere. Schema 2 carries both fields on each ad.
+The app decides on the phone, from the phone's Region setting
+(`Locale.current.region`); nothing about the player is sent, and an ad not
+for its region is never downloaded. A phone with no region set sees only the
+ads shown everywhere. A target with `"everyRegion": true` (the owner's Advert
+Viewer) shows every ad wherever it is, and its manifests name no regions.
+
+### The portfolio per region (Monoscopic Pinball and Mirror Cube)
+
+| Region | Ads shown (equal weight) |
+|---|---|
+| GB (the UK) | GCSE French: mock exams and listening; Understand spoken French: tune your ear; Remember more, learn faster; 14 days free for all your household |
+| Everywhere else | Understand spoken French: tune your ear; Remember more, learn faster; 14 days free for all your household |
+| Apps before schema 2 (any region) | as everywhere else |
+
+## The manifest (schema 2)
+
+Schema 1, below, with two optional fields on each ad:
+
+```json
+{
+  "schema": 2,
+  "app": {"id": "quicksilver", "name": "Monoscopic Pinball", "bundleId": "com.basecodex.monoscopic.pinball"},
+  "ads": [{
+    "id": "podyglot-gcse-french",
+    "…": "as schema 1",
+    "regions": ["GB"]
+  }],
+  "version": "…"
+}
+```
+
+- `regions`, `notRegions`: as in the catalogue; absent, everywhere.
+- An app reads `manifest-2.json`, and `manifest.json` only if that can't be
+  fetched.
 
 ## The manifest (schema 1)
 
