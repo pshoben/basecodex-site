@@ -86,6 +86,27 @@
   @media (hover: hover) and (pointer: fine) {
     .store:hover { transform: translateY(-2px) scale(1.04); box-shadow: 0 10px 30px rgba(79,199,188,.35); }
   }
+  /* THE BAR'S BADGE TAKES TURNS (owner, 29 Nov 2026: "Add TRY IT FOR FREE
+     to the download from App Store top banner. FAMILY SHARING / and
+     alternate between the 3 messages with pop slide transition"). Apple's
+     badge is shown as it is; the two messages are pills of its size and
+     look, and all three open the App Store. */
+  .rotor { --bh: 44px; position: relative; height: var(--bh); width: calc(var(--bh) * 2.99); overflow: visible; }
+  .rotor .face {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    opacity: 0; transform: translateY(70%) scale(.7);
+    transition: transform .55s cubic-bezier(.2, 1.6, .4, 1), opacity .3s ease;
+  }
+  .rotor .face.on { opacity: 1; transform: none; }
+  .rotor .face.out { opacity: 0; transform: translateY(-70%) scale(.85); transition: transform .45s ease-in, opacity .35s ease-in; }
+  .bar .rotor img { height: 100%; width: auto; }
+  .rotor .pill {
+    flex-direction: column; gap: 1px;
+    background: #000; border: 1px solid #a6a6a6; border-radius: calc(var(--bh) * .22);
+    color: #fff; text-align: center; line-height: 1;
+  }
+  .rotor .pill small { font-size: calc(var(--bh) * .2); font-weight: 500; letter-spacing: .02em; opacity: .9; }
+  .rotor .pill b { font-size: calc(var(--bh) * .3); font-weight: 800; letter-spacing: .03em; white-space: nowrap; }
   .back { font-size: 13px; color: var(--muted); text-decoration: none; margin-right: 4px; }
   .back:hover { color: var(--ink); }
 
@@ -253,6 +274,7 @@
     .brand span { display: none; }
     .brand img { width: 34px; height: 34px; }
     .store img { height: 40px; }
+    .rotor { --bh: 40px; }
     .back { display: none; }
     .feature { padding: 70px 18px; }
     .row { gap: 34px; }
@@ -277,11 +299,13 @@
     .feature.flip .stage { order: 1; }
     .phone { width: min(36vw, 310px, calc((100vh - 300px) * 540 / 1174)); }
     .store img { height: 48px; }
+    .rotor { --bh: 48px; }
   }
   /* ---------- a laptop or a desktop ---------- */
   @media (min-width: 1100px) {
     :root { --bar-h: 76px; }
     .store img { height: 56px; }
+    .rotor { --bh: 56px; }
     .brand img { width: 44px; height: 44px; border-radius: 10px; }
     .feature { padding: 110px 40px 190px; min-height: 92vh; display: flex; align-items: center; }
     .row { width: 100%; grid-template-columns: 1.1fr .9fr; gap: 90px; }
@@ -359,8 +383,10 @@
   </a>
   <div style="display:flex;align-items:center;gap:14px">
     <a class="back" href="/">&larr; All apps</a>
-    <a class="store" href="https://apps.apple.com/gb/app/podyglot/id6775258823" aria-label="Download Podyglot on the App Store">
-      <img src="app-store-badge.svg" alt="Download on the App Store">
+    <a class="store rotor" href="https://apps.apple.com/gb/app/podyglot/id6775258823" aria-label="Download Podyglot on the App Store: try it for free, with Family Sharing">
+      <span class="face on"><img src="app-store-badge.svg" alt="Download on the App Store"></span>
+      <span class="face pill" aria-hidden="true"><small>On the App Store</small><b>TRY IT FOR FREE</b></span>
+      <span class="face pill" aria-hidden="true"><small>On the App Store</small><b>FAMILY SHARING</b></span>
     </a>
   </div>
 </header>
@@ -824,6 +850,18 @@
   addEventListener('keydown', interrupt);
   addEventListener('mousedown', interrupt);
   setPlay();
+  if (!still) {
+    const faces = [...document.querySelectorAll('.rotor .face')];
+    let f = 0;
+    setInterval(() => {
+      if (document.hidden) return;
+      const out = faces[f];
+      f = (f + 1) % faces.length;
+      out.classList.remove('on'); out.classList.add('out');
+      faces[f].classList.remove('out'); faces[f].classList.add('on');
+      setTimeout(() => out.classList.remove('out'), 600);
+    }, 3200);
+  }
   // the tour sets off by itself a few seconds in (not for a visitor who
   // has asked for less motion: the play button is theirs)
   if (!still) idleTimer = setTimeout(() => run(nearest()), 4000);
