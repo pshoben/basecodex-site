@@ -283,7 +283,7 @@
     .copy > p { font-size: 17px; }
     /* the opening card clear of the splash's words, the tour's controls
        below it */
-    .hero { padding-bottom: 96px; }
+    .hero { padding-bottom: 122px; }
     .hero .card { padding: 20px 18px 20px; border-radius: 24px; }
     h1 { font-size: 30px; }
     .lede { font-size: 15.5px; margin-bottom: 16px; }
@@ -549,6 +549,32 @@
     </div>
   </section>
 
+  <!-- 6. PODYGLOT TODAY -->
+  <section class="feature flip" style="--accent: #ff7a7a" id="today" data-piece="today">
+    <div class="float" data-speed="-0.16" style="top:8%;right:-3%;font-size:min(15vw,190px)">aujourd&rsquo;hui</div>
+    <div class="row">
+      <div class="copy">
+        <div class="label reveal">Podyglot Today</div>
+        <h2 class="reveal d1">Fresh French, every morning.</h2>
+        <p class="reveal d2">News, sport and weather channels with a new edition every day, written for learners from real stories and spoken at native speed. Follow the French line by line, with the English beside it, until you no longer need it.</p>
+        <ul class="benefits">
+          <li class="reveal d1"><b>Always something new</b><span>A fresh edition each morning, so there is always real French you have not heard before.</span></li>
+          <li class="reveal d2"><b>About the real world</b><span>The day&rsquo;s news, the weekend&rsquo;s sport and the weather, written from stories confirmed by independent sources.</span></li>
+          <li class="reveal d3"><b>The way the French hear it</b><span>Native voices at full speed, with a transcript to reveal when you want to check.</span></li>
+        </ul>
+      </div>
+      <div class="stage reveal d1">
+        <div class="glow"></div>
+        <div class="phone" data-tilt>
+          <video muted playsinline loop preload="none" poster="media/today.jpg" style="--poster: url(media/today.jpg)" data-src="media/today.mp4"
+                 aria-label="Podyglot Today: the day's sport plays, its French transcript lit up line by line with the English beside it"></video>
+        </div>
+        <div class="tag t1">Aujourd&rsquo;hui &middot; France</div>
+        <div class="tag t2">News &middot; Sport &middot; M&eacute;t&eacute;o</div>
+      </div>
+    </div>
+  </section>
+
   <section class="final" data-piece="final">
     <img class="icon reveal" src="../podyglot.png" alt="Podyglot app icon: a cartoon face wearing headphones">
     <h2 class="reveal d1">Start listening today.</h2>
@@ -725,15 +751,28 @@
   // caption and heard once the visitor taps for sound. A visitor's own
   // scroll, swipe or key pauses the tour; it carries on after a while.
   const SPIELS = {
-    hero: "Podyglot trains your ear to understand French as it is really spoken. A few minutes a day, at native speed, with a complete GCSE French listening course built in.",
+    // THE OPENING, IN THE OWNER'S WORDS (29 Nov 2026), a caption a sentence,
+    // each shown as it is said: [seconds in, words]
+    hero: [
+      [0.0, "Discover Podyglot, the new system for learning spoken French!"],
+      [4.36, "You won\u2019t believe how quickly it works!"],
+      [7.06, "Just a few minutes a day, and your ear soon tunes in to the unique sounds of spoken French!"],
+      [13.04, "Before long you\u2019ll be listening to French podcasts and keeping up with native speakers, first catching a few phrases, and then understanding everything you hear!"],
+      [22.93, "Travel with confidence: no more embarrassing \u201csorry, I don\u2019t understand\u201d moments!"],
+      [28.45, "Learn while you walk, with Background Listen mode."],
+      [31.83, "Listen to fresh new material every day, with the Podyglot Today news, sport and weather channels."],
+      [38.75, "For GCSE French learners, sit interactive Mock Exam papers."],
+      [43.52, "Try it now for free!"],
+      [45.27, "Available on the App Store."]],
     listen: "Listen and Learn. Each day begins with today\u2019s words, spoken by native voices and lit up as you hear them. Then a quick quiz checks that you caught the meaning, not just the sound.",
     ear: "Ear Training. Two French words that sound almost the same: you hear one, and tap its side before it lands. It tunes your ear to the sounds English speakers tend to merge, so real speech stops being a blur.",
     memory: "Spaced repetition. Left alone, a new phrase fades within days. Podyglot brings it back just before you would forget. Learning, reviewing, fixing, and then it\u2019s baked, and it stays.",
     gcse: "GCSE mode. Choose a mock exam shaped like the real CCEA paper, step through its questions, then sit it on the board\u2019s own clock, with every recording played twice.",
     background: "Background Listen. Put today\u2019s words on repeat with the screen off, while you walk, cook or travel. Easy listening that settles what you learnt today.",
+    today: "Podyglot Today. Fresh French every morning: news, sport and weather channels, with a new edition each day, written for learners from real stories, and spoken at native speed.",
     final: "Start listening today. Podyglot is free to start, on iPhone and iPad. Download it now on the App Store.",
   };
-  const SECONDS = { hero: 10.3, listen: 11.5, ear: 11.1, memory: 12.0, gcse: 11.5, background: 9.0, final: 7.8 };
+  const SECONDS = { hero: 47.08, today: 11.9, listen: 11.5, ear: 11.1, memory: 12.0, gcse: 11.5, background: 9.0, final: 7.8 };
   const pieces = [...document.querySelectorAll('main [data-piece]')];
   const clone = document.querySelector('.loop-clone');
   const caption = document.getElementById('caption');
@@ -768,11 +807,13 @@
     return Math.max(0, topOf(st) - barH() - 12);
   };
   const say = (id, t) => new Promise(async res => {
-    caption.textContent = SPIELS[id];
-    caption.classList.toggle('on', id !== 'hero');
+    const lines = Array.isArray(SPIELS[id]) ? SPIELS[id] : [[0, SPIELS[id]]];
+    caption.textContent = lines[0][1];
+    caption.classList.add('on');
+    const cues = lines.slice(1).map(([at, words]) => setTimeout(() => { if (t === token) caption.textContent = words; }, at * 1000));
     const a = voices[id];
     let done = false, watch = null;
-    const finish = () => { if (!done) { done = true; clearInterval(watch); res(); } };
+    const finish = () => { if (!done) { done = true; clearInterval(watch); cues.forEach(clearTimeout); res(); } };
     if (soundOn) {
       speaking = a;
       try { a.currentTime = 0; await a.play(); a.onended = finish; setTimeout(finish, (SECONDS[id] + 4) * 1000); }
@@ -797,7 +838,7 @@
       const st = stageTo(p);
       if (st !== null && (await wait(2600, t))) await glide(st, t, 1800);
       await talk;
-      if (t !== token || !(await wait(1100, t))) return;
+      if (t !== token || !(await wait(p.dataset.piece === 'hero' ? 3200 : 1100, t))) return;
       caption.classList.remove('on');
       if (i < pieces.length - 1) { i++; continue; }
       // THE END OF THE LINE: down into the hero's double, then back to the
@@ -810,7 +851,7 @@
       const t2 = t;
       const talk2 = say(pieces[0].dataset.piece, t2);
       await talk2;
-      if (!(await wait(1100, t))) return;
+      if (!(await wait(3200, t))) return;
       caption.classList.remove('on');
       i = 1;
     }
