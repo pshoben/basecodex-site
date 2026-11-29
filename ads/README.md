@@ -90,3 +90,18 @@ Schema 1, below, with two optional fields on each ad:
   provider token (`pt`, from App Analytics, Campaigns) is added to the link.
 - The videos stream (`video/mp4`, range requests, the index at the front of
   the file), so `AVPlayer(url:)` plays one directly.
+
+## Short and long (the owner, 29 Nov 2026: "Let's make a 10 sec version of each ad. These are the most common versions. You get one of the longer versions every 10th ad show")
+
+Each Podyglot advert has a 10 second version (`<id>-short`, `length: "short"`
+in the catalogue) beside its full one (`length: "long"`, the default).
+
+- **Weights do it for every app as it is:** in each game the long advert has
+  weight 1 and its 10 second version weight 9, so a pick by weight shows a
+  long one about one time in ten, in schema 1 and schema 2 alike.
+- **`longEvery` says it exactly** (schema 2 only): a target's `longEvery: 10`
+  is in its manifest, and each ad carries its `length`. An app that counts
+  its shows plays a long ad on every 10th (picked by weight among the long
+  ones) and a short one otherwise (by weight among the short ones). The count
+  and the choice are the app's, kept on the phone.
+- The Advert Viewer lists them all, short and long, each its own button.

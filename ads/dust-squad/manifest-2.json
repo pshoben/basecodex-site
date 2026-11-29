@@ -19,7 +19,24 @@
         "bytes": 19213287
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-tune-your-ear",
-      "weight": 1
+      "weight": 1,
+      "length": "long"
+    },
+    {
+      "id": "podyglot-tune-your-ear-short",
+      "product": "Podyglot",
+      "title": "Understand spoken French: tune your ear (10 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-short-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 10.0,
+        "bytes": 4209940
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-tune-your-ear-short",
+      "weight": 9,
+      "length": "short"
     },
     {
       "id": "podyglot-remember-more",
@@ -34,7 +51,24 @@
         "bytes": 17892690
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-remember-more",
-      "weight": 1
+      "weight": 1,
+      "length": "long"
+    },
+    {
+      "id": "podyglot-remember-more-short",
+      "product": "Podyglot",
+      "title": "Remember more, learn faster: spaced repetition (10 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-remember-more-short-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 10.0,
+        "bytes": 4119909
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-remember-more-short",
+      "weight": 9,
+      "length": "short"
     },
     {
       "id": "podyglot-gcse-french",
@@ -52,7 +86,27 @@
       "weight": 1,
       "regions": [
         "GB"
-      ]
+      ],
+      "length": "long"
+    },
+    {
+      "id": "podyglot-gcse-french-short",
+      "product": "Podyglot",
+      "title": "GCSE French: mock exams (10 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-gcse-french-short-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 10.0,
+        "bytes": 4241690
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-gcse-french-short",
+      "weight": 9,
+      "regions": [
+        "GB"
+      ],
+      "length": "short"
     },
     {
       "id": "podyglot-14-days",
@@ -67,8 +121,26 @@
         "bytes": 11900149
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-14-days",
-      "weight": 1
+      "weight": 1,
+      "length": "long"
+    },
+    {
+      "id": "podyglot-14-days-short",
+      "product": "Podyglot",
+      "title": "14 days free for all your household (10 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-14-days-short-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 10.0,
+        "bytes": 4014868
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-14-days-short",
+      "weight": 9,
+      "length": "short"
     }
   ],
-  "version": "530880e2a2fa"
+  "longEvery": 10,
+  "version": "9ad3b8a78058"
 }

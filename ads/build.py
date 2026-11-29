@@ -39,7 +39,11 @@ for a in cat["library"]:
         codes = a.get(key)
         if codes is not None and (not codes or any(not re.fullmatch(r"[A-Z]{2}", c) for c in codes)):
             faults.append(f"library: {a['id']}'s {key} must be ISO 3166-1 alpha-2 codes such as GB, got {codes}")
+    if a.get("length", "long") not in ("short", "long"):
+        faults.append(f"library: {a['id']}'s length must be short or long, got {a['length']}")
 for t in cat["targets"]:
+    if "longEvery" in t and (not isinstance(t["longEvery"], int) or t["longEvery"] < 1):
+        faults.append(f"{t['id']}: longEvery must be a whole number of shows, got {t['longEvery']}")
     for entry in t["ads"]:
         if entry["ad"] not in library:
             faults.append(f"{t['id']}: unknown ad {entry['ad']}")
@@ -103,8 +107,13 @@ def manifest(t, schema):
             for key in ("regions", "notRegions"):
                 if key in a:
                     ad[key] = a[key]
+        if schema == 2:
+            # 10 s or the full length (29 Nov 2026): see longEvery
+            ad["length"] = a.get("length", "long")
         ads.append(ad)
     body = {"schema": schema, "app": {"id": t["id"], "name": t["name"], "bundleId": t["bundleId"]}, "ads": ads}
+    if schema == 2 and "longEvery" in t:
+        body["longEvery"] = t["longEvery"]
     # The version changes exactly when what the app should show changes, so an
     # app can keep its cached videos until it does.
     body["version"] = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()[:12]

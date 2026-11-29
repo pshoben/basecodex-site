@@ -22,6 +22,21 @@
       "weight": 1
     },
     {
+      "id": "podyglot-tune-your-ear-short",
+      "product": "Podyglot",
+      "title": "Understand spoken French: tune your ear (10 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-short-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 10.0,
+        "bytes": 4209940
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-tune-your-ear-short",
+      "weight": 9
+    },
+    {
       "id": "podyglot-remember-more",
       "product": "Podyglot",
       "title": "Remember more, learn faster: spaced repetition",
@@ -37,6 +52,21 @@
       "weight": 1
     },
     {
+      "id": "podyglot-remember-more-short",
+      "product": "Podyglot",
+      "title": "Remember more, learn faster: spaced repetition (10 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-remember-more-short-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 10.0,
+        "bytes": 4119909
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-remember-more-short",
+      "weight": 9
+    },
+    {
       "id": "podyglot-14-days",
       "product": "Podyglot",
       "title": "14 days free for all your household",
@@ -50,7 +80,22 @@
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-14-days",
       "weight": 1
+    },
+    {
+      "id": "podyglot-14-days-short",
+      "product": "Podyglot",
+      "title": "14 days free for all your household (10 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-14-days-short-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 10.0,
+        "bytes": 4014868
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=dust-squad-podyglot-14-days-short",
+      "weight": 9
     }
   ],
-  "version": "eabc8d25d8b2"
+  "version": "0ea489426c88"
 }
