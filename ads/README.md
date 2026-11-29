@@ -56,6 +56,25 @@ basecodex.com and the ad is held at weight 0 in the games (never downloaded
 nor shown); the Advert Viewer shows it. Once it's listed: its `store` to
 `https://apps.apple.com/app/id<id>` and the games' weights to 1.
 
+Remade the same day (PINAD2). The owner: "The pinball ad should be 10secs
+only, no need for longer one. Use the mad music from the game, no need for
+voiceover", and "Add a popover download from App Store to the last couple of
+secs of pinball ad." One version only, still exactly 10.0 s: the game's own
+music (its start tune into its LEVEL COMPLETE fanfare for each table, played
+fast on its own synth) over the tables' sounds, never silent; from 8.15 s a
+"Download on the App Store" card pops in over the end card's scores and
+pulses (drawn in the badge's style, not Apple's badge: the game isn't listed
+yet). It has `lingers: 0`, so it's gone as its video ends: 10 s on screen.
+
+## Lingers (schema 2, 29 Nov 2026)
+
+An ad in the library may name `lingers`: the seconds it stays on screen
+after its voiceover ends (found in its soundtrack; after its video ends if it
+has none). Absent, the app's own (5 s in the Flatiron games). `0`: it goes as
+its video ends, whatever its soundtrack (an advert with music to its last
+frame, which the app would take for a voice). Schema 2 carries it on that ad;
+schema 1 never does (those apps keep their 5 s).
+
 ## The manifest (schema 2)
 
 Schema 1, below, with two optional fields on each ad:

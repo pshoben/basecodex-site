@@ -41,6 +41,8 @@ for a in cat["library"]:
             faults.append(f"library: {a['id']}'s {key} must be ISO 3166-1 alpha-2 codes such as GB, got {codes}")
     if a.get("length", "long") not in ("short", "long"):
         faults.append(f"library: {a['id']}'s length must be short or long, got {a['length']}")
+    if "lingers" in a and (isinstance(a["lingers"], bool) or not isinstance(a["lingers"], (int, float)) or a["lingers"] < 0):
+        faults.append(f"library: {a['id']}'s lingers must be seconds (0 or more), got {a['lingers']}")
 for t in cat["targets"]:
     if "longEvery" in t and (not isinstance(t["longEvery"], int) or t["longEvery"] < 1):
         faults.append(f"{t['id']}: longEvery must be a whole number of shows, got {t['longEvery']}")
@@ -110,6 +112,10 @@ def manifest(t, schema):
         if schema == 2:
             # 10 s or the full length (29 Nov 2026): see longEvery
             ad["length"] = a.get("length", "long")
+            # Seconds it stays after its voice (or video) ends; 0: it goes as
+            # its video ends (29 Nov 2026, PINAD2). Absent: the app's own (5 s).
+            if "lingers" in a:
+                ad["lingers"] = a["lingers"]
         ads.append(ad)
     body = {"schema": schema, "app": {"id": t["id"], "name": t["name"], "bundleId": t["bundleId"]}, "ads": ads}
     if schema == 2 and "longEvery" in t:

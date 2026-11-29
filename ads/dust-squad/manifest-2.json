@@ -150,13 +150,14 @@
         "width": 1080,
         "height": 2348,
         "seconds": 10.0,
-        "bytes": 5811782
+        "bytes": 5902234
       },
       "tapUrl": "https://basecodex.com/?ct=dust-squad-monoscopic-pinball-play-free",
       "weight": 0,
-      "length": "short"
+      "length": "short",
+      "lingers": 0
     }
   ],
   "longEvery": 10,
-  "version": "14ec18a6e3bc"
+  "version": "ab50f05549da"
 }

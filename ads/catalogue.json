@@ -242,8 +242,9 @@
       "height": 2348,
       "seconds": 10.0,
       "made": "2026-11-29",
-      "voiceover": "None: the game's own sound (the three tables' LEVEL COMPLETE fanfares).",
-      "length": "short"
+      "voiceover": "None (the owner, 2026-11-29: \"Use the mad music from the game, no need for voiceover\"): the game's own music, its start tune into its LEVEL COMPLETE fanfare for each table, over the tables' own sounds; a Download on the App Store card over the end card.",
+      "length": "short",
+      "lingers": 0
     }
   ],
   "targets": [
