@@ -206,3 +206,14 @@ file after its content, `<ad>-<shape>-<first 8 of its SHA-1>.mp4`, points
 the catalogue entry at it, removes the file it replaced and runs build.py.
 The same video keeps its name; any change is a new name, which no cache
 holds. The December offer's six are the first so named.
+
+## Lessons (30 Nov 2026)
+
+The owner: "Can you make a portrait format version of the very first starter
+lesson. Use Serena premium voice." Starter Course lessons as 9:16 videos to
+watch (for YouTube Shorts, TikTok and Reels), filed under a collection
+starting "Lessons" ("Lessons: Starter Course"), which the Advert Viewer
+shows in its own Lessons tab and plays in the system player. The Advert
+Viewer only; no game lists them. Made by the Podyglot repo's
+`wordprep/ads/lesson_video.py` from a recording of the lesson on the owner's
+iPhone (its docs/HOUSE_ADS.md section 8).

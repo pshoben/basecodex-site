@@ -738,7 +738,24 @@
       "weight": 1,
       "collection": "A/B test: Sutherland",
       "length": "long"
+    },
+    {
+      "id": "podyglot-lesson-alphabet",
+      "product": "Podyglot",
+      "title": "Starter Course 1: The Alphabet, A, B, C (3 min 52 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-alphabet-iphone-c8a7f933.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 232.0,
+        "bytes": 48951634
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-alphabet",
+      "weight": 1,
+      "collection": "Lessons: Starter Course",
+      "length": "long"
     }
   ],
-  "version": "d0c98e31fda7"
+  "version": "5fae5bd446c7"
 }
