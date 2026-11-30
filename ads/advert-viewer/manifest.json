@@ -469,7 +469,39 @@
       "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "weight": 1,
       "collection": "December offer: PODYGLOT90"
+    },
+    {
+      "id": "podyglot-december-sutherland",
+      "product": "Podyglot",
+      "title": "December offer, 90 days free: a present, as Rory Sutherland would have it (34 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-iphone-6647ef7a.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 33.8,
+        "bytes": 18300130
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "December offer: PODYGLOT90"
+    },
+    {
+      "id": "podyglot-december-sutherland-ipad",
+      "product": "Podyglot",
+      "title": "December offer, 90 days free: a present, as Rory Sutherland would have it (34 s) (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-ipad-7f89e044.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 33.8,
+        "bytes": 21988913
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "December offer: PODYGLOT90"
     }
   ],
-  "version": "69caee3de27c"
+  "version": "be16cc221625"
 }
