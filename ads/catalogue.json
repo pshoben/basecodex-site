@@ -650,30 +650,128 @@
     {
       "id": "podyglot-lesson-alphabet",
       "product": "podyglot",
-      "title": "Starter Course 1: The Alphabet, A, B, C (2 min 32 s)",
-      "file": "podyglot-lesson-alphabet-iphone-d43ed98b.mp4",
+      "title": "Alphabet 1: A, B, C (2 min 12 s)",
+      "file": "podyglot-lesson-alphabet-iphone-6521346c.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 1920,
-      "seconds": 152.1,
+      "seconds": 131.8,
       "made": "2026-11-30",
-      "collection": "Lessons: Starter Course",
+      "collection": "Lessons: The Alphabet",
       "length": "long",
-      "voiceover": "First Sounds, its A B C sections (the alphabet, A with an and the circumflex, A with ai and au, B, C, the alphabet again), Serena Premium on the owner's iPhone, each word list read once, no exercises; closing: This lesson was brought to you by Podyglot. In the next video, the letters D, E and F."
+      "voiceover": "First Sounds, its alphabet and letter sections for A, B, C, Serena Premium on the owner's iPhone, each word list read once, no exercises, no recap; closing: This lesson was brought to you by Podyglot. In the next video, the letters D, E and F."
     },
     {
       "id": "podyglot-lesson-def",
       "product": "podyglot",
-      "title": "Starter Course 2: The Alphabet, D, E, F (1 min 59 s)",
-      "file": "podyglot-lesson-def-iphone-07378602.mp4",
+      "title": "Alphabet 2: D, E, F (1 min 42 s)",
+      "file": "podyglot-lesson-def-iphone-32399d48.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 1920,
-      "seconds": 119.4,
+      "seconds": 102.3,
       "made": "2026-11-30",
-      "collection": "Lessons: Starter Course",
+      "collection": "Lessons: The Alphabet",
       "length": "long",
-      "voiceover": "More Sounds, its D E F sections (the alphabet, D, E with é and è, F, the alphabet again), the same way; closing: This lesson was brought to you by Podyglot. In the next video, the letters G, H and I."
+      "voiceover": "More Sounds, its alphabet and letter sections for D, E, F, Serena Premium on the owner's iPhone, each word list read once, no exercises, no recap; closing: This lesson was brought to you by Podyglot. In the next video, the letters G, H and I."
+    },
+    {
+      "id": "podyglot-lesson-ghi",
+      "product": "podyglot",
+      "title": "Alphabet 3: G, H, I (1 min 45 s)",
+      "file": "podyglot-lesson-ghi-iphone-49f05db6.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 104.7,
+      "made": "2026-11-30",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "Sounds & Numbers, its alphabet and letter sections for G, H, I, Serena Premium on the owner's iPhone, each word list read once, no exercises, no recap; closing: This lesson was brought to you by Podyglot. In the next video, the letters J, K and L."
+    },
+    {
+      "id": "podyglot-lesson-jkl",
+      "product": "podyglot",
+      "title": "Alphabet 4: J, K, L (1 min 43 s)",
+      "file": "podyglot-lesson-jkl-iphone-2c1f107e.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 102.7,
+      "made": "2026-11-30",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "The Past, its alphabet and letter sections for J, K, L, Serena Premium on the owner's iPhone, each word list read once, no exercises, no recap; closing: This lesson was brought to you by Podyglot. In the next video, the letters M, N and O."
+    },
+    {
+      "id": "podyglot-lesson-mno",
+      "product": "podyglot",
+      "title": "Alphabet 5: M, N, O (1 min 42 s)",
+      "file": "podyglot-lesson-mno-iphone-fe079597.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 101.8,
+      "made": "2026-11-30",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "First Verb, its alphabet and letter sections for M, N, O, Serena Premium on the owner's iPhone, each word list read once, no exercises, no recap; closing: This lesson was brought to you by Podyglot. In the next video, the letters P, Q and R."
+    },
+    {
+      "id": "podyglot-lesson-pqr",
+      "product": "podyglot",
+      "title": "Alphabet 6: P, Q, R (1 min 46 s)",
+      "file": "podyglot-lesson-pqr-iphone-d18fd30f.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 106.1,
+      "made": "2026-11-30",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "More Letters, its alphabet and letter sections for P, Q, R, Serena Premium on the owner's iPhone, each word list read once, no exercises, no recap; closing: This lesson was brought to you by Podyglot. In the next video, the letters S, T and U."
+    },
+    {
+      "id": "podyglot-lesson-stu",
+      "product": "podyglot",
+      "title": "Alphabet 7: S, T, U (1 min 43 s)",
+      "file": "podyglot-lesson-stu-iphone-dcb78aff.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 102.6,
+      "made": "2026-11-30",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "Vowels, its alphabet and letter sections for S, T, U, Serena Premium on the owner's iPhone, each word list read once, no exercises, no recap; closing: This lesson was brought to you by Podyglot. In the next video, the letters V, W and X."
+    },
+    {
+      "id": "podyglot-lesson-vwx",
+      "product": "podyglot",
+      "title": "Alphabet 8: V, W, X (1 min 55 s)",
+      "file": "podyglot-lesson-vwx-iphone-eb3a8281.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 115.0,
+      "made": "2026-11-30",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "The Future, its alphabet and letter sections for V, W, X, Serena Premium on the owner's iPhone, each word list read once, no exercises, no recap; closing: This lesson was brought to you by Podyglot. In the next video, the last two letters, Y and Z."
+    },
+    {
+      "id": "podyglot-lesson-yz",
+      "product": "podyglot",
+      "title": "Alphabet 9: Y, Z (1 min 17 s)",
+      "file": "podyglot-lesson-yz-iphone-d59e1a56.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 77.1,
+      "made": "2026-11-30",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "Z!, its alphabet and letter sections for Y, Z, Serena Premium on the owner's iPhone, each word list read once, no exercises, no recap; closing: This lesson was brought to you by Podyglot. That completes the French alphabet."
     }
   ],
   "targets": [
@@ -996,6 +1094,34 @@
         },
         {
           "ad": "podyglot-lesson-def",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-ghi",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-jkl",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-mno",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-pqr",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-stu",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-vwx",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-yz",
           "weight": 1
         }
       ],
