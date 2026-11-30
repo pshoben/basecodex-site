@@ -61,7 +61,7 @@
 <div class="wrap">
 <nav><a href="/">&larr; Podyglot</a> &middot; <strong>Privacy Policy</strong> &middot; <a href="/terms">Terms of Use</a></nav>
 <h1>Podyglot Privacy Policy</h1>
-<p class="updated">Last updated 17 October 2026</p>
+<p class="updated">Last updated 30 November 2026</p>
 <div class="contents"><strong>Contents</strong><ol>
 <li><a href="#the-short-version">The short version</a></li>
 <li><a href="#1-who-we-are">1. Who we are</a></li>
@@ -88,7 +88,9 @@
 </li>
 <li>Your lessons, answers and scores stay on your iPhone and in your own iCloud account. We cannot see them.
 </li>
-<li>We run a small subscription service. It keeps a record of your subscription, your Podyglot name, your invites, circles and classes, the level numbers you reach, and, only while you are on a family board, a short summary of your progress for the people on it. It knows you by a code, not by your name or email address.
+<li>We run a small subscription service. It keeps a record of your subscription, your Podyglot name, your invites, circles and classes, and, only while you are on a family board, a short summary of your progress for the people on it. It knows you by a code, not by your name or email address.
+</li>
+<li>From version 1.2 the app also sends anonymous install reports: which setup steps an installation of the app has reached, the levels it completes, and any voice that failed to start. They carry a random code for that installation, never anything that identifies you, and we delete them after 90 days. See section 4.15.
 </li>
 <li>We never receive your Apple ID, your email address or your payment details. Apple handles all payments.
 </li>
@@ -205,8 +207,9 @@
 <p><strong>If you are a teacher,</strong> we record your teacher code, your class, its join code and seats, whether your free term renews, and the actions you take in the class.</p>
 <p><strong>Why.</strong> So teachers can give pupils free access and see who is in their class.</p>
 <h3 id="4-7-levels-you-complete">4.7 Levels you complete</h3>
-<p>Your course is divided into levels. When you complete a level, the app tells our service the language and the level number. Our service records the time. Nothing else about your learning is sent.</p>
-<p><strong>Why.</strong> Completing a level can earn your household a gift token. If you are in a class, your teacher sees your level.</p>
+<p>Your course is divided into levels. Up to version 1.1, when you completed a level, the app told our service the language and the level number under your Podyglot account code, and our service recorded the time. Nothing else about your learning was sent.</p>
+<p>From version 1.2 the app no longer does this. A level you complete is part of the install reports in section 4.15, which are not linked to you.</p>
+<p><strong>Why (up to version 1.1).</strong> Completing a level could earn your household a gift token. If you were in a class, your teacher saw your level.</p>
 <h3 id="4-8-family-boards">4.8 Family boards</h3>
 <p>The person who pays for Podyglot can open a family board and send its code to whoever they like. You join only if you enter the code, ask, and they let you in. The app tells you exactly what is shared before anything is sent.</p>
 <p><strong>What.</strong> For the board: who opened it, its code, who asked to join, who was let in, turned down, taken off or left, and when. For each member, while they share a board with someone else, a summary their app works out: the level they are on, their plan day in each mode, how many of the last seven days they studied, today's progress rings, the number of words they have met in each mode, and the day it was worked out. Only numbers and a few fixed words. Never your answers, the words or phrases themselves, or your subscription.</p>
@@ -249,6 +252,26 @@
 </li>
 <li>Our subscription service does not store your IP address. It uses it only briefly, in memory, to limit how many requests one connection can make. Cloudflare, which passes traffic to our service, also sees it (section 7).
 </li></ul>
+<h3 id="4-15-install-reports">4.15 Install reports (from version 1.2)</h3>
+<p>To find out where people get stuck when they start using Podyglot, and where the app lets them down, the app sends our service short reports about how far this installation of the app has got.</p>
+<p><strong>The install code.</strong> On first launch the app makes a random code for this installation and keeps it in your iPhone's keychain, on this iPhone only: it is not copied to your other devices through iCloud Keychain. It stays the same when you update the app, or delete it and install it again on the same iPhone. A new iPhone gets a new code. The code is not made from your Apple Account, your iCloud account or your Podyglot account code, and it is never sent together with any of them, so we cannot tell whose installation a report comes from.</p>
+<p><strong>What a report contains.</strong> The install code, the app's version and build number, your iPhone model and iOS version, the language of your course, and a list of events. Each event has the time it happened and how many days after the first launch that was. The events are:</p>
+<ul>
+<li>setup steps: the first launch, the welcome screen, starting setup, each voice the app needs being missing and then installed (with how long that took), and finishing setup,
+</li>
+<li>your first lesson and the first part of your daily plan you finish, and which kind each was,
+</li>
+<li>each level you complete (the level number, once for each language),
+</li>
+<li>the end of the free start, and the start of a plan (a free trial, a subscription or a shared plan), and which kind,
+</li>
+<li>each time a voice needs more than one try to start, or does not start: which screen and which voice, how long it waited, and whether Low Power Mode was on or the iPhone was hot.
+</li></ul>
+<p>A report contains no answers, no words or phrases you have met, no name, no email address and no Podyglot name.</p>
+<p><strong>When.</strong> On the first day, each event as it happens. After that, at most one batch a day. If you are offline, reports wait on your iPhone and are sent later.</p>
+<p><strong>How long.</strong> Our service deletes each report automatically 90 days after it arrives.</p>
+<p><strong>Why.</strong> To see where people give up in their first days, for example while waiting for a voice to download, and to find and fix problems with speech.</p>
+<p>As with every request, our service uses the IP address a report comes from only briefly, and does not store it (section 4.14).</p>
 <hr>
 <h2 id="5-what-other-people-can-see">5. What other people can see</h2>
 <ul>
@@ -288,6 +311,7 @@
 <tr><td>Family board progress summaries</td><td>Consent: you choose to join a board and can leave at any time, which deletes them.</td></tr>
 <tr><td>The device check, request limits, account locks, and keeping records of free offers</td><td>Legitimate interests: preventing fraud and abuse, and keeping reliable records.</td></tr>
 <tr><td>Crash reports</td><td>Legitimate interests: finding and fixing bugs.</td></tr>
+<tr><td>Install reports</td><td>Legitimate interests: finding where the app lets learners down, and fixing it. They are not linked to you.</td></tr>
 <tr><td>Daily content downloads</td><td>Contract: delivering the content the app offers.</td></tr>
 <tr><td>Emails you send us</td><td>Legitimate interests: answering you.</td></tr>
 </tbody></table></div>
@@ -335,6 +359,7 @@
 <tr><td>Podyglot names</td><td>Permanently, so a name is never given to anyone else.</td></tr>
 <tr><td>Family board progress summaries</td><td>The latest only, and only while you share a family board with someone. Deleted when you leave, are taken off, or the board is closed.</td></tr>
 <tr><td>Crash reports</td><td>Nothing deletes them automatically at the moment. Ask us and we will delete the reports linked to you (section 12).</td></tr>
+<tr><td>Install reports</td><td>90 days, then deleted automatically.</td></tr>
 <tr><td>Our service's technical logs</td><td>About 30 days.</td></tr>
 <tr><td>Database restore copies kept by Neon</td><td>Up to 7 days.</td></tr>
 <tr><td>Emails</td><td>As long as we need them to help you.</td></tr>
@@ -387,12 +412,13 @@
 <hr>
 <h2 id="12-deleting-your-data">12. Deleting your data</h2>
 <p>There is no button in the app that deletes your data. This is what you can do today.</p>
-<p><strong>On your iPhone.</strong> Delete the app. This removes your learning progress and settings from that iPhone. iOS may keep a few small technical items in the iPhone's keychain, such as a random device code and a reference to the security key. They contain no name and are used only if you install Podyglot again.</p>
+<p><strong>On your iPhone.</strong> Delete the app. This removes your learning progress and settings from that iPhone. iOS may keep a few small technical items in the iPhone's keychain, such as a random device code, the random install code (section 4.15) and a reference to the security key. They contain no name and are used only if you install Podyglot again.</p>
 <p><strong>In iCloud.</strong> First delete Podyglot from every device that has it. If a device still has your progress, it will upload its copy again. Then, in the Settings app, tap your name, then iCloud, then Manage Account Storage, then Podyglot, then Delete Data from iCloud.</p>
 <p><strong>Your subscription.</strong> Cancel it in the Settings app: tap your name, then Subscriptions. Cancelling stops payments. It does not delete any records.</p>
 <p><strong>Family boards.</strong> Leaving every family board you are on (Settings, Family board) deletes your progress summary from our service at once.</p>
 <p><strong>Our subscription service.</strong> Deleting the app or your iCloud data does not touch what our subscription service holds. For that, email stan@basecodex.com with your Podyglot name. Our records are append-only (section 9), so deleting them is a manual job for us. We will remove, or permanently disconnect from you, the entries that relate to you. We may keep what we must, for example to honour a subscription or free period that is still running, to deal with a refund, or to make sure the same free offer is not claimed twice. Your Podyglot name will be retired and never given to anyone else. We will tell you what we kept and why.</p>
 <p><strong>Crash reports.</strong> Email us and we will delete the reports linked to your Podyglot account code.</p>
+<p><strong>Install reports.</strong> These are not linked to you, so we cannot find yours from your name or account code. They are deleted automatically 90 days after they arrive.</p>
 <p><strong>Information Apple holds,</strong> such as your purchases and your Apple Account: see <a href="https://privacy.apple.com">privacy.apple.com</a>.</p>
 <hr>
 <h2 id="13-how-we-protect-your-information">13. How we protect your information</h2>
