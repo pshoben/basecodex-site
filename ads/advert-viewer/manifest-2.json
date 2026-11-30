@@ -470,7 +470,7 @@
     {
       "id": "podyglot-december-ogilvy",
       "product": "Podyglot",
-      "title": "December offer, 90 days free: the facts, as Ogilvy would have it (29 s)",
+      "title": "Ogilvy A: problem, promise, proof (29 s)",
       "video": {
         "url": "https://basecodex.com/ads/library/podyglot-december-ogilvy-iphone-1bb8755d.mp4",
         "device": "iphone",
@@ -481,13 +481,13 @@
       },
       "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "weight": 1,
-      "collection": "December offer: PODYGLOT90",
+      "collection": "A/B test: Ogilvy",
       "length": "long"
     },
     {
       "id": "podyglot-december-ogilvy-ipad",
       "product": "Podyglot",
-      "title": "December offer, 90 days free: the facts, as Ogilvy would have it (29 s) (iPad, landscape)",
+      "title": "Ogilvy A: problem, promise, proof (29 s) (iPad, landscape)",
       "video": {
         "url": "https://basecodex.com/ads/library/podyglot-december-ogilvy-ipad-de770e8f.mp4",
         "device": "ipad",
@@ -498,13 +498,13 @@
       },
       "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "weight": 1,
-      "collection": "December offer: PODYGLOT90",
+      "collection": "A/B test: Ogilvy",
       "length": "long"
     },
     {
       "id": "podyglot-december-sutherland",
       "product": "Podyglot",
-      "title": "December offer, 90 days free: a present, as Rory Sutherland would have it (34 s)",
+      "title": "Sutherland A: smile and nod, a present (34 s)",
       "video": {
         "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-iphone-e29ca2c7.mp4",
         "device": "iphone",
@@ -515,13 +515,13 @@
       },
       "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "weight": 1,
-      "collection": "December offer: PODYGLOT90",
+      "collection": "A/B test: Sutherland",
       "length": "long"
     },
     {
       "id": "podyglot-december-sutherland-ipad",
       "product": "Podyglot",
-      "title": "December offer, 90 days free: a present, as Rory Sutherland would have it (34 s) (iPad, landscape)",
+      "title": "Sutherland A: smile and nod, a present (34 s) (iPad, landscape)",
       "video": {
         "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-ipad-f9f82c55.mp4",
         "device": "ipad",
@@ -532,9 +532,213 @@
       },
       "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "weight": 1,
-      "collection": "December offer: PODYGLOT90",
+      "collection": "A/B test: Sutherland",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-december-ogilvy-howto",
+      "product": "Podyglot",
+      "title": "Ogilvy B: how to, in three steps (31 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-ogilvy-howto-iphone-7a2316bb.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 31.4,
+        "bytes": 15142020
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "A/B test: Ogilvy",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-december-ogilvy-howto-ipad",
+      "product": "Podyglot",
+      "title": "Ogilvy B: how to, in three steps (31 s) (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-ogilvy-howto-ipad-a66d8443.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 31.4,
+        "bytes": 18521207
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "A/B test: Ogilvy",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-december-ogilvy-facts",
+      "product": "Podyglot",
+      "title": "Ogilvy C: the specific facts (32 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-ogilvy-facts-iphone-d4027c24.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 32.5,
+        "bytes": 15757846
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "A/B test: Ogilvy",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-december-ogilvy-facts-ipad",
+      "product": "Podyglot",
+      "title": "Ogilvy C: the specific facts (32 s) (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-ogilvy-facts-ipad-5c685951.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 32.5,
+        "bytes": 19267205
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "A/B test: Ogilvy",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-december-ogilvy-gcse",
+      "product": "Podyglot",
+      "title": "Ogilvy D: GCSE French this year? (32 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-ogilvy-gcse-iphone-c4a87345.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 32.4,
+        "bytes": 15807034
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "A/B test: Ogilvy",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-december-ogilvy-gcse-ipad",
+      "product": "Podyglot",
+      "title": "Ogilvy D: GCSE French this year? (32 s) (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-ogilvy-gcse-ipad-616c3ab2.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 32.4,
+        "bytes": 19209801
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "A/B test: Ogilvy",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-december-sutherland-dont",
+      "product": "Podyglot",
+      "title": "Sutherland B: don't download Podyglot (26 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-dont-iphone-78dc7482.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 26.0,
+        "bytes": 14088815
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "A/B test: Sutherland",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-december-sutherland-dont-ipad",
+      "product": "Podyglot",
+      "title": "Sutherland B: don't download Podyglot (26 s) (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-dont-ipad-ad477749.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 26.0,
+        "bytes": 16793966
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "A/B test: Sutherland",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-december-sutherland-rusty",
+      "product": "Podyglot",
+      "title": "Sutherland C: your school French is still in there (25 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-rusty-iphone-aa28f46e.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 25.3,
+        "bytes": 13640324
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "A/B test: Sutherland",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-december-sutherland-rusty-ipad",
+      "product": "Podyglot",
+      "title": "Sutherland C: your school French is still in there (25 s) (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-rusty-ipad-19e7fb67.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 25.3,
+        "bytes": 16243370
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "A/B test: Sutherland",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-december-sutherland-give",
+      "product": "Podyglot",
+      "title": "Sutherland D: give it to someone off to France (27 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-give-iphone-8fb4662b.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 26.6,
+        "bytes": 14391548
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "A/B test: Sutherland",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-december-sutherland-give-ipad",
+      "product": "Podyglot",
+      "title": "Sutherland D: give it to someone off to France (27 s) (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-give-ipad-2b07907c.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 26.6,
+        "bytes": 17154589
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "A/B test: Sutherland",
       "length": "long"
     }
   ],
-  "version": "1230d4a0e8c5"
+  "version": "ee0fe813caf8"
 }

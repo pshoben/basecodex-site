@@ -410,14 +410,14 @@
     {
       "id": "podyglot-december-ogilvy",
       "product": "podyglot",
-      "title": "December offer, 90 days free: the facts, as Ogilvy would have it (29 s)",
+      "title": "Ogilvy A: problem, promise, proof (29 s)",
       "file": "podyglot-december-ogilvy-iphone-1bb8755d.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
       "seconds": 29.2,
       "made": "2026-11-30",
-      "collection": "December offer: PODYGLOT90",
+      "collection": "A/B test: Ogilvy",
       "length": "long",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "voiceover": "Learn spoken French with Podyglot. Most people who learn French can read it, but can't follow it when it's spoken at full speed. Podyglot trains your ear on real French from native voices, a few minutes a day. Each phrase comes back just before you would forget it, so it sticks. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December."
@@ -425,14 +425,14 @@
     {
       "id": "podyglot-december-ogilvy-ipad",
       "product": "podyglot",
-      "title": "December offer, 90 days free: the facts, as Ogilvy would have it (29 s) (iPad, landscape)",
+      "title": "Ogilvy A: problem, promise, proof (29 s) (iPad, landscape)",
       "file": "podyglot-december-ogilvy-ipad-de770e8f.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
       "seconds": 29.2,
       "made": "2026-11-30",
-      "collection": "December offer: PODYGLOT90",
+      "collection": "A/B test: Ogilvy",
       "length": "long",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "voiceover": "Learn spoken French with Podyglot. Most people who learn French can read it, but can't follow it when it's spoken at full speed. Podyglot trains your ear on real French from native voices, a few minutes a day. Each phrase comes back just before you would forget it, so it sticks. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December."
@@ -440,14 +440,14 @@
     {
       "id": "podyglot-december-sutherland",
       "product": "podyglot",
-      "title": "December offer, 90 days free: a present, as Rory Sutherland would have it (34 s)",
+      "title": "Sutherland A: smile and nod, a present (34 s)",
       "file": "podyglot-december-sutherland-iphone-e29ca2c7.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
       "seconds": 33.8,
       "made": "2026-11-30",
-      "collection": "December offer: PODYGLOT90",
+      "collection": "A/B test: Sutherland",
       "length": "long",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "voiceover": "Learn spoken French with Podyglot. You know that moment in France, when someone answers you in fast French, and all you can do is smile and nod? Podyglot won't make you fluent by January. But a few minutes a day trains your ear to keep up. So this Christmas, we're giving you a present: ninety days of Podyglot, free. There are only five hundred, and they're gone on the thirty first of December. The code is Podyglot ninety. Tap to unwrap yours."
@@ -455,17 +455,197 @@
     {
       "id": "podyglot-december-sutherland-ipad",
       "product": "podyglot",
-      "title": "December offer, 90 days free: a present, as Rory Sutherland would have it (34 s) (iPad, landscape)",
+      "title": "Sutherland A: smile and nod, a present (34 s) (iPad, landscape)",
       "file": "podyglot-december-sutherland-ipad-f9f82c55.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
       "seconds": 33.8,
       "made": "2026-11-30",
-      "collection": "December offer: PODYGLOT90",
+      "collection": "A/B test: Sutherland",
       "length": "long",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "voiceover": "Learn spoken French with Podyglot. You know that moment in France, when someone answers you in fast French, and all you can do is smile and nod? Podyglot won't make you fluent by January. But a few minutes a day trains your ear to keep up. So this Christmas, we're giving you a present: ninety days of Podyglot, free. There are only five hundred, and they're gone on the thirty first of December. The code is Podyglot ninety. Tap to unwrap yours."
+    },
+    {
+      "id": "podyglot-december-ogilvy-howto",
+      "product": "podyglot",
+      "file": "podyglot-december-ogilvy-howto-iphone-7a2316bb.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 2348,
+      "made": "2026-11-30",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "title": "Ogilvy B: how to, in three steps (31 s)",
+      "seconds": 31.4,
+      "collection": "A/B test: Ogilvy",
+      "voiceover": "Learn spoken French with Podyglot. How to understand French when it's spoken fast, in three steps. One. Listen to real French from native voices, for a few minutes a day. Two. Train your ear on the sounds English speakers mix up. Three. Review each phrase just before you would forget it. Start today, free for ninety days, with the code Podyglot ninety. Tap to claim it, by the thirty first of December."
+    },
+    {
+      "id": "podyglot-december-ogilvy-howto-ipad",
+      "product": "podyglot",
+      "file": "podyglot-december-ogilvy-howto-ipad-a66d8443.mp4",
+      "device": "ipad",
+      "width": 2048,
+      "height": 1536,
+      "made": "2026-11-30",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "title": "Ogilvy B: how to, in three steps (31 s) (iPad, landscape)",
+      "seconds": 31.4,
+      "collection": "A/B test: Ogilvy",
+      "voiceover": "Learn spoken French with Podyglot. How to understand French when it's spoken fast, in three steps. One. Listen to real French from native voices, for a few minutes a day. Two. Train your ear on the sounds English speakers mix up. Three. Review each phrase just before you would forget it. Start today, free for ninety days, with the code Podyglot ninety. Tap to claim it, by the thirty first of December."
+    },
+    {
+      "id": "podyglot-december-ogilvy-facts",
+      "product": "podyglot",
+      "file": "podyglot-december-ogilvy-facts-iphone-d4027c24.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 2348,
+      "made": "2026-11-30",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "title": "Ogilvy C: the specific facts (32 s)",
+      "seconds": 32.5,
+      "collection": "A/B test: Ogilvy",
+      "voiceover": "Learn spoken French with Podyglot. Every phrase in Podyglot is spoken by a native French voice, at full speed. Every morning there's a new edition of French news, sport and weather. The mock exams are shaped like the real C C E A papers, with every recording played twice. And it keeps playing with your screen off. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December."
+    },
+    {
+      "id": "podyglot-december-ogilvy-facts-ipad",
+      "product": "podyglot",
+      "file": "podyglot-december-ogilvy-facts-ipad-5c685951.mp4",
+      "device": "ipad",
+      "width": 2048,
+      "height": 1536,
+      "made": "2026-11-30",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "title": "Ogilvy C: the specific facts (32 s) (iPad, landscape)",
+      "seconds": 32.5,
+      "collection": "A/B test: Ogilvy",
+      "voiceover": "Learn spoken French with Podyglot. Every phrase in Podyglot is spoken by a native French voice, at full speed. Every morning there's a new edition of French news, sport and weather. The mock exams are shaped like the real C C E A papers, with every recording played twice. And it keeps playing with your screen off. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December."
+    },
+    {
+      "id": "podyglot-december-ogilvy-gcse",
+      "product": "podyglot",
+      "file": "podyglot-december-ogilvy-gcse-iphone-c4a87345.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 2348,
+      "made": "2026-11-30",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "title": "Ogilvy D: GCSE French this year? (32 s)",
+      "seconds": 32.4,
+      "collection": "A/B test: Ogilvy",
+      "voiceover": "Learn spoken French with Podyglot. If your child is sitting G C S E French, the listening paper is where marks slip away. Podyglot has interactive mock exams shaped like the real C C E A papers, with every recording played twice, just like the exam. And a few minutes of listening every day builds the skill behind every mark. Free for ninety days for the whole family, with the code Podyglot ninety. Tap to claim it by the thirty first of December."
+    },
+    {
+      "id": "podyglot-december-ogilvy-gcse-ipad",
+      "product": "podyglot",
+      "file": "podyglot-december-ogilvy-gcse-ipad-616c3ab2.mp4",
+      "device": "ipad",
+      "width": 2048,
+      "height": 1536,
+      "made": "2026-11-30",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "title": "Ogilvy D: GCSE French this year? (32 s) (iPad, landscape)",
+      "seconds": 32.4,
+      "collection": "A/B test: Ogilvy",
+      "voiceover": "Learn spoken French with Podyglot. If your child is sitting G C S E French, the listening paper is where marks slip away. Podyglot has interactive mock exams shaped like the real C C E A papers, with every recording played twice, just like the exam. And a few minutes of listening every day builds the skill behind every mark. Free for ninety days for the whole family, with the code Podyglot ninety. Tap to claim it by the thirty first of December."
+    },
+    {
+      "id": "podyglot-december-sutherland-dont",
+      "product": "podyglot",
+      "file": "podyglot-december-sutherland-dont-iphone-78dc7482.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 2348,
+      "made": "2026-11-30",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "title": "Sutherland B: don't download Podyglot (26 s)",
+      "seconds": 26.0,
+      "collection": "A/B test: Sutherland",
+      "voiceover": "Learn spoken French with Podyglot. Don't download Podyglot. Unless you'd like to understand what French people are actually saying. It takes a few minutes a day. Less time than queuing for a croissant. And this Christmas it's our present: ninety days free, with the code Podyglot ninety. Only five hundred. Tap to unwrap yours."
+    },
+    {
+      "id": "podyglot-december-sutherland-dont-ipad",
+      "product": "podyglot",
+      "file": "podyglot-december-sutherland-dont-ipad-ad477749.mp4",
+      "device": "ipad",
+      "width": 2048,
+      "height": 1536,
+      "made": "2026-11-30",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "title": "Sutherland B: don't download Podyglot (26 s) (iPad, landscape)",
+      "seconds": 26.0,
+      "collection": "A/B test: Sutherland",
+      "voiceover": "Learn spoken French with Podyglot. Don't download Podyglot. Unless you'd like to understand what French people are actually saying. It takes a few minutes a day. Less time than queuing for a croissant. And this Christmas it's our present: ninety days free, with the code Podyglot ninety. Only five hundred. Tap to unwrap yours."
+    },
+    {
+      "id": "podyglot-december-sutherland-rusty",
+      "product": "podyglot",
+      "file": "podyglot-december-sutherland-rusty-iphone-aa28f46e.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 2348,
+      "made": "2026-11-30",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "title": "Sutherland C: your school French is still in there (25 s)",
+      "seconds": 25.3,
+      "collection": "A/B test: Sutherland",
+      "voiceover": "Learn spoken French with Podyglot. The French you learned at school is still in there. It just can't keep up when the French speak at full speed. Podyglot brings it back by ear, a few minutes a day. Our Christmas present to you: ninety days free, with the code Podyglot ninety. Only five hundred, until the thirty first of December."
+    },
+    {
+      "id": "podyglot-december-sutherland-rusty-ipad",
+      "product": "podyglot",
+      "file": "podyglot-december-sutherland-rusty-ipad-19e7fb67.mp4",
+      "device": "ipad",
+      "width": 2048,
+      "height": 1536,
+      "made": "2026-11-30",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "title": "Sutherland C: your school French is still in there (25 s) (iPad, landscape)",
+      "seconds": 25.3,
+      "collection": "A/B test: Sutherland",
+      "voiceover": "Learn spoken French with Podyglot. The French you learned at school is still in there. It just can't keep up when the French speak at full speed. Podyglot brings it back by ear, a few minutes a day. Our Christmas present to you: ninety days free, with the code Podyglot ninety. Only five hundred, until the thirty first of December."
+    },
+    {
+      "id": "podyglot-december-sutherland-give",
+      "product": "podyglot",
+      "file": "podyglot-december-sutherland-give-iphone-8fb4662b.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 2348,
+      "made": "2026-11-30",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "title": "Sutherland D: give it to someone off to France (27 s)",
+      "seconds": 26.6,
+      "collection": "A/B test: Sutherland",
+      "voiceover": "Learn spoken French with Podyglot. Know someone who's off to France next year? Give them a present that costs you nothing: ninety days of Podyglot, free. It trains their ear to understand real French, a few minutes a day. Send them the code Podyglot ninety. Or keep it for yourself. Only five hundred, until the thirty first of December."
+    },
+    {
+      "id": "podyglot-december-sutherland-give-ipad",
+      "product": "podyglot",
+      "file": "podyglot-december-sutherland-give-ipad-2b07907c.mp4",
+      "device": "ipad",
+      "width": 2048,
+      "height": 1536,
+      "made": "2026-11-30",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "title": "Sutherland D: give it to someone off to France (27 s) (iPad, landscape)",
+      "seconds": 26.6,
+      "collection": "A/B test: Sutherland",
+      "voiceover": "Learn spoken French with Podyglot. Know someone who's off to France next year? Give them a present that costs you nothing: ninety days of Podyglot, free. It trains their ear to understand real French, a few minutes a day. Send them the code Podyglot ninety. Or keep it for yourself. Only five hundred, until the thirty first of December."
     }
   ],
   "targets": [
@@ -732,6 +912,54 @@
         },
         {
           "ad": "podyglot-december-sutherland-ipad",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-ogilvy-howto",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-ogilvy-howto-ipad",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-ogilvy-facts",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-ogilvy-facts-ipad",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-ogilvy-gcse",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-ogilvy-gcse-ipad",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-sutherland-dont",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-sutherland-dont-ipad",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-sutherland-rusty",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-sutherland-rusty-ipad",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-sutherland-give",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-sutherland-give-ipad",
           "weight": 1
         }
       ],
