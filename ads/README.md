@@ -194,3 +194,15 @@ the code filled in
 Their collection is "December offer: PODYGLOT90". The Advert Viewer lists
 them; no game does yet. PODYGLOT90 runs out at 500 redemptions or on 31 Dec
 2026: take them out of every target by then.
+
+## A re-made advert gets a new file name (30 Nov 2026)
+
+The owner: "Give it a new name then." This host caches every file for up to
+10 minutes, so a video re-published under its old name can be handed out
+old after the manifest says new (the Advert Viewer kept the first December
+sleigh bells that way; a game would too). So a rendered advert is published
+with the Podyglot repo's `wordprep/ads/publish_adverts.py`, which names each
+file after its content, `<ad>-<shape>-<first 8 of its SHA-1>.mp4`, points
+the catalogue entry at it, removes the file it replaced and runs build.py.
+The same video keeps its name; any change is a new name, which no cache
+holds. The December offer's six are the first so named.

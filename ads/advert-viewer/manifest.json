@@ -347,7 +347,7 @@
       "product": "Podyglot",
       "title": "December offer, 90 days free: Tune your ear (18 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-ear-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-december-ear-iphone-589db0af.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
@@ -363,7 +363,7 @@
       "product": "Podyglot",
       "title": "December offer, 90 days free: Tune your ear (18 s) (iPad, landscape)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-ear-ipad.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-december-ear-ipad-5d4b3681.mp4",
         "device": "ipad",
         "width": 2048,
         "height": 1536,
@@ -379,7 +379,7 @@
       "product": "Podyglot",
       "title": "December offer, 90 days free: Remember more (18 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-remember-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-december-remember-iphone-aec46ba7.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
@@ -395,7 +395,7 @@
       "product": "Podyglot",
       "title": "December offer, 90 days free: Remember more (18 s) (iPad, landscape)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-remember-ipad.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-december-remember-ipad-ca8c0298.mp4",
         "device": "ipad",
         "width": 2048,
         "height": 1536,
@@ -411,7 +411,7 @@
       "product": "Podyglot",
       "title": "December offer, 90 days free: GCSE French (18 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-gcse-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-december-gcse-iphone-ea2a51e5.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
@@ -427,7 +427,7 @@
       "product": "Podyglot",
       "title": "December offer, 90 days free: GCSE French (18 s) (iPad, landscape)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-gcse-ipad.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-december-gcse-ipad-5f9edf78.mp4",
         "device": "ipad",
         "width": 2048,
         "height": 1536,
@@ -439,5 +439,5 @@
       "collection": "December offer: PODYGLOT90"
     }
   ],
-  "version": "06c48c304603"
+  "version": "c8e3ebb0c596"
 }
