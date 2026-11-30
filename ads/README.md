@@ -176,7 +176,10 @@ each one based on the existing advert but with animated pretty, semi
 transparent falling snowflakes and a sticker stuck in saying Black Friday All
 December and the 90 day code, add them to the Advert Viewer."
 
-Three 15 s adverts, `podyglot-december-ear`, `-remember` and `-gcse`, each
+Three 18 s adverts (15 s at first; 18 s since the owner's closing line,
+"Redeem this December offer on the App Store, to claim your ninety days
+free, for all your household!", and the Starter Course's padlocks popping
+open in a wave, both 30 Nov 2026), `podyglot-december-ear`, `-remember` and `-gcse`, each
 an iPhone and an iPad cut (made by the Podyglot repo's
 `wordprep/ads/feature_adverts.py`): snow falling over the whole advert, a red
 "BLACK FRIDAY / ALL DECEMBER / 90 DAYS FREE / CODE PODYGLOT90" sticker on the
