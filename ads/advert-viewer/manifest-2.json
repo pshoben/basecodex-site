@@ -375,7 +375,7 @@
         "width": 1080,
         "height": 2348,
         "seconds": 18.0,
-        "bytes": 9548600
+        "bytes": 9548065
       },
       "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "weight": 1,
@@ -392,7 +392,7 @@
         "width": 2048,
         "height": 1536,
         "seconds": 18.0,
-        "bytes": 11729989
+        "bytes": 11729442
       },
       "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "weight": 1,
@@ -409,7 +409,7 @@
         "width": 1080,
         "height": 2348,
         "seconds": 18.0,
-        "bytes": 9562291
+        "bytes": 9565455
       },
       "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "weight": 1,
@@ -426,7 +426,7 @@
         "width": 2048,
         "height": 1536,
         "seconds": 18.0,
-        "bytes": 11746435
+        "bytes": 11749611
       },
       "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "weight": 1,
@@ -443,7 +443,7 @@
         "width": 1080,
         "height": 2348,
         "seconds": 18.0,
-        "bytes": 9514632
+        "bytes": 9513000
       },
       "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "weight": 1,
@@ -460,7 +460,7 @@
         "width": 2048,
         "height": 1536,
         "seconds": 18.0,
-        "bytes": 11754809
+        "bytes": 11753177
       },
       "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "weight": 1,
@@ -468,5 +468,5 @@
       "length": "short"
     }
   ],
-  "version": "f5f80635a6f8"
+  "version": "39f5b10fdc65"
 }
