@@ -279,7 +279,92 @@
       "hidden": true,
       "length": "short",
       "lingers": 0
+    },
+    {
+      "id": "podyglot-appstore-1-understand",
+      "product": "Podyglot",
+      "title": "App Store preview 1: Listen and Learn first",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-appstore-1-understand.mp4",
+        "device": "iphone",
+        "width": 886,
+        "height": 1920,
+        "seconds": 29.1,
+        "bytes": 21337855
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-appstore-1-understand",
+      "weight": 1,
+      "collection": "App Store: Podyglot",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-appstore-2-remember",
+      "product": "Podyglot",
+      "title": "App Store preview 2: Ear Training first",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-appstore-2-remember.mp4",
+        "device": "iphone",
+        "width": 886,
+        "height": 1920,
+        "seconds": 28.7,
+        "bytes": 20827051
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-appstore-2-remember",
+      "weight": 1,
+      "collection": "App Store: Podyglot",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-appstore-3-gcse",
+      "product": "Podyglot",
+      "title": "App Store preview 3: GCSE mock exams first",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-appstore-3-gcse.mp4",
+        "device": "iphone",
+        "width": 886,
+        "height": 1920,
+        "seconds": 29.1,
+        "bytes": 19662782
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-appstore-3-gcse",
+      "weight": 1,
+      "collection": "App Store: Podyglot",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-appstore-ipad-portrait",
+      "product": "Podyglot",
+      "title": "App Store preview, iPad portrait: Today Channel first",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-appstore-ipad-portrait.mp4",
+        "device": "ipad",
+        "width": 1200,
+        "height": 1600,
+        "seconds": 28.8,
+        "bytes": 13089286
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-appstore-ipad-portrait",
+      "weight": 1,
+      "collection": "App Store: Podyglot",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-appstore-ipad-landscape",
+      "product": "Podyglot",
+      "title": "App Store preview, iPad landscape: Starter Course first",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-appstore-ipad-landscape.mp4",
+        "device": "ipad",
+        "width": 1600,
+        "height": 1200,
+        "seconds": 29.9,
+        "bytes": 18018121
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-appstore-ipad-landscape",
+      "weight": 1,
+      "collection": "App Store: Podyglot",
+      "length": "long"
     }
   ],
-  "version": "63645ad16c4d"
+  "version": "a43dbc672920"
 }

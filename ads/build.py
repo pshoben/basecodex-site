@@ -126,6 +126,12 @@ def manifest(t, schema):
         }
         if hidden(a):
             ad["hidden"] = True
+        # A collection (30 Nov 2026): what the Advert Viewer files it under
+        # ("App Store: Podyglot" for the App Store previews); absent, a house
+        # advert. Never given to a game: those videos are listed for the
+        # viewer only.
+        if "collection" in a:
+            ad["collection"] = a["collection"]
         if schema == 2 and not every_region(t):
             for key in ("regions", "notRegions"):
                 if key in a:

@@ -246,6 +246,76 @@
       "length": "short",
       "lingers": 0,
       "hidden": true
+    },
+    {
+      "id": "podyglot-appstore-1-understand",
+      "product": "podyglot",
+      "title": "App Store preview 1: Listen and Learn first",
+      "file": "podyglot-appstore-1-understand.mp4",
+      "device": "iphone",
+      "width": 886,
+      "height": 1920,
+      "seconds": 29.1,
+      "made": "2026-11-30",
+      "collection": "App Store: Podyglot",
+      "length": "long",
+      "voiceover": "Learn spoken French with Podyglot, then all six features, one in the spotlight (the App Store previews on version 1.2.1)."
+    },
+    {
+      "id": "podyglot-appstore-2-remember",
+      "product": "podyglot",
+      "title": "App Store preview 2: Ear Training first",
+      "file": "podyglot-appstore-2-remember.mp4",
+      "device": "iphone",
+      "width": 886,
+      "height": 1920,
+      "seconds": 28.7,
+      "made": "2026-11-30",
+      "collection": "App Store: Podyglot",
+      "length": "long",
+      "voiceover": "Learn spoken French with Podyglot, then all six features, one in the spotlight (the App Store previews on version 1.2.1)."
+    },
+    {
+      "id": "podyglot-appstore-3-gcse",
+      "product": "podyglot",
+      "title": "App Store preview 3: GCSE mock exams first",
+      "file": "podyglot-appstore-3-gcse.mp4",
+      "device": "iphone",
+      "width": 886,
+      "height": 1920,
+      "seconds": 29.1,
+      "made": "2026-11-30",
+      "collection": "App Store: Podyglot",
+      "length": "long",
+      "voiceover": "Learn spoken French with Podyglot, then all six features, one in the spotlight (the App Store previews on version 1.2.1)."
+    },
+    {
+      "id": "podyglot-appstore-ipad-portrait",
+      "product": "podyglot",
+      "title": "App Store preview, iPad portrait: Today Channel first",
+      "file": "podyglot-appstore-ipad-portrait.mp4",
+      "device": "ipad",
+      "width": 1200,
+      "height": 1600,
+      "seconds": 28.8,
+      "made": "2026-11-30",
+      "collection": "App Store: Podyglot",
+      "length": "long",
+      "voiceover": "Learn spoken French with Podyglot, then all six features, one in the spotlight (the App Store previews on version 1.2.1)."
+    },
+    {
+      "id": "podyglot-appstore-ipad-landscape",
+      "product": "podyglot",
+      "title": "App Store preview, iPad landscape: Starter Course first",
+      "file": "podyglot-appstore-ipad-landscape.mp4",
+      "device": "ipad",
+      "width": 1600,
+      "height": 1200,
+      "seconds": 29.9,
+      "made": "2026-11-30",
+      "collection": "App Store: Podyglot",
+      "length": "long",
+      "voiceover": "Learn spoken French with Podyglot, then all six features, one in the spotlight (the App Store previews on version 1.2.1)."
     }
   ],
   "targets": [
@@ -452,6 +522,26 @@
         },
         {
           "ad": "monoscopic-pinball-play-free",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-appstore-1-understand",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-appstore-2-remember",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-appstore-3-gcse",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-appstore-ipad-portrait",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-appstore-ipad-landscape",
           "weight": 1
         }
       ],
