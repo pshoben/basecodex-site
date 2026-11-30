@@ -437,7 +437,39 @@
       "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "weight": 1,
       "collection": "December offer: PODYGLOT90"
+    },
+    {
+      "id": "podyglot-december-ogilvy",
+      "product": "Podyglot",
+      "title": "December offer, 90 days free: the facts, as Ogilvy would have it (29 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-ogilvy-iphone-1bb8755d.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 29.2,
+        "bytes": 13952416
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "December offer: PODYGLOT90"
+    },
+    {
+      "id": "podyglot-december-ogilvy-ipad",
+      "product": "Podyglot",
+      "title": "December offer, 90 days free: the facts, as Ogilvy would have it (29 s) (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-ogilvy-ipad-de770e8f.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 29.2,
+        "bytes": 17092483
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "December offer: PODYGLOT90"
     }
   ],
-  "version": "2f9956f3aa2c"
+  "version": "8a2558e488ab"
 }

@@ -406,6 +406,36 @@
       "length": "short",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "voiceover": "Learn spoken French with Podyglot. Mock exams for G C S E French listening. New to French? Start with the Starter Course. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!"
+    },
+    {
+      "id": "podyglot-december-ogilvy",
+      "product": "podyglot",
+      "title": "December offer, 90 days free: the facts, as Ogilvy would have it (29 s)",
+      "file": "podyglot-december-ogilvy-iphone-1bb8755d.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 2348,
+      "seconds": 29.2,
+      "made": "2026-11-30",
+      "collection": "December offer: PODYGLOT90",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "voiceover": "Learn spoken French with Podyglot. Most people who learn French can read it, but can't follow it when it's spoken at full speed. Podyglot trains your ear on real French from native voices, a few minutes a day. Each phrase comes back just before you would forget it, so it sticks. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December."
+    },
+    {
+      "id": "podyglot-december-ogilvy-ipad",
+      "product": "podyglot",
+      "title": "December offer, 90 days free: the facts, as Ogilvy would have it (29 s) (iPad, landscape)",
+      "file": "podyglot-december-ogilvy-ipad-de770e8f.mp4",
+      "device": "ipad",
+      "width": 2048,
+      "height": 1536,
+      "seconds": 29.2,
+      "made": "2026-11-30",
+      "collection": "December offer: PODYGLOT90",
+      "length": "long",
+      "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "voiceover": "Learn spoken French with Podyglot. Most people who learn French can read it, but can't follow it when it's spoken at full speed. Podyglot trains your ear on real French from native voices, a few minutes a day. Each phrase comes back just before you would forget it, so it sticks. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December."
     }
   ],
   "targets": [
@@ -656,6 +686,14 @@
         },
         {
           "ad": "podyglot-december-gcse-ipad",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-ogilvy",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-december-ogilvy-ipad",
           "weight": 1
         }
       ],
