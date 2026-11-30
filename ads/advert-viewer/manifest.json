@@ -341,7 +341,103 @@
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-appstore-ipad-landscape",
       "weight": 1,
       "collection": "App Store: Podyglot"
+    },
+    {
+      "id": "podyglot-december-ear",
+      "product": "Podyglot",
+      "title": "December offer, 90 days free: Tune your ear (15 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-ear-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 15.0,
+        "bytes": 7780577
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "December offer: PODYGLOT90"
+    },
+    {
+      "id": "podyglot-december-ear-ipad",
+      "product": "Podyglot",
+      "title": "December offer, 90 days free: Tune your ear (15 s) (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-ear-ipad.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 15.0,
+        "bytes": 9499182
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "December offer: PODYGLOT90"
+    },
+    {
+      "id": "podyglot-december-remember",
+      "product": "Podyglot",
+      "title": "December offer, 90 days free: Remember more (15 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-remember-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 15.0,
+        "bytes": 7770450
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "December offer: PODYGLOT90"
+    },
+    {
+      "id": "podyglot-december-remember-ipad",
+      "product": "Podyglot",
+      "title": "December offer, 90 days free: Remember more (15 s) (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-remember-ipad.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 15.0,
+        "bytes": 9458126
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "December offer: PODYGLOT90"
+    },
+    {
+      "id": "podyglot-december-gcse",
+      "product": "Podyglot",
+      "title": "December offer, 90 days free: GCSE French (15 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-gcse-iphone.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 2348,
+        "seconds": 15.0,
+        "bytes": 7784234
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "December offer: PODYGLOT90"
+    },
+    {
+      "id": "podyglot-december-gcse-ipad",
+      "product": "Podyglot",
+      "title": "December offer, 90 days free: GCSE French (15 s) (iPad, landscape)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-december-gcse-ipad.mp4",
+        "device": "ipad",
+        "width": 2048,
+        "height": 1536,
+        "seconds": 15.0,
+        "bytes": 9460160
+      },
+      "tapUrl": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
+      "weight": 1,
+      "collection": "December offer: PODYGLOT90"
     }
   ],
-  "version": "231864297760"
+  "version": "c3be26f82bfd"
 }

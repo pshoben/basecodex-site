@@ -46,6 +46,8 @@ for a in cat["library"]:
         faults.append(f"library: {a['id']}'s length must be short or long, got {a['length']}")
     if "hidden" in a and not isinstance(a["hidden"], bool):
         faults.append(f"library: {a['id']}'s hidden must be true or false, got {a['hidden']}")
+    if "tap" in a and not str(a["tap"]).startswith("https://apps.apple.com/"):
+        faults.append(f"library: {a['id']}'s tap must be an App Store link (https://apps.apple.com/...), got {a['tap']}")
     if "lingers" in a and (isinstance(a["lingers"], bool) or not isinstance(a["lingers"], (int, float)) or a["lingers"] < 0):
         faults.append(f"library: {a['id']}'s lingers must be seconds (0 or more), got {a['lingers']}")
 for t in cat["targets"]:
@@ -120,8 +122,10 @@ def manifest(t, schema):
                 "bytes": a["bytes"],
             },
             # The campaign token says which app and which ad sent an install
-            # (App Store Connect, App Analytics, Campaigns).
-            "tapUrl": f"{p['store']}?ct={t['id']}-{a['id']}",
+            # (App Store Connect, App Analytics, Campaigns). An ad's own `tap`
+            # (30 Nov 2026), an App Store link of its own, wins: the December
+            # offer's adverts open Apple's redeem page with PODYGLOT90 filled in.
+            "tapUrl": a.get("tap") or f"{p['store']}?ct={t['id']}-{a['id']}",
             "weight": entry.get("weight", 1),
         }
         if hidden(a):

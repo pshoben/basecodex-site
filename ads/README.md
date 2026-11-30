@@ -167,3 +167,23 @@ in the catalogue) beside its full one (`length: "long"`, the default).
   ones) and a short one otherwise (by weight among the short ones). The count
   and the choice are the app's, kept on the phone.
 - The Advert Viewer lists them all, short and long, each its own button.
+
+## The December offer, and an advert's own tap (30 Nov 2026)
+
+The owner: "We just need to make a new advert with the offer text and link to
+the redeem url. Can you make 3 versions of that video advert: 15 seconds,
+each one based on the existing advert but with animated pretty, semi
+transparent falling snowflakes and a sticker stuck in saying Black Friday All
+December and the 90 day code, add them to the Advert Viewer."
+
+Three 15 s adverts, `podyglot-december-ear`, `-remember` and `-gcse`, each
+an iPhone and an iPad cut (made by the Podyglot repo's
+`wordprep/ads/feature_adverts.py`): snow falling over the whole advert, a red
+"BLACK FRIDAY / ALL DECEMBER / 90 DAYS FREE / CODE PODYGLOT90" sticker on the
+phone, and an end card with the code. They carry `tap`, an App Store link of
+their own that replaces the product's store link: Apple's redeem page with
+the code filled in
+(`https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90`).
+Their collection is "December offer: PODYGLOT90". The Advert Viewer lists
+them; no game does yet. PODYGLOT90 runs out at 500 redemptions or on 31 Dec
+2026: take them out of every target by then.
