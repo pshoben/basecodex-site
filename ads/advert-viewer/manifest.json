@@ -697,19 +697,35 @@
     {
       "id": "podyglot-lesson-alphabet",
       "product": "Podyglot",
-      "title": "Starter Course 1: The Alphabet, A, B, C (3 min 52 s)",
+      "title": "Starter Course 1: The Alphabet, A, B, C (2 min 32 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-lesson-alphabet-iphone-c8a7f933.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-alphabet-iphone-d43ed98b.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 1920,
-        "seconds": 232.0,
-        "bytes": 48951634
+        "seconds": 152.1,
+        "bytes": 34139946
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-alphabet",
       "weight": 1,
       "collection": "Lessons: Starter Course"
+    },
+    {
+      "id": "podyglot-lesson-def",
+      "product": "Podyglot",
+      "title": "Starter Course 2: The Alphabet, D, E, F (1 min 59 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-def-iphone-07378602.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 119.4,
+        "bytes": 28216727
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-def",
+      "weight": 1,
+      "collection": "Lessons: Starter Course"
     }
   ],
-  "version": "b1c50970016b"
+  "version": "2aec4f7c1fe7"
 }

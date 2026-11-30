@@ -650,16 +650,30 @@
     {
       "id": "podyglot-lesson-alphabet",
       "product": "podyglot",
-      "title": "Starter Course 1: The Alphabet, A, B, C (3 min 52 s)",
-      "file": "podyglot-lesson-alphabet-iphone-c8a7f933.mp4",
+      "title": "Starter Course 1: The Alphabet, A, B, C (2 min 32 s)",
+      "file": "podyglot-lesson-alphabet-iphone-d43ed98b.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 1920,
-      "seconds": 232.0,
+      "seconds": 152.1,
       "made": "2026-11-30",
       "collection": "Lessons: Starter Course",
       "length": "long",
-      "voiceover": "First Sounds, its A B C sections (the alphabet, A, an and the circumflex, A with ai and au, B, C, the alphabet again), played on the owner's iPhone with Serena Premium narrating, every exercise skipped."
+      "voiceover": "First Sounds, its A B C sections (the alphabet, A with an and the circumflex, A with ai and au, B, C, the alphabet again), Serena Premium on the owner's iPhone, each word list read once, no exercises; closing: This lesson was brought to you by Podyglot. In the next video, the letters D, E and F."
+    },
+    {
+      "id": "podyglot-lesson-def",
+      "product": "podyglot",
+      "title": "Starter Course 2: The Alphabet, D, E, F (1 min 59 s)",
+      "file": "podyglot-lesson-def-iphone-07378602.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 119.4,
+      "made": "2026-11-30",
+      "collection": "Lessons: Starter Course",
+      "length": "long",
+      "voiceover": "More Sounds, its D E F sections (the alphabet, D, E with é and è, F, the alphabet again), the same way; closing: This lesson was brought to you by Podyglot. In the next video, the letters G, H and I."
     }
   ],
   "targets": [
@@ -978,6 +992,10 @@
         },
         {
           "ad": "podyglot-lesson-alphabet",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-def",
           "weight": 1
         }
       ],
