@@ -181,9 +181,13 @@ Three 18 s adverts (15 s at first; 18 s since the owner's closing line,
 free, for all your household!", and the Starter Course's padlocks popping
 open in a wave, both 30 Nov 2026), `podyglot-december-ear`, `-remember` and `-gcse`, each
 an iPhone and an iPad cut (made by the Podyglot repo's
-`wordprep/ads/feature_adverts.py`): snow falling over the whole advert, a red
-"BLACK FRIDAY / ALL DECEMBER / 90 DAYS FREE / CODE PODYGLOT90" sticker on the
-phone, and an end card with the code. They carry `tap`, an App Store link of
+`wordprep/ads/feature_adverts.py`): snow falling over the whole advert,
+sleigh bells (synthesised) jingling on repeat under the voice, a red
+"BLACK FRIDAY / ALL DECEMBER / 90 DAYS FREE / CODE PODYGLOT90" sticker
+modelled in 3D with a holographic border, peeled and stuck down on the phone
+and later peeled off and stuck down again on the end card, and a Christmas
+ribbon that wraps the end card, pulls tight and ties in a bow in front of
+the camera, its loose ends curling into bouncing helices (owner, 30 Nov 2026). They carry `tap`, an App Store link of
 their own that replaces the product's store link: Apple's redeem page with
 the code filled in
 (`https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90`).
