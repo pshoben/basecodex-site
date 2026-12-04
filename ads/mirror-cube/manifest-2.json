@@ -11,15 +11,33 @@
       "product": "Podyglot",
       "title": "Understand spoken French: tune your ear",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-iphone-56c856cf.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
         "seconds": 39.3,
-        "bytes": 19213287
+        "bytes": 9419546
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-tune-your-ear",
       "weight": 1,
+      "orientations": {
+        "portrait": {
+          "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-iphone-56c856cf.mp4",
+          "device": "iphone",
+          "width": 1080,
+          "height": 2348,
+          "seconds": 39.3,
+          "bytes": 9419546
+        },
+        "landscape": {
+          "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-iphone-landscape-d4a59cd2.mp4",
+          "device": "iphone",
+          "width": 2348,
+          "height": 1080,
+          "seconds": 39.3,
+          "bytes": 7814725
+        }
+      },
       "length": "long"
     },
     {
@@ -27,15 +45,33 @@
       "product": "Podyglot",
       "title": "Understand spoken French: tune your ear (10 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-short-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-short-iphone-37b99b9e.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
         "seconds": 10.0,
-        "bytes": 4209940
+        "bytes": 2060319
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-tune-your-ear-short",
       "weight": 9,
+      "orientations": {
+        "portrait": {
+          "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-short-iphone-37b99b9e.mp4",
+          "device": "iphone",
+          "width": 1080,
+          "height": 2348,
+          "seconds": 10.0,
+          "bytes": 2060319
+        },
+        "landscape": {
+          "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-short-iphone-landscape-0f77b78c.mp4",
+          "device": "iphone",
+          "width": 2348,
+          "height": 1080,
+          "seconds": 10.0,
+          "bytes": 1817771
+        }
+      },
       "length": "short"
     },
     {
@@ -43,15 +79,33 @@
       "product": "Podyglot",
       "title": "Remember more, learn faster: spaced repetition",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-remember-more-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-remember-more-iphone-346e136b.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
         "seconds": 37.3,
-        "bytes": 17892690
+        "bytes": 8456707
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-remember-more",
       "weight": 1,
+      "orientations": {
+        "portrait": {
+          "url": "https://basecodex.com/ads/library/podyglot-remember-more-iphone-346e136b.mp4",
+          "device": "iphone",
+          "width": 1080,
+          "height": 2348,
+          "seconds": 37.3,
+          "bytes": 8456707
+        },
+        "landscape": {
+          "url": "https://basecodex.com/ads/library/podyglot-remember-more-iphone-landscape-b32bd85a.mp4",
+          "device": "iphone",
+          "width": 2348,
+          "height": 1080,
+          "seconds": 37.3,
+          "bytes": 7160744
+        }
+      },
       "length": "long"
     },
     {
@@ -59,15 +113,33 @@
       "product": "Podyglot",
       "title": "Remember more, learn faster: spaced repetition (10 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-remember-more-short-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-remember-more-short-iphone-af21c919.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
         "seconds": 10.0,
-        "bytes": 4119909
+        "bytes": 1945681
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-remember-more-short",
       "weight": 9,
+      "orientations": {
+        "portrait": {
+          "url": "https://basecodex.com/ads/library/podyglot-remember-more-short-iphone-af21c919.mp4",
+          "device": "iphone",
+          "width": 1080,
+          "height": 2348,
+          "seconds": 10.0,
+          "bytes": 1945681
+        },
+        "landscape": {
+          "url": "https://basecodex.com/ads/library/podyglot-remember-more-short-iphone-landscape-3e717538.mp4",
+          "device": "iphone",
+          "width": 2348,
+          "height": 1080,
+          "seconds": 10.0,
+          "bytes": 1739412
+        }
+      },
       "length": "short"
     },
     {
@@ -75,15 +147,33 @@
       "product": "Podyglot",
       "title": "GCSE French: mock exams and listening",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-gcse-french-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-gcse-french-iphone-771feff5.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
         "seconds": 42.2,
-        "bytes": 20529184
+        "bytes": 9693498
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-gcse-french",
       "weight": 1,
+      "orientations": {
+        "portrait": {
+          "url": "https://basecodex.com/ads/library/podyglot-gcse-french-iphone-771feff5.mp4",
+          "device": "iphone",
+          "width": 1080,
+          "height": 2348,
+          "seconds": 42.2,
+          "bytes": 9693498
+        },
+        "landscape": {
+          "url": "https://basecodex.com/ads/library/podyglot-gcse-french-iphone-landscape-24c154df.mp4",
+          "device": "iphone",
+          "width": 2348,
+          "height": 1080,
+          "seconds": 42.2,
+          "bytes": 8259292
+        }
+      },
       "regions": [
         "GB"
       ],
@@ -94,15 +184,33 @@
       "product": "Podyglot",
       "title": "GCSE French: mock exams (10 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-gcse-french-short-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-gcse-french-short-iphone-d5a59cf7.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
         "seconds": 10.0,
-        "bytes": 4241690
+        "bytes": 2046728
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-gcse-french-short",
       "weight": 9,
+      "orientations": {
+        "portrait": {
+          "url": "https://basecodex.com/ads/library/podyglot-gcse-french-short-iphone-d5a59cf7.mp4",
+          "device": "iphone",
+          "width": 1080,
+          "height": 2348,
+          "seconds": 10.0,
+          "bytes": 2046728
+        },
+        "landscape": {
+          "url": "https://basecodex.com/ads/library/podyglot-gcse-french-short-iphone-landscape-165c1267.mp4",
+          "device": "iphone",
+          "width": 2348,
+          "height": 1080,
+          "seconds": 10.0,
+          "bytes": 1800789
+        }
+      },
       "regions": [
         "GB"
       ],
@@ -129,15 +237,33 @@
       "product": "Podyglot",
       "title": "14 days free for all your household (10 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-14-days-short-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-14-days-short-iphone-82a3ea51.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
         "seconds": 10.0,
-        "bytes": 4014868
+        "bytes": 1888559
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-14-days-short",
       "weight": 9,
+      "orientations": {
+        "portrait": {
+          "url": "https://basecodex.com/ads/library/podyglot-14-days-short-iphone-82a3ea51.mp4",
+          "device": "iphone",
+          "width": 1080,
+          "height": 2348,
+          "seconds": 10.0,
+          "bytes": 1888559
+        },
+        "landscape": {
+          "url": "https://basecodex.com/ads/library/podyglot-14-days-short-iphone-landscape-ec8aa632.mp4",
+          "device": "iphone",
+          "width": 2348,
+          "height": 1080,
+          "seconds": 10.0,
+          "bytes": 1650711
+        }
+      },
       "length": "short"
     },
     {
@@ -160,5 +286,5 @@
     }
   ],
   "longEvery": 10,
-  "version": "dd3cb03a0136"
+  "version": "26d626468a28"
 }

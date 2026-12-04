@@ -36,6 +36,16 @@ for a in cat["library"]:
         faults.append(f"library: {a['file']} is missing")
     else:
         a["bytes"] = os.path.getsize(path)
+    # its other orientation's cut (4 Dec 2026), checked the same way
+    alt = a.get("alternate")
+    if alt is not None:
+        apath = os.path.join(HERE, "library", alt.get("file", ""))
+        if not os.path.exists(apath):
+            faults.append(f"library: {a['id']}'s alternate {alt.get('file')} is missing")
+        else:
+            alt["bytes"] = os.path.getsize(apath)
+        if (alt.get("width", 0) > alt.get("height", 0)) == (a["width"] > a["height"]):
+            faults.append(f"library: {a['id']}'s alternate is the same way round as its video")
     if a["product"] not in products:
         faults.append(f"library: {a['id']} names unknown product {a['product']}")
     for key in ("regions", "notRegions"):
@@ -130,6 +140,17 @@ def manifest(t, schema):
         }
         if hidden(a):
             ad["hidden"] = True
+        # Each orientation's cut (4 Dec 2026; the owner: "Make the alternative
+        # orientations part of the manifest and make the game clients choose
+        # the correct orientation when displaying the ad"): schema 2 only, the
+        # `video` above staying one of them, so an app that knows nothing of
+        # this still shows it
+        if schema == 2 and "alternate" in a:
+            alt = a["alternate"]
+            other = {"url": f"{SITE}/library/{alt['file']}", "device": a["device"], "width": alt["width"],
+                     "height": alt["height"], "seconds": alt.get("seconds", a["seconds"]), "bytes": alt["bytes"]}
+            way = lambda w, h: "landscape" if w > h else "portrait"
+            ad["orientations"] = {way(a["width"], a["height"]): ad["video"], way(alt["width"], alt["height"]): other}
         # A collection (30 Nov 2026): what the Advert Viewer files it under
         # ("App Store: Podyglot" for the App Store previews); absent, a house
         # advert. Never given to a game: those videos are listed for the

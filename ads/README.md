@@ -217,3 +217,19 @@ shows in its own Lessons tab and plays in the system player. The Advert
 Viewer only; no game lists them. Made by the Podyglot repo's
 `wordprep/ads/lesson_video.py` from a recording of the lesson on the owner's
 iPhone (its docs/HOUSE_ADS.md section 8).
+
+## Both orientations (4 Dec 2026)
+
+The owner: "For every size of the advert: create a new layout that fits
+landscape orientation. Make the alternative orientations part of the
+manifest and make the game clients choose the correct orientation when
+displaying the ad." A library advert may name `alternate`, its cut for the
+other way round (`file`, `width`, `height`): the iPhone advert (upright) its
+cut for a phone on its side, the iPad advert (on its side) its cut for an
+iPad upright. Schema 2 then carries `orientations`, `{"portrait": video,
+"landscape": video}`, beside `video` (still one of them), and build.py
+checks the alternate exists and is the other way round. retroarcade's
+FlatironAds (8226c60a) downloads both cuts and shows the one for the way the
+game's screen is held; an app that knows nothing of it shows `video` as
+before. Schema 1 is unchanged. `publish_adverts.py` (Podyglot repo) sets
+`alternate` from the `-iphone-landscape` and `-ipad-portrait` renders.

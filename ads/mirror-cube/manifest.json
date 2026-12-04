@@ -11,12 +11,12 @@
       "product": "Podyglot",
       "title": "Understand spoken French: tune your ear",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-iphone-56c856cf.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
         "seconds": 39.3,
-        "bytes": 19213287
+        "bytes": 9419546
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-tune-your-ear",
       "weight": 1
@@ -26,12 +26,12 @@
       "product": "Podyglot",
       "title": "Understand spoken French: tune your ear (10 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-short-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-tune-your-ear-short-iphone-37b99b9e.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
         "seconds": 10.0,
-        "bytes": 4209940
+        "bytes": 2060319
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-tune-your-ear-short",
       "weight": 9
@@ -41,12 +41,12 @@
       "product": "Podyglot",
       "title": "Remember more, learn faster: spaced repetition",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-remember-more-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-remember-more-iphone-346e136b.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
         "seconds": 37.3,
-        "bytes": 17892690
+        "bytes": 8456707
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-remember-more",
       "weight": 1
@@ -56,12 +56,12 @@
       "product": "Podyglot",
       "title": "Remember more, learn faster: spaced repetition (10 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-remember-more-short-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-remember-more-short-iphone-af21c919.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
         "seconds": 10.0,
-        "bytes": 4119909
+        "bytes": 1945681
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-remember-more-short",
       "weight": 9
@@ -86,16 +86,16 @@
       "product": "Podyglot",
       "title": "14 days free for all your household (10 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-14-days-short-iphone.mp4",
+        "url": "https://basecodex.com/ads/library/podyglot-14-days-short-iphone-82a3ea51.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
         "seconds": 10.0,
-        "bytes": 4014868
+        "bytes": 1888559
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=mirror-cube-podyglot-14-days-short",
       "weight": 9
     }
   ],
-  "version": "cde75489f345"
+  "version": "2799adda2f8c"
 }

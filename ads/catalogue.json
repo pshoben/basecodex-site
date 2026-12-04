@@ -42,59 +42,79 @@
       "id": "podyglot-tune-your-ear",
       "product": "podyglot",
       "title": "Understand spoken French: tune your ear",
-      "file": "podyglot-tune-your-ear-iphone.mp4",
+      "file": "podyglot-tune-your-ear-iphone-56c856cf.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
       "seconds": 39.3,
       "made": "2026-11-29",
       "voiceover": "Learn spoken French with Podyglot. Can't keep up when French speakers talk fast? Podyglot tunes your ear to spoken French, in just a few minutes a day. New to French, or coming back after time away? The Starter Course covers the core: greetings, the alphabet, numbers and familiar scenes. Train your ear on the sounds English speakers mix up. Then follow fresh French news, sport and weather, every morning. Try Podyglot free today, on the App Store.",
-      "length": "long"
+      "length": "long",
+      "alternate": {
+        "file": "podyglot-tune-your-ear-iphone-landscape-d4a59cd2.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-tune-your-ear-ipad",
       "product": "podyglot",
       "title": "Understand spoken French: tune your ear (iPad, landscape)",
-      "file": "podyglot-tune-your-ear-ipad.mp4",
+      "file": "podyglot-tune-your-ear-ipad-5696f3d1.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
       "seconds": 39.3,
       "made": "2026-11-29",
       "voiceover": "Learn spoken French with Podyglot. Can't keep up when French speakers talk fast? Podyglot tunes your ear to spoken French, in just a few minutes a day. New to French, or coming back after time away? The Starter Course covers the core: greetings, the alphabet, numbers and familiar scenes. Train your ear on the sounds English speakers mix up. Then follow fresh French news, sport and weather, every morning. Try Podyglot free today, on the App Store.",
-      "length": "long"
+      "length": "long",
+      "alternate": {
+        "file": "podyglot-tune-your-ear-ipad-portrait-2ec175bb.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-remember-more",
       "product": "podyglot",
       "title": "Remember more, learn faster: spaced repetition",
-      "file": "podyglot-remember-more-iphone.mp4",
+      "file": "podyglot-remember-more-iphone-346e136b.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
       "seconds": 37.3,
       "made": "2026-11-29",
       "voiceover": "Learn spoken French with Podyglot. Remember more. Learn faster. Podyglot is built on spaced repetition, the scientifically proven way to make new French stick. Learn today's phrases, and a quick quiz checks you've got them. Then each one comes back just before you would forget: learning, reviewing, fixing, baked! Keep it going on a walk, with Background Listen. Try it free on the App Store, with Family Sharing for your whole household.",
-      "length": "long"
+      "length": "long",
+      "alternate": {
+        "file": "podyglot-remember-more-iphone-landscape-b32bd85a.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-remember-more-ipad",
       "product": "podyglot",
       "title": "Remember more, learn faster: spaced repetition (iPad, landscape)",
-      "file": "podyglot-remember-more-ipad.mp4",
+      "file": "podyglot-remember-more-ipad-a99cdfb1.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
       "seconds": 37.3,
       "made": "2026-11-29",
       "voiceover": "Learn spoken French with Podyglot. Remember more. Learn faster. Podyglot is built on spaced repetition, the scientifically proven way to make new French stick. Learn today's phrases, and a quick quiz checks you've got them. Then each one comes back just before you would forget: learning, reviewing, fixing, baked! Keep it going on a walk, with Background Listen. Try it free on the App Store, with Family Sharing for your whole household.",
-      "length": "long"
+      "length": "long",
+      "alternate": {
+        "file": "podyglot-remember-more-ipad-portrait-0a25c96b.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-gcse-french",
       "product": "podyglot",
       "title": "GCSE French: mock exams and listening",
-      "file": "podyglot-gcse-french-iphone.mp4",
+      "file": "podyglot-gcse-french-iphone-771feff5.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -104,13 +124,18 @@
       "regions": [
         "GB"
       ],
-      "length": "long"
+      "length": "long",
+      "alternate": {
+        "file": "podyglot-gcse-french-iphone-landscape-24c154df.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-gcse-french-ipad",
       "product": "podyglot",
       "title": "GCSE French: mock exams and listening (iPad, landscape)",
-      "file": "podyglot-gcse-french-ipad.mp4",
+      "file": "podyglot-gcse-french-ipad-eaa1bad2.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -120,65 +145,90 @@
       "regions": [
         "GB"
       ],
-      "length": "long"
+      "length": "long",
+      "alternate": {
+        "file": "podyglot-gcse-french-ipad-portrait-1da9a076.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-tune-your-ear-short",
       "product": "podyglot",
       "title": "Understand spoken French: tune your ear (10 s)",
-      "file": "podyglot-tune-your-ear-short-iphone.mp4",
+      "file": "podyglot-tune-your-ear-short-iphone-37b99b9e.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
       "seconds": 10.0,
       "made": "2026-11-29",
       "voiceover": "Learn spoken French with Podyglot. Tune your ear to spoken French, in minutes a day. Try it free on the App Store.",
-      "length": "short"
+      "length": "short",
+      "alternate": {
+        "file": "podyglot-tune-your-ear-short-iphone-landscape-0f77b78c.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-tune-your-ear-short-ipad",
       "product": "podyglot",
       "title": "Understand spoken French: tune your ear (10 s) (iPad, landscape)",
-      "file": "podyglot-tune-your-ear-short-ipad.mp4",
+      "file": "podyglot-tune-your-ear-short-ipad-8c3f3980.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
       "seconds": 10.0,
       "made": "2026-11-29",
       "voiceover": "Learn spoken French with Podyglot. Tune your ear to spoken French, in minutes a day. Try it free on the App Store.",
-      "length": "short"
+      "length": "short",
+      "alternate": {
+        "file": "podyglot-tune-your-ear-short-ipad-portrait-45a970f3.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-remember-more-short",
       "product": "podyglot",
       "title": "Remember more, learn faster: spaced repetition (10 s)",
-      "file": "podyglot-remember-more-short-iphone.mp4",
+      "file": "podyglot-remember-more-short-iphone-af21c919.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
       "seconds": 10.0,
       "made": "2026-11-29",
       "voiceover": "Learn spoken French with Podyglot. Remember more and learn faster, with spaced repetition. Try it free on the App Store.",
-      "length": "short"
+      "length": "short",
+      "alternate": {
+        "file": "podyglot-remember-more-short-iphone-landscape-3e717538.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-remember-more-short-ipad",
       "product": "podyglot",
       "title": "Remember more, learn faster: spaced repetition (10 s) (iPad, landscape)",
-      "file": "podyglot-remember-more-short-ipad.mp4",
+      "file": "podyglot-remember-more-short-ipad-26d8be86.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
       "seconds": 10.0,
       "made": "2026-11-29",
       "voiceover": "Learn spoken French with Podyglot. Remember more and learn faster, with spaced repetition. Try it free on the App Store.",
-      "length": "short"
+      "length": "short",
+      "alternate": {
+        "file": "podyglot-remember-more-short-ipad-portrait-5f1f9dbf.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-gcse-french-short",
       "product": "podyglot",
       "title": "GCSE French: mock exams (10 s)",
-      "file": "podyglot-gcse-french-short-iphone.mp4",
+      "file": "podyglot-gcse-french-short-iphone-d5a59cf7.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -188,13 +238,18 @@
       "length": "short",
       "regions": [
         "GB"
-      ]
+      ],
+      "alternate": {
+        "file": "podyglot-gcse-french-short-iphone-landscape-165c1267.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-gcse-french-short-ipad",
       "product": "podyglot",
       "title": "GCSE French: mock exams (10 s) (iPad, landscape)",
-      "file": "podyglot-gcse-french-short-ipad.mp4",
+      "file": "podyglot-gcse-french-short-ipad-9763cdbc.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -204,33 +259,48 @@
       "length": "short",
       "regions": [
         "GB"
-      ]
+      ],
+      "alternate": {
+        "file": "podyglot-gcse-french-short-ipad-portrait-d22b1ddb.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-14-days-short",
       "product": "podyglot",
       "title": "14 days free for all your household (10 s)",
-      "file": "podyglot-14-days-short-iphone.mp4",
+      "file": "podyglot-14-days-short-iphone-82a3ea51.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
       "seconds": 10.0,
       "made": "2026-11-29",
       "voiceover": "Learn spoken French with Podyglot. Try it free for fourteen days, with all your household.",
-      "length": "short"
+      "length": "short",
+      "alternate": {
+        "file": "podyglot-14-days-short-iphone-landscape-ec8aa632.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-14-days-short-ipad",
       "product": "podyglot",
       "title": "14 days free for all your household (10 s) (iPad, landscape)",
-      "file": "podyglot-14-days-short-ipad.mp4",
+      "file": "podyglot-14-days-short-ipad-384a46a4.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
       "seconds": 10.0,
       "made": "2026-11-29",
       "voiceover": "Learn spoken French with Podyglot. Try it free for fourteen days, with all your household.",
-      "length": "short"
+      "length": "short",
+      "alternate": {
+        "file": "podyglot-14-days-short-ipad-portrait-7b470fef.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "monoscopic-pinball-play-free",
@@ -321,7 +391,7 @@
       "id": "podyglot-december-ear",
       "product": "podyglot",
       "title": "December offer, 90 days free: Tune your ear (18 s)",
-      "file": "podyglot-december-ear-iphone-aab704e0.mp4",
+      "file": "podyglot-december-ear-iphone-651132a2.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -330,13 +400,18 @@
       "collection": "December offer: PODYGLOT90",
       "length": "short",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
-      "voiceover": "Learn spoken French with Podyglot. Tune your ear to spoken French, in minutes a day. Fresh French news, sport and weather, every morning. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!"
+      "voiceover": "Learn spoken French with Podyglot. Tune your ear to spoken French, in minutes a day. Fresh French news, sport and weather, every morning. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!",
+      "alternate": {
+        "file": "podyglot-december-ear-iphone-landscape-0485e2e4.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-december-ear-ipad",
       "product": "podyglot",
       "title": "December offer, 90 days free: Tune your ear (18 s) (iPad, landscape)",
-      "file": "podyglot-december-ear-ipad-be9a7209.mp4",
+      "file": "podyglot-december-ear-ipad-0c2a38f0.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -345,13 +420,18 @@
       "collection": "December offer: PODYGLOT90",
       "length": "short",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
-      "voiceover": "Learn spoken French with Podyglot. Tune your ear to spoken French, in minutes a day. Fresh French news, sport and weather, every morning. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!"
+      "voiceover": "Learn spoken French with Podyglot. Tune your ear to spoken French, in minutes a day. Fresh French news, sport and weather, every morning. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!",
+      "alternate": {
+        "file": "podyglot-december-ear-ipad-portrait-0c3b36e7.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-december-remember",
       "product": "podyglot",
       "title": "December offer, 90 days free: Remember more (18 s)",
-      "file": "podyglot-december-remember-iphone-a7efc18f.mp4",
+      "file": "podyglot-december-remember-iphone-0f6d0873.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -360,13 +440,18 @@
       "collection": "December offer: PODYGLOT90",
       "length": "short",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
-      "voiceover": "Learn spoken French with Podyglot. Remember more and learn faster, with spaced repetition. Keep listening on a walk, with the screen off. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!"
+      "voiceover": "Learn spoken French with Podyglot. Remember more and learn faster, with spaced repetition. Keep listening on a walk, with the screen off. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!",
+      "alternate": {
+        "file": "podyglot-december-remember-iphone-landscape-d5df8c2a.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-december-remember-ipad",
       "product": "podyglot",
       "title": "December offer, 90 days free: Remember more (18 s) (iPad, landscape)",
-      "file": "podyglot-december-remember-ipad-3fff6fed.mp4",
+      "file": "podyglot-december-remember-ipad-81a684ff.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -375,13 +460,18 @@
       "collection": "December offer: PODYGLOT90",
       "length": "short",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
-      "voiceover": "Learn spoken French with Podyglot. Remember more and learn faster, with spaced repetition. Keep listening on a walk, with the screen off. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!"
+      "voiceover": "Learn spoken French with Podyglot. Remember more and learn faster, with spaced repetition. Keep listening on a walk, with the screen off. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!",
+      "alternate": {
+        "file": "podyglot-december-remember-ipad-portrait-5c5c3a49.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-december-gcse",
       "product": "podyglot",
       "title": "December offer, 90 days free: GCSE French (18 s)",
-      "file": "podyglot-december-gcse-iphone-10318d18.mp4",
+      "file": "podyglot-december-gcse-iphone-1de4616b.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -390,13 +480,18 @@
       "collection": "December offer: PODYGLOT90",
       "length": "short",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
-      "voiceover": "Learn spoken French with Podyglot. Mock exams for G C S E French listening. New to French? Start with the Starter Course. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!"
+      "voiceover": "Learn spoken French with Podyglot. Mock exams for G C S E French listening. New to French? Start with the Starter Course. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!",
+      "alternate": {
+        "file": "podyglot-december-gcse-iphone-landscape-e9266d91.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-december-gcse-ipad",
       "product": "podyglot",
       "title": "December offer, 90 days free: GCSE French (18 s) (iPad, landscape)",
-      "file": "podyglot-december-gcse-ipad-bf196f6d.mp4",
+      "file": "podyglot-december-gcse-ipad-59c97601.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -405,13 +500,18 @@
       "collection": "December offer: PODYGLOT90",
       "length": "short",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
-      "voiceover": "Learn spoken French with Podyglot. Mock exams for G C S E French listening. New to French? Start with the Starter Course. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!"
+      "voiceover": "Learn spoken French with Podyglot. Mock exams for G C S E French listening. New to French? Start with the Starter Course. Redeem this December offer on the App Store, to claim your ninety days free, for all your household!",
+      "alternate": {
+        "file": "podyglot-december-gcse-ipad-portrait-dfb2deaa.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-december-ogilvy",
       "product": "podyglot",
       "title": "Ogilvy A: problem, promise, proof (29 s)",
-      "file": "podyglot-december-ogilvy-iphone-1bb8755d.mp4",
+      "file": "podyglot-december-ogilvy-iphone-5d386763.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -420,13 +520,18 @@
       "collection": "A/B test: Ogilvy",
       "length": "long",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
-      "voiceover": "Learn spoken French with Podyglot. Most people who learn French can read it, but can't follow it when it's spoken at full speed. Podyglot trains your ear on real French from native voices, a few minutes a day. Each phrase comes back just before you would forget it, so it sticks. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December."
+      "voiceover": "Learn spoken French with Podyglot. Most people who learn French can read it, but can't follow it when it's spoken at full speed. Podyglot trains your ear on real French from native voices, a few minutes a day. Each phrase comes back just before you would forget it, so it sticks. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December.",
+      "alternate": {
+        "file": "podyglot-december-ogilvy-iphone-landscape-7a972326.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-december-ogilvy-ipad",
       "product": "podyglot",
       "title": "Ogilvy A: problem, promise, proof (29 s) (iPad, landscape)",
-      "file": "podyglot-december-ogilvy-ipad-de770e8f.mp4",
+      "file": "podyglot-december-ogilvy-ipad-e8f37907.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -435,13 +540,18 @@
       "collection": "A/B test: Ogilvy",
       "length": "long",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
-      "voiceover": "Learn spoken French with Podyglot. Most people who learn French can read it, but can't follow it when it's spoken at full speed. Podyglot trains your ear on real French from native voices, a few minutes a day. Each phrase comes back just before you would forget it, so it sticks. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December."
+      "voiceover": "Learn spoken French with Podyglot. Most people who learn French can read it, but can't follow it when it's spoken at full speed. Podyglot trains your ear on real French from native voices, a few minutes a day. Each phrase comes back just before you would forget it, so it sticks. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December.",
+      "alternate": {
+        "file": "podyglot-december-ogilvy-ipad-portrait-48e0d6f3.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-december-sutherland",
       "product": "podyglot",
       "title": "Sutherland A: smile and nod, a present (34 s)",
-      "file": "podyglot-december-sutherland-iphone-f2b7e604.mp4",
+      "file": "podyglot-december-sutherland-iphone-57e5a093.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -450,13 +560,18 @@
       "collection": "A/B test: Sutherland",
       "length": "long",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
-      "voiceover": "Learn spoken French with Podyglot. You know that moment in France, when someone answers you in fast French, and all you can do is smile and nod? Podyglot won't make you fluent by February. But a few minutes a day trains your ear to keep up. So this Christmas, we're giving you a present: ninety days of Podyglot, free. There are only five hundred, and they're gone on the thirty first of December. The code is Podyglot ninety. Tap to unwrap yours."
+      "voiceover": "Learn spoken French with Podyglot. You know that moment in France, when someone answers you in fast French, and all you can do is smile and nod? Podyglot won't make you fluent by February. But a few minutes a day trains your ear to keep up. So this Christmas, we're giving you a present: ninety days of Podyglot, free. There are only five hundred, and they're gone on the thirty first of December. The code is Podyglot ninety. Tap to unwrap yours.",
+      "alternate": {
+        "file": "podyglot-december-sutherland-iphone-landscape-d50255d3.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-december-sutherland-ipad",
       "product": "podyglot",
       "title": "Sutherland A: smile and nod, a present (34 s) (iPad, landscape)",
-      "file": "podyglot-december-sutherland-ipad-1c2ff8f7.mp4",
+      "file": "podyglot-december-sutherland-ipad-741b8043.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -465,12 +580,17 @@
       "collection": "A/B test: Sutherland",
       "length": "long",
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
-      "voiceover": "Learn spoken French with Podyglot. You know that moment in France, when someone answers you in fast French, and all you can do is smile and nod? Podyglot won't make you fluent by February. But a few minutes a day trains your ear to keep up. So this Christmas, we're giving you a present: ninety days of Podyglot, free. There are only five hundred, and they're gone on the thirty first of December. The code is Podyglot ninety. Tap to unwrap yours."
+      "voiceover": "Learn spoken French with Podyglot. You know that moment in France, when someone answers you in fast French, and all you can do is smile and nod? Podyglot won't make you fluent by February. But a few minutes a day trains your ear to keep up. So this Christmas, we're giving you a present: ninety days of Podyglot, free. There are only five hundred, and they're gone on the thirty first of December. The code is Podyglot ninety. Tap to unwrap yours.",
+      "alternate": {
+        "file": "podyglot-december-sutherland-ipad-portrait-805ca02f.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-december-ogilvy-howto",
       "product": "podyglot",
-      "file": "podyglot-december-ogilvy-howto-iphone-7a2316bb.mp4",
+      "file": "podyglot-december-ogilvy-howto-iphone-56c96528.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -480,12 +600,17 @@
       "title": "Ogilvy B: how to, in three steps (31 s)",
       "seconds": 31.4,
       "collection": "A/B test: Ogilvy",
-      "voiceover": "Learn spoken French with Podyglot. How to understand French when it's spoken fast, in three steps. One. Listen to real French from native voices, for a few minutes a day. Two. Train your ear on the sounds English speakers mix up. Three. Review each phrase just before you would forget it. Start today, free for ninety days, with the code Podyglot ninety. Tap to claim it, by the thirty first of December."
+      "voiceover": "Learn spoken French with Podyglot. How to understand French when it's spoken fast, in three steps. One. Listen to real French from native voices, for a few minutes a day. Two. Train your ear on the sounds English speakers mix up. Three. Review each phrase just before you would forget it. Start today, free for ninety days, with the code Podyglot ninety. Tap to claim it, by the thirty first of December.",
+      "alternate": {
+        "file": "podyglot-december-ogilvy-howto-iphone-landscape-be466aa8.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-december-ogilvy-howto-ipad",
       "product": "podyglot",
-      "file": "podyglot-december-ogilvy-howto-ipad-a66d8443.mp4",
+      "file": "podyglot-december-ogilvy-howto-ipad-adf53beb.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -495,12 +620,17 @@
       "title": "Ogilvy B: how to, in three steps (31 s) (iPad, landscape)",
       "seconds": 31.4,
       "collection": "A/B test: Ogilvy",
-      "voiceover": "Learn spoken French with Podyglot. How to understand French when it's spoken fast, in three steps. One. Listen to real French from native voices, for a few minutes a day. Two. Train your ear on the sounds English speakers mix up. Three. Review each phrase just before you would forget it. Start today, free for ninety days, with the code Podyglot ninety. Tap to claim it, by the thirty first of December."
+      "voiceover": "Learn spoken French with Podyglot. How to understand French when it's spoken fast, in three steps. One. Listen to real French from native voices, for a few minutes a day. Two. Train your ear on the sounds English speakers mix up. Three. Review each phrase just before you would forget it. Start today, free for ninety days, with the code Podyglot ninety. Tap to claim it, by the thirty first of December.",
+      "alternate": {
+        "file": "podyglot-december-ogilvy-howto-ipad-portrait-8f29cd02.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-december-ogilvy-facts",
       "product": "podyglot",
-      "file": "podyglot-december-ogilvy-facts-iphone-d4027c24.mp4",
+      "file": "podyglot-december-ogilvy-facts-iphone-cd516716.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -510,12 +640,17 @@
       "title": "Ogilvy C: the specific facts (32 s)",
       "seconds": 32.5,
       "collection": "A/B test: Ogilvy",
-      "voiceover": "Learn spoken French with Podyglot. Every phrase in Podyglot is spoken by a native French voice, at full speed. Every morning there's a new edition of French news, sport and weather. The mock exams are shaped like the real C C E A papers, with every recording played twice. And it keeps playing with your screen off. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December."
+      "voiceover": "Learn spoken French with Podyglot. Every phrase in Podyglot is spoken by a native French voice, at full speed. Every morning there's a new edition of French news, sport and weather. The mock exams are shaped like the real C C E A papers, with every recording played twice. And it keeps playing with your screen off. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December.",
+      "alternate": {
+        "file": "podyglot-december-ogilvy-facts-iphone-landscape-e73eaf79.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-december-ogilvy-facts-ipad",
       "product": "podyglot",
-      "file": "podyglot-december-ogilvy-facts-ipad-5c685951.mp4",
+      "file": "podyglot-december-ogilvy-facts-ipad-4e2e54f0.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -525,12 +660,17 @@
       "title": "Ogilvy C: the specific facts (32 s) (iPad, landscape)",
       "seconds": 32.5,
       "collection": "A/B test: Ogilvy",
-      "voiceover": "Learn spoken French with Podyglot. Every phrase in Podyglot is spoken by a native French voice, at full speed. Every morning there's a new edition of French news, sport and weather. The mock exams are shaped like the real C C E A papers, with every recording played twice. And it keeps playing with your screen off. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December."
+      "voiceover": "Learn spoken French with Podyglot. Every phrase in Podyglot is spoken by a native French voice, at full speed. Every morning there's a new edition of French news, sport and weather. The mock exams are shaped like the real C C E A papers, with every recording played twice. And it keeps playing with your screen off. Try it free for ninety days with the code Podyglot ninety. Tap now to claim it. The offer ends on the thirty first of December.",
+      "alternate": {
+        "file": "podyglot-december-ogilvy-facts-ipad-portrait-43572dcd.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-december-ogilvy-gcse",
       "product": "podyglot",
-      "file": "podyglot-december-ogilvy-gcse-iphone-c4a87345.mp4",
+      "file": "podyglot-december-ogilvy-gcse-iphone-98586bdc.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -540,12 +680,17 @@
       "title": "Ogilvy D: GCSE French this year? (32 s)",
       "seconds": 32.4,
       "collection": "A/B test: Ogilvy",
-      "voiceover": "Learn spoken French with Podyglot. If your child is sitting G C S E French, the listening paper is where marks slip away. Podyglot has interactive mock exams shaped like the real C C E A papers, with every recording played twice, just like the exam. And a few minutes of listening every day builds the skill behind every mark. Free for ninety days for the whole family, with the code Podyglot ninety. Tap to claim it by the thirty first of December."
+      "voiceover": "Learn spoken French with Podyglot. If your child is sitting G C S E French, the listening paper is where marks slip away. Podyglot has interactive mock exams shaped like the real C C E A papers, with every recording played twice, just like the exam. And a few minutes of listening every day builds the skill behind every mark. Free for ninety days for the whole family, with the code Podyglot ninety. Tap to claim it by the thirty first of December.",
+      "alternate": {
+        "file": "podyglot-december-ogilvy-gcse-iphone-landscape-2d772e5e.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-december-ogilvy-gcse-ipad",
       "product": "podyglot",
-      "file": "podyglot-december-ogilvy-gcse-ipad-616c3ab2.mp4",
+      "file": "podyglot-december-ogilvy-gcse-ipad-eef59c39.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -555,12 +700,17 @@
       "title": "Ogilvy D: GCSE French this year? (32 s) (iPad, landscape)",
       "seconds": 32.4,
       "collection": "A/B test: Ogilvy",
-      "voiceover": "Learn spoken French with Podyglot. If your child is sitting G C S E French, the listening paper is where marks slip away. Podyglot has interactive mock exams shaped like the real C C E A papers, with every recording played twice, just like the exam. And a few minutes of listening every day builds the skill behind every mark. Free for ninety days for the whole family, with the code Podyglot ninety. Tap to claim it by the thirty first of December."
+      "voiceover": "Learn spoken French with Podyglot. If your child is sitting G C S E French, the listening paper is where marks slip away. Podyglot has interactive mock exams shaped like the real C C E A papers, with every recording played twice, just like the exam. And a few minutes of listening every day builds the skill behind every mark. Free for ninety days for the whole family, with the code Podyglot ninety. Tap to claim it by the thirty first of December.",
+      "alternate": {
+        "file": "podyglot-december-ogilvy-gcse-ipad-portrait-352a0404.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-december-sutherland-dont",
       "product": "podyglot",
-      "file": "podyglot-december-sutherland-dont-iphone-78dc7482.mp4",
+      "file": "podyglot-december-sutherland-dont-iphone-19a634ea.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -570,12 +720,17 @@
       "title": "Sutherland B: don't download Podyglot (26 s)",
       "seconds": 26.0,
       "collection": "A/B test: Sutherland",
-      "voiceover": "Learn spoken French with Podyglot. Don't download Podyglot. Unless you'd like to understand what French people are actually saying. It takes a few minutes a day. Less time than queuing for a croissant. And this Christmas it's our present: ninety days free, with the code Podyglot ninety. Only five hundred. Tap to unwrap yours."
+      "voiceover": "Learn spoken French with Podyglot. Don't download Podyglot. Unless you'd like to understand what French people are actually saying. It takes a few minutes a day. Less time than queuing for a croissant. And this Christmas it's our present: ninety days free, with the code Podyglot ninety. Only five hundred. Tap to unwrap yours.",
+      "alternate": {
+        "file": "podyglot-december-sutherland-dont-iphone-landscape-812b315f.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-december-sutherland-dont-ipad",
       "product": "podyglot",
-      "file": "podyglot-december-sutherland-dont-ipad-ad477749.mp4",
+      "file": "podyglot-december-sutherland-dont-ipad-8c2f69de.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -585,12 +740,17 @@
       "title": "Sutherland B: don't download Podyglot (26 s) (iPad, landscape)",
       "seconds": 26.0,
       "collection": "A/B test: Sutherland",
-      "voiceover": "Learn spoken French with Podyglot. Don't download Podyglot. Unless you'd like to understand what French people are actually saying. It takes a few minutes a day. Less time than queuing for a croissant. And this Christmas it's our present: ninety days free, with the code Podyglot ninety. Only five hundred. Tap to unwrap yours."
+      "voiceover": "Learn spoken French with Podyglot. Don't download Podyglot. Unless you'd like to understand what French people are actually saying. It takes a few minutes a day. Less time than queuing for a croissant. And this Christmas it's our present: ninety days free, with the code Podyglot ninety. Only five hundred. Tap to unwrap yours.",
+      "alternate": {
+        "file": "podyglot-december-sutherland-dont-ipad-portrait-9ed6beba.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-december-sutherland-rusty",
       "product": "podyglot",
-      "file": "podyglot-december-sutherland-rusty-iphone-aa28f46e.mp4",
+      "file": "podyglot-december-sutherland-rusty-iphone-bd012ba2.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -600,12 +760,17 @@
       "title": "Sutherland C: your school French is still in there (25 s)",
       "seconds": 25.3,
       "collection": "A/B test: Sutherland",
-      "voiceover": "Learn spoken French with Podyglot. The French you learned at school is still in there. It just can't keep up when the French speak at full speed. Podyglot brings it back by ear, a few minutes a day. Our Christmas present to you: ninety days free, with the code Podyglot ninety. Only five hundred, until the thirty first of December."
+      "voiceover": "Learn spoken French with Podyglot. The French you learned at school is still in there. It just can't keep up when the French speak at full speed. Podyglot brings it back by ear, a few minutes a day. Our Christmas present to you: ninety days free, with the code Podyglot ninety. Only five hundred, until the thirty first of December.",
+      "alternate": {
+        "file": "podyglot-december-sutherland-rusty-iphone-landscape-4c3d6931.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-december-sutherland-rusty-ipad",
       "product": "podyglot",
-      "file": "podyglot-december-sutherland-rusty-ipad-19e7fb67.mp4",
+      "file": "podyglot-december-sutherland-rusty-ipad-df18371d.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -615,12 +780,17 @@
       "title": "Sutherland C: your school French is still in there (25 s) (iPad, landscape)",
       "seconds": 25.3,
       "collection": "A/B test: Sutherland",
-      "voiceover": "Learn spoken French with Podyglot. The French you learned at school is still in there. It just can't keep up when the French speak at full speed. Podyglot brings it back by ear, a few minutes a day. Our Christmas present to you: ninety days free, with the code Podyglot ninety. Only five hundred, until the thirty first of December."
+      "voiceover": "Learn spoken French with Podyglot. The French you learned at school is still in there. It just can't keep up when the French speak at full speed. Podyglot brings it back by ear, a few minutes a day. Our Christmas present to you: ninety days free, with the code Podyglot ninety. Only five hundred, until the thirty first of December.",
+      "alternate": {
+        "file": "podyglot-december-sutherland-rusty-ipad-portrait-e2f1aa6a.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-december-sutherland-give",
       "product": "podyglot",
-      "file": "podyglot-december-sutherland-give-iphone-8fb4662b.mp4",
+      "file": "podyglot-december-sutherland-give-iphone-505c7769.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -630,12 +800,17 @@
       "title": "Sutherland D: give it to someone off to France (27 s)",
       "seconds": 26.6,
       "collection": "A/B test: Sutherland",
-      "voiceover": "Learn spoken French with Podyglot. Know someone who's off to France next year? Give them a present that costs you nothing: ninety days of Podyglot, free. It trains their ear to understand real French, a few minutes a day. Send them the code Podyglot ninety. Or keep it for yourself. Only five hundred, until the thirty first of December."
+      "voiceover": "Learn spoken French with Podyglot. Know someone who's off to France next year? Give them a present that costs you nothing: ninety days of Podyglot, free. It trains their ear to understand real French, a few minutes a day. Send them the code Podyglot ninety. Or keep it for yourself. Only five hundred, until the thirty first of December.",
+      "alternate": {
+        "file": "podyglot-december-sutherland-give-iphone-landscape-1498aa7c.mp4",
+        "width": 2348,
+        "height": 1080
+      }
     },
     {
       "id": "podyglot-december-sutherland-give-ipad",
       "product": "podyglot",
-      "file": "podyglot-december-sutherland-give-ipad-2b07907c.mp4",
+      "file": "podyglot-december-sutherland-give-ipad-bdac7a03.mp4",
       "device": "ipad",
       "width": 2048,
       "height": 1536,
@@ -645,7 +820,12 @@
       "title": "Sutherland D: give it to someone off to France (27 s) (iPad, landscape)",
       "seconds": 26.6,
       "collection": "A/B test: Sutherland",
-      "voiceover": "Learn spoken French with Podyglot. Know someone who's off to France next year? Give them a present that costs you nothing: ninety days of Podyglot, free. It trains their ear to understand real French, a few minutes a day. Send them the code Podyglot ninety. Or keep it for yourself. Only five hundred, until the thirty first of December."
+      "voiceover": "Learn spoken French with Podyglot. Know someone who's off to France next year? Give them a present that costs you nothing: ninety days of Podyglot, free. It trains their ear to understand real French, a few minutes a day. Send them the code Podyglot ninety. Or keep it for yourself. Only five hundred, until the thirty first of December.",
+      "alternate": {
+        "file": "podyglot-december-sutherland-give-ipad-portrait-d0fa51cf.mp4",
+        "width": 1536,
+        "height": 2048
+      }
     },
     {
       "id": "podyglot-lesson-alphabet",
