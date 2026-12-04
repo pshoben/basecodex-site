@@ -1539,7 +1539,41 @@
       "weight": 1,
       "collection": "Lessons: The Alphabet",
       "length": "long"
+    },
+    {
+      "id": "podyglot-lesson-alphabet-kokoro",
+      "product": "Podyglot",
+      "title": "Alphabet 1: A, B, C, Kokoro voice (bf_emma (English), ff_siwis (French))",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-alphabet-kokoro-iphone-82971a79.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 130.5,
+        "bytes": 29202591
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-alphabet-kokoro",
+      "weight": 1,
+      "collection": "Lessons: open-source voices (for review)",
+      "length": "long"
+    },
+    {
+      "id": "podyglot-lesson-alphabet-melo",
+      "product": "Podyglot",
+      "title": "Alphabet 1: A, B, C, MeloTTS voice (EN-BR (English), FR (French))",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-alphabet-melo-iphone-34dbf351.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 130.5,
+        "bytes": 29134781
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-alphabet-melo",
+      "weight": 1,
+      "collection": "Lessons: open-source voices (for review)",
+      "length": "long"
     }
   ],
-  "version": "15cc545d7104"
+  "version": "e25ff70d74a6"
 }

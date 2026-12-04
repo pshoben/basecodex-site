@@ -952,6 +952,34 @@
       "collection": "Lessons: The Alphabet",
       "length": "long",
       "voiceover": "Z!, its alphabet and letter sections for Y, Z, Serena Premium on the owner's iPhone, each word list read once, no exercises, no recap; closing: This lesson was brought to you by Podyglot. That completes the French alphabet."
+    },
+    {
+      "id": "podyglot-lesson-alphabet-kokoro",
+      "product": "podyglot",
+      "title": "Alphabet 1: A, B, C, Kokoro voice (bf_emma (English), ff_siwis (French))",
+      "file": "podyglot-lesson-alphabet-kokoro-iphone-82971a79.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 130.5,
+      "made": "2026-12-04",
+      "collection": "Lessons: open-source voices (for review)",
+      "length": "long",
+      "voiceover": "The A B C lesson re-voiced on the Mac by Kokoro (Kokoro-82M, Apache 2.0: licensed for commercial use), voices bf_emma (English), ff_siwis (French); each line from the start of its Serena slot, sped up (pitch kept, at most 1.3x) only when longer, the recording's other sounds kept; closing in the same voice."
+    },
+    {
+      "id": "podyglot-lesson-alphabet-melo",
+      "product": "podyglot",
+      "title": "Alphabet 1: A, B, C, MeloTTS voice (EN-BR (English), FR (French))",
+      "file": "podyglot-lesson-alphabet-melo-iphone-34dbf351.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 130.5,
+      "made": "2026-12-04",
+      "collection": "Lessons: open-source voices (for review)",
+      "length": "long",
+      "voiceover": "The A B C lesson re-voiced on the Mac by MeloTTS (MeloTTS, MIT: licensed for commercial use), voices EN-BR (English), FR (French); each line from the start of its Serena slot, sped up (pitch kept, at most 1.3x) only when longer, the recording's other sounds kept; closing in the same voice."
     }
   ],
   "targets": [
@@ -1302,6 +1330,14 @@
         },
         {
           "ad": "podyglot-lesson-yz",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-alphabet-kokoro",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-alphabet-melo",
           "weight": 1
         }
       ],
