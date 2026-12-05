@@ -885,7 +885,23 @@
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-alphabet-thomas-isabella",
       "weight": 1,
       "collection": "Lessons: voice trials (for review)"
+    },
+    {
+      "id": "podyglot-lesson-alphabet-audrey-emma",
+      "product": "Podyglot",
+      "title": "Alphabet 1: A, B, C, iPhone Audrey Premium (French) with Kokoro Emma (English)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-alphabet-audrey-emma-iphone-c1f23416.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 130.5,
+        "bytes": 29216509
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-alphabet-audrey-emma",
+      "weight": 1,
+      "collection": "Lessons: voice trials (for review)"
     }
   ],
-  "version": "02cd62f7aeee"
+  "version": "46e890554ecb"
 }
