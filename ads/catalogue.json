@@ -963,7 +963,7 @@
       "height": 1920,
       "seconds": 130.5,
       "made": "2026-12-04",
-      "collection": "Lessons: open-source voices (for review)",
+      "collection": "Lessons: voice trials (for review)",
       "length": "long",
       "voiceover": "The A B C lesson re-voiced on the Mac by Kokoro (Kokoro-82M, Apache 2.0: licensed for commercial use), voices bf_emma (English), ff_siwis (French); each line from the start of its Serena slot, sped up (pitch kept, at most 1.3x) only when longer, the recording's other sounds kept; closing in the same voice."
     },
@@ -977,9 +977,23 @@
       "height": 1920,
       "seconds": 130.5,
       "made": "2026-12-04",
-      "collection": "Lessons: open-source voices (for review)",
+      "collection": "Lessons: voice trials (for review)",
       "length": "long",
       "voiceover": "The A B C lesson re-voiced on the Mac by MeloTTS (MeloTTS, MIT: licensed for commercial use), voices EN-BR (English), FR (French); each line from the start of its Serena slot, sped up (pitch kept, at most 1.3x) only when longer, the recording's other sounds kept; closing in the same voice."
+    },
+    {
+      "id": "podyglot-lesson-alphabet-thomas-isabella",
+      "product": "podyglot",
+      "title": "Alphabet 1: A, B, C, iPhone Thomas (French) with Kokoro Isabella (English)",
+      "file": "podyglot-lesson-alphabet-thomas-isabella-iphone-dc464491.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 130.8,
+      "made": "2026-12-05",
+      "collection": "Lessons: voice trials (for review)",
+      "length": "long",
+      "voiceover": "The A B C lesson re-voiced on the Mac: French by Apple's compact Thomas (the male French voice an iPhone has before any download), English by Kokoro's bf_isabella (Apache 2.0). Each line from the start of its Serena slot, sped up (pitch kept, at most 1.3x) only when longer, the recording's other sounds kept. For the owner's review only: Apple's voice licence does not cover published recordings."
     }
   ],
   "targets": [
@@ -1338,6 +1352,10 @@
         },
         {
           "ad": "podyglot-lesson-alphabet-melo",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-alphabet-thomas-isabella",
           "weight": 1
         }
       ],

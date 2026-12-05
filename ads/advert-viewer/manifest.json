@@ -852,7 +852,7 @@
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-alphabet-kokoro",
       "weight": 1,
-      "collection": "Lessons: open-source voices (for review)"
+      "collection": "Lessons: voice trials (for review)"
     },
     {
       "id": "podyglot-lesson-alphabet-melo",
@@ -868,8 +868,24 @@
       },
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-alphabet-melo",
       "weight": 1,
-      "collection": "Lessons: open-source voices (for review)"
+      "collection": "Lessons: voice trials (for review)"
+    },
+    {
+      "id": "podyglot-lesson-alphabet-thomas-isabella",
+      "product": "Podyglot",
+      "title": "Alphabet 1: A, B, C, iPhone Thomas (French) with Kokoro Isabella (English)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-alphabet-thomas-isabella-iphone-dc464491.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 130.8,
+        "bytes": 29405534
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-alphabet-thomas-isabella",
+      "weight": 1,
+      "collection": "Lessons: voice trials (for review)"
     }
   ],
-  "version": "18d2460e44f8"
+  "version": "02cd62f7aeee"
 }
