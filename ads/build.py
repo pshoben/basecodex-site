@@ -349,6 +349,11 @@ for apps released before 29 Nov 2026 <a href="manifest.json"><code>{SITE}/{t['id
 # video the permalink will not change, it will point to an actual changes
 # file"): a re-made advert's new cut is copied over its permalink. Never
 # removed by this build.
+# Grouped (owner, 8 Dec 2026: "the different dimensions of each variant are
+# grouped under a single section, and ... metadata that makes this grouping
+# clear"): campaigns > variants > versions (a or b) > videos, one per size.
+# What a version's sizes share (title, voiceover, tap) is said once, on it.
+groups = {}  # (product, campaign) > variant > ab > [videos]
 entries = []
 for name, src, a, link, w, h in permalinks:
     dst = os.path.join(HERE, "permalinks", name)
@@ -358,44 +363,79 @@ for name, src, a, link, w, h in permalinks:
         with open(src, "rb") as f, open(dst + ".tmp", "wb") as g:
             g.write(f.read())
         os.replace(dst + ".tmp", dst)
-    tag = "-".join(link[k] for k in ("product", "campaign", "variant", "ab"))
-    p = products[link["product"]]
-    entries.append({
-        "permalink": f"{SITE}/permalinks/{name}",
-        "product": p["name"], "campaign": link["campaign"], "variant": link["variant"], "ab": link["ab"],
-        "width": w, "height": h, "orientation": "landscape" if w > h else "portrait", "device": a["device"],
-        "seconds": a["seconds"], "bytes": os.path.getsize(dst), "sha256": sha256(dst),
-        "codec": "HEVC (H.265)", "title": a["title"], "advert": a["id"], "made": a.get("made"),
-        "voiceover": a.get("voiceover"),
-        # where a tap should go: the advert's own link (the December adverts:
-        # Apple's redeem page with PODYGLOT90 filled in), and the store page
-        # with this permalink's own campaign token for App Store Connect
-        "tapUrl": a.get("tap") or f"{p['store']}?ct={tag}",
-        "storeUrl": f"{p['store']}?ct={tag}",
-    })
-entries.sort(key=lambda e: e["permalink"])  # each variant's a and b, every size, together
+    entries.append(name)
+    video = {"file": name, "url": f"{SITE}/permalinks/{name}", "size": f"{w}x{h}",
+             "device": a["device"], "orientation": "landscape" if w > h else "portrait",
+             "width": w, "height": h, "seconds": a["seconds"], "bytes": os.path.getsize(dst),
+             "sha256": sha256(dst), "codec": "HEVC (H.265)", "advert": a["id"]}
+    groups.setdefault((link["product"], link["campaign"]), {}).setdefault(link["variant"], {}) \
+          .setdefault(link["ab"], []).append((video, a))
+
+ORDER = {("iphone", "portrait"): 0, ("iphone", "landscape"): 1, ("ipad", "landscape"): 2, ("ipad", "portrait"): 3}
+campaigns = []
+for (product, campaign), variants in sorted(groups.items()):
+    p = products[product]
+    vlist = []
+    for variant, versions in sorted(variants.items()):
+        alist = []
+        for ab, vids in sorted(versions.items()):
+            vids.sort(key=lambda va: (ORDER.get((va[0]["device"], va[0]["orientation"]), 9), va[0]["size"]))
+            main = next((a for _, a in vids if not a["id"].endswith("-ipad")), vids[0][1])
+            tag = f"{product}-{campaign}-{variant}-{ab}"
+            alist.append({
+                "id": tag, "ab": ab,
+                "title": re.sub(r" \(iPad[^)]*\)$", "", main["title"]),
+                "made": main.get("made"), "seconds": main["seconds"], "voiceover": main.get("voiceover"),
+                # where a tap should go: the advert's own link (the December
+                # adverts: Apple's redeem page with PODYGLOT90 filled in), and
+                # the store page with this version's own campaign token
+                "tapUrl": main.get("tap") or f"{p['store']}?ct={tag}",
+                "storeUrl": f"{p['store']}?ct={tag}",
+                "sizes": [v["size"] for v, _ in vids],
+                "videos": [v for v, _ in vids],
+            })
+        vlist.append({"id": f"{product}-{campaign}-{variant}", "variant": variant,
+                      "versions": alist})
+    campaigns.append({"id": f"{product}-{campaign}", "product": product, "productName": p["name"],
+                      "campaign": campaign, "variants": vlist})
 orphans = sorted(set(os.listdir(os.path.join(HERE, "permalinks")) if os.path.isdir(os.path.join(HERE, "permalinks")) else [])
                  - seen - {"index.html"})
-write(os.path.join(HERE, "permalinks.json"), json.dumps(
-    {"about": cat.get("permalinks", {}).get("about", ""), "permalinks": entries}, indent=2, ensure_ascii=False) + "\n")
+write(os.path.join(HERE, "permalinks.json"), json.dumps({
+    "format": 2,
+    "about": cat.get("permalinks", {}).get("about", ""),
+    "structure": "campaigns[] > variants[] > versions[] (a and b, the A/B test) > videos[] (one per size). "
+                 "Each level has an id that is the start of its permalinks' file names: campaign podyglot-main, "
+                 "variant podyglot-main-gift, version podyglot-main-gift-a, video podyglot-main-gift-a-1080x2348.mp4. "
+                 "What a version's sizes share (title, voiceover, length, tap links) is on the version; "
+                 "what differs (size, device, orientation, bytes, checksum, url) is on each video.",
+    "naming": "<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4",
+    "campaigns": campaigns}, indent=2, ensure_ascii=False) + "\n")
 if entries:
-    cards = "\n".join(f"""  <div class="ad">
-    <video src="{os.path.basename(e['permalink'])}" controls playsinline preload="metadata" style="aspect-ratio:{e['width']}/{e['height']}"></video>
-    <h3>{html.escape(os.path.basename(e['permalink']))}</h3>
-    <p>{html.escape(e['title'])}; {e['orientation']}, {e['width']} x {e['height']}, {e['seconds']} s, {e['bytes'] / 1_000_000:.1f} MB</p>
-    <p><code>{e['permalink']}</code></p>
-  </div>""" for e in entries)
-    write(os.path.join(HERE, "permalinks", "index.html"), page("BaseCodex advert permalinks", f"""<h1>Permalinks</h1>
-<p class="lede">Stable addresses of advert videos for outside campaigns, named
-product-campaign-variant-a or b-width x height. An address never changes; when an advert is
-re-made, its permalink serves the new video.
-All of them, with each one's details, in <a href="../permalinks.json"><code>{SITE}/permalinks.json</code></a>.</p>
-<section>
-<h2>Videos</h2>
+    sections = []
+    for c in campaigns:
+        for v in c["variants"]:
+            for x in v["versions"]:
+                cards = "\n".join(f"""  <div class="ad">
+    <video src="{e['file']}" controls playsinline preload="metadata" style="aspect-ratio:{e['width']}/{e['height']}"></video>
+    <h3>{e['size']}</h3>
+    <p>{e['device']} {e['orientation']}, {e['bytes'] / 1_000_000:.1f} MB</p>
+    <p><code>{e['url']}</code></p>
+  </div>""" for e in x["videos"])
+                sections.append(f"""<section>
+<h2>{html.escape(x['id'])}</h2>
+<p class="lede">{html.escape(c['productName'])}, campaign {html.escape(c['campaign'])}, variant {html.escape(v['variant'])}, version {x['ab']}:
+{html.escape(x['title'])}. {x['seconds']} s; {len(x['videos'])} sizes.</p>
 <div class="ads">
 {cards}
 </div>
-</section>""", crumb='<p class="crumb"><a href="../">House ads</a></p>\n'))
+</section>""")
+    write(os.path.join(HERE, "permalinks", "index.html"), page("BaseCodex advert permalinks", f"""<h1>Permalinks</h1>
+<p class="lede">Stable addresses of advert videos for outside campaigns, named
+product-campaign-variant-a or b-width x height, one section per version, every size in it.
+An address never changes; when an advert is re-made, its permalink serves the new video.
+All of them, grouped the same way and with each one's details, in
+<a href="../permalinks.json"><code>{SITE}/permalinks.json</code></a>.</p>
+{chr(10).join(sections)}""", crumb='<p class="crumb"><a href="../">House ads</a></p>\n'))
 if orphans:
     print(f"permalinks no longer listed in the catalogue (kept; remove by hand only if no campaign uses them): {', '.join(orphans)}")
 # GitHub Pages refuses a site over 1 GB, counted in thousands (8 Dec 2026: the

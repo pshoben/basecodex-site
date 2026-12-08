@@ -238,9 +238,15 @@ before. Schema 1 is unchanged. `publish_adverts.py` (Podyglot repo) sets
 
 Stable video addresses for outside campaigns, apart from the apps' manifests
 (no app reads them; for outside campaigns to download or share directly): `permalinks/<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4`,
-all listed with their details (title, voiceover, length, bytes, SHA-256, the
-tap link and a store link with the permalink's own campaign token) in
-`permalinks.json`, and shown to a person in `permalinks/index.html`.
+all listed in `permalinks.json`, grouped (the owner, 8 Dec 2026: "the
+different dimensions of each variant are grouped under a single section"):
+`campaigns[] > variants[] > versions[] (a, b) > videos[]`, one video per
+size. Each level's `id` is the start of its file names (`podyglot-main`,
+`podyglot-main-gift`, `podyglot-main-gift-a`); a version carries what its
+sizes share (title, voiceover, length, the tap link and a store link with
+its own campaign token), each video what differs (size, device,
+orientation, bytes, SHA-256, url). Shown to a person, one section per
+version, in `permalinks/index.html`.
 
 - The catalogue's `permalinks.links` names them: product, campaign, variant,
   a or b, and the advert. `build.py` copies every cut of the advert (both
