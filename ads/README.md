@@ -263,8 +263,9 @@ tap link and a store link with the permalink's own campaign token) in
   address, so the host's 10 minute cache cannot hand it the old one.
 - A permalink whose advert still names a library file is a second copy of its video, so it counts against GitHub Pages' 1 GB (1,000,000,000 bytes; `build.py` fails at it).
 
-The first eight (8 Dec 2026), campaign `main`, the four Sutherland adverts
-paired by idea, each upright (1080x2348) and on its side (2348x1080):
+The first permalinks (8 Dec 2026), campaign `main`, the four Sutherland adverts
+paired by idea, each in four sizes: iPhone upright (1080x2348) and on its side
+(2348x1080), iPad on its side (2048x1536) and upright (1536x2048), sixteen in all:
 
 | Permalink | Advert |
 |---|---|

@@ -491,7 +491,7 @@
       "product": "Podyglot",
       "title": "Sutherland A: smile and nod, a present (34 s) (iPad, landscape)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-ipad-741b8043.mp4",
+        "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-a-2048x1536.mp4",
         "device": "ipad",
         "width": 2048,
         "height": 1536,
@@ -619,7 +619,7 @@
       "product": "Podyglot",
       "title": "Sutherland B: don't download Podyglot (26 s) (iPad, landscape)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-dont-ipad-8c2f69de.mp4",
+        "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-a-2048x1536.mp4",
         "device": "ipad",
         "width": 2048,
         "height": 1536,
@@ -651,7 +651,7 @@
       "product": "Podyglot",
       "title": "Sutherland C: your school French is still in there (25 s) (iPad, landscape)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-rusty-ipad-df18371d.mp4",
+        "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-b-2048x1536.mp4",
         "device": "ipad",
         "width": 2048,
         "height": 1536,
@@ -683,7 +683,7 @@
       "product": "Podyglot",
       "title": "Sutherland D: give it to someone off to France (27 s) (iPad, landscape)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-give-ipad-bdac7a03.mp4",
+        "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-b-2048x1536.mp4",
         "device": "ipad",
         "width": 2048,
         "height": 1536,
@@ -695,5 +695,5 @@
       "collection": "A/B test: Sutherland"
     }
   ],
-  "version": "e6d65e3d5e6c"
+  "version": "a92361521dc4"
 }

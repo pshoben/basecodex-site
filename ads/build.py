@@ -373,6 +373,7 @@ for name, src, a, link, w, h in permalinks:
         "tapUrl": a.get("tap") or f"{p['store']}?ct={tag}",
         "storeUrl": f"{p['store']}?ct={tag}",
     })
+entries.sort(key=lambda e: e["permalink"])  # each variant's a and b, every size, together
 orphans = sorted(set(os.listdir(os.path.join(HERE, "permalinks")) if os.path.isdir(os.path.join(HERE, "permalinks")) else [])
                  - seen - {"index.html"})
 write(os.path.join(HERE, "permalinks.json"), json.dumps(
