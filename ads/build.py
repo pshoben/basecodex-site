@@ -15,11 +15,10 @@ Also the PERMALINKS (8 Dec 2026): each of the catalogue's `permalinks.links`
 gets every cut of its advert copied to
 ads/permalinks/<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4, a
 stable address for outside campaigns, all listed in ads/permalinks.json and
-ads/permalinks/index.html. The apps never read them. A permalink's address
-never changes; its video does, following its advert: re-make the advert and
-the next build copies the new cut over it.
-Fails, writing nothing, if a video is missing, an app names an unknown ad or a
-region isn't two capital letters (ISO 3166-1 alpha-2, "GB").
+ads/permalinks/index.html. The apps' manifests never name them.
+Fails, writing nothing, if a video is missing, an app names an unknown ad, a
+region isn't two capital letters (ISO 3166-1 alpha-2, "GB") or a permalink
+already published would change (a new cut needs a new name).
 Running it twice gives the same files.
 """
 import re
@@ -104,6 +103,10 @@ for link in cat.get("permalinks", {}).get("links", []):
             faults.append(f"permalinks: {name} is named twice")
         seen.add(name)
         src = os.path.join(HERE, "library", file)
+        dst = os.path.join(HERE, "permalinks", name)
+        if os.path.exists(src) and os.path.exists(dst) and sha256(src) != sha256(dst):
+            faults.append(f"permalinks: {name} is published and {a['id']}'s video has changed since; "
+                          "a permalink never changes: give the new cut a new variant or letter")
         permalinks.append((name, src, a, link, w, h))
 if faults:
     print("\n".join(faults))
@@ -332,16 +335,12 @@ for apps released before 29 Nov 2026 <a href="manifest.json"><code>{SITE}/{t['id
 </div>
 </section>""", crumb='<p class="crumb"><a href="../">House ads</a></p>\n'))
 
-# THE PERMALINKS: a copy of each cut at an address that never changes, for
-# outside campaigns to download or share (no app reads them), and a list of
-# them. The video follows its advert (owner, 8 Dec 2026: "If I update the
-# video the permalink will not change, it will point to an actual changes
-# file"): a re-made advert's new cut is copied over its permalink. Never
-# removed by this build.
+# THE PERMALINKS: a stable copy of each cut, never renamed, never removed by
+# this build, and a list of them for whoever runs an outside campaign.
 entries = []
 for name, src, a, link, w, h in permalinks:
     dst = os.path.join(HERE, "permalinks", name)
-    if not os.path.exists(dst) or sha256(src) != sha256(dst):
+    if not os.path.exists(dst):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         with open(src, "rb") as f, open(dst + ".tmp", "wb") as g:
             g.write(f.read())
@@ -374,8 +373,7 @@ if entries:
   </div>""" for e in entries)
     write(os.path.join(HERE, "permalinks", "index.html"), page("BaseCodex advert permalinks", f"""<h1>Permalinks</h1>
 <p class="lede">Stable addresses of advert videos for outside campaigns, named
-product-campaign-variant-a or b-width x height. An address never changes; when an advert is
-re-made, its permalink serves the new video.
+product-campaign-variant-a or b-width x height. They never change; a new cut gets a new name.
 All of them, with each one's details, in <a href="../permalinks.json"><code>{SITE}/permalinks.json</code></a>.</p>
 <section>
 <h2>Videos</h2>

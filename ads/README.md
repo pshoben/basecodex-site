@@ -237,22 +237,17 @@ before. Schema 1 is unchanged. `publish_adverts.py` (Podyglot repo) sets
 ## Permalinks (the owner, 8 Dec 2026: "I want permalinks. Permalink should be: product-campaign-variant-aorb- dimensions")
 
 Stable video addresses for outside campaigns, apart from the apps' manifests
-(no app reads them; for outside campaigns to download or share directly): `permalinks/<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4`,
+(no app reads them): `permalinks/<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4`,
 all listed with their details (title, voiceover, length, bytes, SHA-256, the
 tap link and a store link with the permalink's own campaign token) in
 `permalinks.json`, and shown to a person in `permalinks/index.html`.
 
 - The catalogue's `permalinks.links` names them: product, campaign, variant,
   a or b, and the advert. `build.py` copies every cut of the advert (both
-  orientations).
-- **The address never changes; the video follows its advert** (the owner:
-  "If I update the video the permalink will not change, it will point to an
-  actual changes file"). Re-make the advert, run `build.py`, and the new cut
-  is copied over its permalink; `permalinks.json` gives its new bytes and
-  SHA-256. basecodex.com's host may serve the old video for up to 10
-  minutes after a push, and a campaign that downloaded a copy keeps its copy.
-- A permalink no longer listed is kept, and reported; remove it by hand only
-  when no campaign uses it.
+  orientations) and never renames or deletes one.
+- **A permalink never changes.** If its advert is re-made, `build.py` fails;
+  give the new cut a new variant or letter. A permalink no longer listed is
+  kept, and reported; remove it by hand only when no campaign uses it.
 - Each one is a second copy of its video, so it counts against the 1 GiB.
 
 The first eight (8 Dec 2026), campaign `main`, the four Sutherland adverts
