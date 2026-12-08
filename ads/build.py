@@ -11,8 +11,14 @@ out every region-limited ad) and ads/<target>/index.html. An ad marked `hidden`
 is in schema 2 with "hidden": true (the app never downloads nor shows it; the
 Advert Viewer shows it, tagged) and left out of a game's schema 1 (apps released
 before 29 Nov 2026 know nothing of `hidden`).
-Fails, writing nothing, if a video is missing, an app names an unknown ad or a
-region isn't two capital letters (ISO 3166-1 alpha-2, "GB").
+Also the PERMALINKS (8 Dec 2026): each of the catalogue's `permalinks.links`
+gets every cut of its advert copied to
+ads/permalinks/<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4, a
+stable address for outside campaigns, all listed in ads/permalinks.json and
+ads/permalinks/index.html. The apps' manifests never name them.
+Fails, writing nothing, if a video is missing, an app names an unknown ad, a
+region isn't two capital letters (ISO 3166-1 alpha-2, "GB") or a permalink
+already published would change (a new cut needs a new name).
 Running it twice gives the same files.
 """
 import re
@@ -66,6 +72,42 @@ for t in cat["targets"]:
     for entry in t["ads"]:
         if entry["ad"] not in library:
             faults.append(f"{t['id']}: unknown ad {entry['ad']}")
+
+
+def sha256(path):
+    with open(path, "rb") as f:
+        return hashlib.sha256(f.read()).hexdigest()
+
+
+# PERMALINKS (owner, 8 Dec 2026: "Permalink should be:
+# product-campaign-variant-aorb-dimensions"): (name, source path, advert, link, width, height)
+permalinks = []
+seen = set()
+for link in cat.get("permalinks", {}).get("links", []):
+    a = library.get(link.get("ad"))
+    if a is None:
+        faults.append(f"permalinks: unknown ad {link.get('ad')}")
+        continue
+    parts = [link.get(k, "") for k in ("product", "campaign", "variant", "ab")]
+    if not all(re.fullmatch(r"[a-z0-9]+", p) for p in parts) or link["ab"] not in ("a", "b"):
+        faults.append(f"permalinks: {link} needs product, campaign and variant in lower-case letters and digits, and ab a or b")
+        continue
+    if link["product"] not in products:
+        faults.append(f"permalinks: {link} names unknown product {link['product']}")
+    cuts = [(a["file"], a["width"], a["height"])]
+    if a.get("alternate"):
+        cuts.append((a["alternate"]["file"], a["alternate"]["width"], a["alternate"]["height"]))
+    for file, w, h in cuts:
+        name = "-".join(parts) + f"-{w}x{h}.mp4"
+        if name in seen:
+            faults.append(f"permalinks: {name} is named twice")
+        seen.add(name)
+        src = os.path.join(HERE, "library", file)
+        dst = os.path.join(HERE, "permalinks", name)
+        if os.path.exists(src) and os.path.exists(dst) and sha256(src) != sha256(dst):
+            faults.append(f"permalinks: {name} is published and {a['id']}'s video has changed since; "
+                          "a permalink never changes: give the new cut a new variant or letter")
+        permalinks.append((name, src, a, link, w, h))
 if faults:
     print("\n".join(faults))
     sys.exit(1)
@@ -253,7 +295,8 @@ apps = "\n".join(
 cards = "\n".join(ad_card(a) for a in cat["library"])
 write(os.path.join(HERE, "index.html"), page("BaseCodex house ads", f"""<h1>House ads</h1>
 <p class="lede">Adverts for our own products, shown in our free apps. Every video lives once in the
-library; each app has a manifest listing the ones it shows.</p>
+library; each app has a manifest listing the ones it shows. Stable copies for outside campaigns:
+<a href="permalinks/">permalinks</a> (<code>{SITE}/permalinks.json</code>).</p>
 <section>
 <h2>Target apps</h2>
 <ul class="apps">
@@ -292,4 +335,55 @@ for apps released before 29 Nov 2026 <a href="manifest.json"><code>{SITE}/{t['id
 </div>
 </section>""", crumb='<p class="crumb"><a href="../">House ads</a></p>\n'))
 
-print(f"built ads: {len(cat['library'])} in the library, {len(cat['targets'])} target apps")
+# THE PERMALINKS: a stable copy of each cut, never renamed, never removed by
+# this build, and a list of them for whoever runs an outside campaign.
+entries = []
+for name, src, a, link, w, h in permalinks:
+    dst = os.path.join(HERE, "permalinks", name)
+    if not os.path.exists(dst):
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        with open(src, "rb") as f, open(dst + ".tmp", "wb") as g:
+            g.write(f.read())
+        os.replace(dst + ".tmp", dst)
+    tag = "-".join(link[k] for k in ("product", "campaign", "variant", "ab"))
+    p = products[link["product"]]
+    entries.append({
+        "permalink": f"{SITE}/permalinks/{name}",
+        "product": p["name"], "campaign": link["campaign"], "variant": link["variant"], "ab": link["ab"],
+        "width": w, "height": h, "orientation": "landscape" if w > h else "portrait", "device": a["device"],
+        "seconds": a["seconds"], "bytes": os.path.getsize(dst), "sha256": sha256(dst),
+        "codec": "HEVC (H.265)", "title": a["title"], "advert": a["id"], "made": a.get("made"),
+        "voiceover": a.get("voiceover"),
+        # where a tap should go: the advert's own link (the December adverts:
+        # Apple's redeem page with PODYGLOT90 filled in), and the store page
+        # with this permalink's own campaign token for App Store Connect
+        "tapUrl": a.get("tap") or f"{p['store']}?ct={tag}",
+        "storeUrl": f"{p['store']}?ct={tag}",
+    })
+orphans = sorted(set(os.listdir(os.path.join(HERE, "permalinks")) if os.path.isdir(os.path.join(HERE, "permalinks")) else [])
+                 - seen - {"index.html"})
+write(os.path.join(HERE, "permalinks.json"), json.dumps(
+    {"about": cat.get("permalinks", {}).get("about", ""), "permalinks": entries}, indent=2, ensure_ascii=False) + "\n")
+if entries:
+    cards = "\n".join(f"""  <div class="ad">
+    <video src="{os.path.basename(e['permalink'])}" controls playsinline preload="metadata" style="aspect-ratio:{e['width']}/{e['height']}"></video>
+    <h3>{html.escape(os.path.basename(e['permalink']))}</h3>
+    <p>{html.escape(e['title'])}; {e['orientation']}, {e['width']} x {e['height']}, {e['seconds']} s, {e['bytes'] / 1_000_000:.1f} MB</p>
+    <p><code>{e['permalink']}</code></p>
+  </div>""" for e in entries)
+    write(os.path.join(HERE, "permalinks", "index.html"), page("BaseCodex advert permalinks", f"""<h1>Permalinks</h1>
+<p class="lede">Stable addresses of advert videos for outside campaigns, named
+product-campaign-variant-a or b-width x height. They never change; a new cut gets a new name.
+All of them, with each one's details, in <a href="../permalinks.json"><code>{SITE}/permalinks.json</code></a>.</p>
+<section>
+<h2>Videos</h2>
+<div class="ads">
+{cards}
+</div>
+</section>""", crumb='<p class="crumb"><a href="../">House ads</a></p>\n'))
+if orphans:
+    print(f"permalinks no longer listed in the catalogue (kept; remove by hand only if no campaign uses them): {', '.join(orphans)}")
+size = sum(os.path.getsize(os.path.join(d, f)) for sub in ("library", "permalinks")
+           for d in [os.path.join(HERE, sub)] if os.path.isdir(d) for f in os.listdir(d))
+print(f"built ads: {len(cat['library'])} in the library, {len(cat['targets'])} target apps, {len(entries)} permalinks; "
+      f"library and permalinks {size / 1048576:.0f} MiB (GitHub Pages caps the whole site at 1 GiB)")
