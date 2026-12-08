@@ -385,7 +385,14 @@ All of them, with each one's details, in <a href="../permalinks.json"><code>{SIT
 </section>""", crumb='<p class="crumb"><a href="../">House ads</a></p>\n'))
 if orphans:
     print(f"permalinks no longer listed in the catalogue (kept; remove by hand only if no campaign uses them): {', '.join(orphans)}")
-size = sum(os.path.getsize(os.path.join(d, f)) for sub in ("library", "permalinks")
-           for d in [os.path.join(HERE, sub)] if os.path.isdir(d) for f in os.listdir(d))
+# GitHub Pages refuses a site over 1 GB, counted in thousands (8 Dec 2026: the
+# first permalinks took it to 1,000,555,274 bytes and the build failed).
+ROOT = os.path.dirname(HERE)
+site = sum(os.path.getsize(os.path.join(d, f)) for d, dirs, fs in os.walk(ROOT)
+           if not dirs.__setitem__(slice(None), [x for x in dirs if x != ".git"]) for f in fs)
 print(f"built ads: {len(cat['library'])} in the library, {len(cat['targets'])} target apps, {len(entries)} permalinks; "
-      f"library and permalinks {size / 1048576:.0f} MiB (GitHub Pages caps the whole site at 1 GiB)")
+      f"the site is {site / 1e6:.1f} MB of GitHub Pages' 1000 MB")
+if site >= 1_000_000_000:
+    sys.exit("OVER GITHUB PAGES' 1 GB: the site will not build. Remove videos before pushing.")
+if site >= 950_000_000:
+    print("warning: under 50 MB left on the site")

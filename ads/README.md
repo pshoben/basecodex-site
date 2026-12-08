@@ -253,7 +253,7 @@ tap link and a store link with the permalink's own campaign token) in
   minutes after a push, and a campaign that downloaded a copy keeps its copy.
 - A permalink no longer listed is kept, and reported; remove it by hand only
   when no campaign uses it.
-- Each one is a second copy of its video, so it counts against the 1 GiB.
+- Each one is a second copy of its video, so it counts against GitHub Pages' 1 GB (1,000,000,000 bytes; `build.py` fails at it).
 
 The first eight (8 Dec 2026), campaign `main`, the four Sutherland adverts
 paired by idea, each upright (1080x2348) and on its side (2348x1080):

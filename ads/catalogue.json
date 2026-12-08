@@ -1147,7 +1147,7 @@
     }
   ],
   "permalinks": {
-    "about": "PERMALINKS (owner, 8 Dec 2026: \"I want permalinks. Permalink should be: product-campaign-variant-aorb-dimensions\"), for outside campaigns to download or share directly; no app reads them. build.py copies each cut of the named advert to ads/permalinks/<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4 and lists them in ads/permalinks.json. The address never changes; the video follows its advert (owner: \"If I update the video the permalink will not change, it will point to an actual changes file\"): re-make the advert and the next build copies the new cut over its permalink. Never deleted by the build. Mind the site's 1 GiB limit: each permalink is a second copy of its video.",
+    "about": "PERMALINKS (owner, 8 Dec 2026: \"I want permalinks. Permalink should be: product-campaign-variant-aorb-dimensions\"), for outside campaigns to download or share directly; no app reads them. build.py copies each cut of the named advert to ads/permalinks/<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4 and lists them in ads/permalinks.json. The address never changes; the video follows its advert (owner: \"If I update the video the permalink will not change, it will point to an actual changes file\"): re-make the advert and the next build copies the new cut over its permalink. Never deleted by the build. Mind GitHub Pages' 1 GB limit (1,000,000,000 bytes): each permalink is a second copy of its video.",
     "links": [
       {
         "product": "podyglot",
