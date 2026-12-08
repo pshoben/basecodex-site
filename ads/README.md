@@ -253,7 +253,15 @@ tap link and a store link with the permalink's own campaign token) in
   minutes after a push, and a campaign that downloaded a copy keeps its copy.
 - A permalink no longer listed is kept, and reported; remove it by hand only
   when no campaign uses it.
-- Each one is a second copy of its video, so it counts against GitHub Pages' 1 GB (1,000,000,000 bytes; `build.py` fails at it).
+- **Stored once** (the owner, 8 Dec 2026: "rename the adverts that are the
+  Sutherland ones ... so we store the video only once"): an advert's
+  catalogue `file` (and its `alternate`'s) may be a path under `ads/`, such
+  as `permalinks/podyglot-main-gift-a-1080x2348.mp4`, and the manifests
+  point at it. The four Sutherland adverts' iPhone cuts live only there.
+  `publish_adverts.py` (Podyglot repository) writes a re-made cut over such a
+  file, keeping its name; the Advert Viewer fetches with its size in the
+  address, so the host's 10 minute cache cannot hand it the old one.
+- A permalink whose advert still names a library file is a second copy of its video, so it counts against GitHub Pages' 1 GB (1,000,000,000 bytes; `build.py` fails at it).
 
 The first eight (8 Dec 2026), campaign `main`, the four Sutherland adverts
 paired by idea, each upright (1080x2348) and on its side (2348x1080):

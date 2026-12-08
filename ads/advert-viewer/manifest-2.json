@@ -902,7 +902,7 @@
       "product": "Podyglot",
       "title": "Sutherland A: smile and nod, a present (34 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-iphone-57e5a093.mp4",
+        "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-a-1080x2348.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
@@ -913,7 +913,7 @@
       "weight": 1,
       "orientations": {
         "portrait": {
-          "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-iphone-57e5a093.mp4",
+          "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-a-1080x2348.mp4",
           "device": "iphone",
           "width": 1080,
           "height": 2348,
@@ -921,7 +921,7 @@
           "bytes": 9608992
         },
         "landscape": {
-          "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-iphone-landscape-d50255d3.mp4",
+          "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-a-2348x1080.mp4",
           "device": "iphone",
           "width": 2348,
           "height": 1080,
@@ -1182,7 +1182,7 @@
       "product": "Podyglot",
       "title": "Sutherland B: don't download Podyglot (26 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-dont-iphone-19a634ea.mp4",
+        "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-a-1080x2348.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
@@ -1193,7 +1193,7 @@
       "weight": 1,
       "orientations": {
         "portrait": {
-          "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-dont-iphone-19a634ea.mp4",
+          "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-a-1080x2348.mp4",
           "device": "iphone",
           "width": 1080,
           "height": 2348,
@@ -1201,7 +1201,7 @@
           "bytes": 7455485
         },
         "landscape": {
-          "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-dont-iphone-landscape-812b315f.mp4",
+          "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-a-2348x1080.mp4",
           "device": "iphone",
           "width": 2348,
           "height": 1080,
@@ -1252,7 +1252,7 @@
       "product": "Podyglot",
       "title": "Sutherland C: your school French is still in there (25 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-rusty-iphone-bd012ba2.mp4",
+        "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-b-1080x2348.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
@@ -1263,7 +1263,7 @@
       "weight": 1,
       "orientations": {
         "portrait": {
-          "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-rusty-iphone-bd012ba2.mp4",
+          "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-b-1080x2348.mp4",
           "device": "iphone",
           "width": 1080,
           "height": 2348,
@@ -1271,7 +1271,7 @@
           "bytes": 7280103
         },
         "landscape": {
-          "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-rusty-iphone-landscape-4c3d6931.mp4",
+          "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-b-2348x1080.mp4",
           "device": "iphone",
           "width": 2348,
           "height": 1080,
@@ -1322,7 +1322,7 @@
       "product": "Podyglot",
       "title": "Sutherland D: give it to someone off to France (27 s)",
       "video": {
-        "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-give-iphone-505c7769.mp4",
+        "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-b-1080x2348.mp4",
         "device": "iphone",
         "width": 1080,
         "height": 2348,
@@ -1333,7 +1333,7 @@
       "weight": 1,
       "orientations": {
         "portrait": {
-          "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-give-iphone-505c7769.mp4",
+          "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-b-1080x2348.mp4",
           "device": "iphone",
           "width": 1080,
           "height": 2348,
@@ -1341,7 +1341,7 @@
           "bytes": 7694000
         },
         "landscape": {
-          "url": "https://basecodex.com/ads/library/podyglot-december-sutherland-give-iphone-landscape-1498aa7c.mp4",
+          "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-b-2348x1080.mp4",
           "device": "iphone",
           "width": 2348,
           "height": 1080,
@@ -1388,5 +1388,5 @@
       "length": "long"
     }
   ],
-  "version": "a308030b98e2"
+  "version": "cd28b2cc449c"
 }

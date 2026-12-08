@@ -36,9 +36,20 @@ cat = json.load(open(os.path.join(HERE, "catalogue.json")))
 products = cat["products"]
 library = {a["id"]: a for a in cat["library"]}
 
+
+def video_path(file):
+    """Where a catalogue `file` lives: a bare name in ads/library/; a path
+    (8 Dec 2026: "permalinks/podyglot-main-gift-a-1080x2348.mp4") under ads/,
+    so an advert can be stored once, under its permalink."""
+    return os.path.join(HERE, file) if "/" in file else os.path.join(HERE, "library", file)
+
+
+def file_url(file):
+    return f"{SITE}/{file}" if "/" in file else f"{SITE}/library/{file}"
+
 faults = []
 for a in cat["library"]:
-    path = os.path.join(HERE, "library", a["file"])
+    path = video_path(a["file"])
     if not os.path.exists(path):
         faults.append(f"library: {a['file']} is missing")
     else:
@@ -46,7 +57,7 @@ for a in cat["library"]:
     # its other orientation's cut (4 Dec 2026), checked the same way
     alt = a.get("alternate")
     if alt is not None:
-        apath = os.path.join(HERE, "library", alt.get("file", ""))
+        apath = video_path(alt.get("file", ""))
         if not os.path.exists(apath):
             faults.append(f"library: {a['id']}'s alternate {alt.get('file')} is missing")
         else:
@@ -103,7 +114,7 @@ for link in cat.get("permalinks", {}).get("links", []):
         if name in seen:
             faults.append(f"permalinks: {name} is named twice")
         seen.add(name)
-        src = os.path.join(HERE, "library", file)
+        src = video_path(file)
         permalinks.append((name, src, a, link, w, h))
 if faults:
     print("\n".join(faults))
@@ -111,7 +122,7 @@ if faults:
 
 
 def video_url(a):
-    return f"{SITE}/library/{a['file']}"
+    return file_url(a["file"])
 
 
 def limited(a):
@@ -186,7 +197,7 @@ def manifest(t, schema):
         # this still shows it
         if schema == 2 and "alternate" in a:
             alt = a["alternate"]
-            other = {"url": f"{SITE}/library/{alt['file']}", "device": a["device"], "width": alt["width"],
+            other = {"url": file_url(alt["file"]), "device": a["device"], "width": alt["width"],
                      "height": alt["height"], "seconds": alt.get("seconds", a["seconds"]), "bytes": alt["bytes"]}
             way = lambda w, h: "landscape" if w > h else "portrait"
             ad["orientations"] = {way(a["width"], a["height"]): ad["video"], way(alt["width"], alt["height"]): other}
@@ -272,7 +283,7 @@ def ad_card(a, extra=""):
     <h3>{html.escape(a['title'])}</h3>
     <p>{html.escape(products[a['product']]['name'])}, {a['device']}, {a['width']} x {a['height']}, {a['seconds']} s, {mb:.1f} MB</p>
     <p>Shown {region_note(a)}</p>{'<p><strong>HIDDEN:</strong> no game shows it (in schema 2 marked hidden, not in schema 1); the Advert Viewer shows it, tagged</p>' if hidden(a) else ''}
-    <p><a href="library/{a['file']}">library/{a['file']}</a>{extra}</p>
+    <p><a href="{video_url(a)}">{a['file'] if "/" in a['file'] else "library/" + a['file']}</a>{extra}</p>
   </div>"""
 
 
@@ -341,7 +352,8 @@ for apps released before 29 Nov 2026 <a href="manifest.json"><code>{SITE}/{t['id
 entries = []
 for name, src, a, link, w, h in permalinks:
     dst = os.path.join(HERE, "permalinks", name)
-    if not os.path.exists(dst) or sha256(src) != sha256(dst):
+    # stored once, as its permalink (8 Dec 2026): nothing to copy
+    if os.path.abspath(src) != os.path.abspath(dst) and (not os.path.exists(dst) or sha256(src) != sha256(dst)):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         with open(src, "rb") as f, open(dst + ".tmp", "wb") as g:
             g.write(f.read())

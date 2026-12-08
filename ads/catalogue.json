@@ -551,7 +551,7 @@
       "id": "podyglot-december-sutherland",
       "product": "podyglot",
       "title": "Sutherland A: smile and nod, a present (34 s)",
-      "file": "podyglot-december-sutherland-iphone-57e5a093.mp4",
+      "file": "permalinks/podyglot-main-gift-a-1080x2348.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -562,7 +562,7 @@
       "tap": "https://apps.apple.com/redeem?ctx=offercodes&id=6775258823&code=PODYGLOT90",
       "voiceover": "Learn spoken French with Podyglot. You know that moment in France, when someone answers you in fast French, and all you can do is smile and nod? Podyglot won't make you fluent by February. But a few minutes a day trains your ear to keep up. So this Christmas, we're giving you a present: ninety days of Podyglot, free. There are only five hundred, and they're gone on the thirty first of December. The code is Podyglot ninety. Tap to unwrap yours.",
       "alternate": {
-        "file": "podyglot-december-sutherland-iphone-landscape-d50255d3.mp4",
+        "file": "permalinks/podyglot-main-gift-a-2348x1080.mp4",
         "width": 2348,
         "height": 1080
       }
@@ -710,7 +710,7 @@
     {
       "id": "podyglot-december-sutherland-dont",
       "product": "podyglot",
-      "file": "podyglot-december-sutherland-dont-iphone-19a634ea.mp4",
+      "file": "permalinks/podyglot-main-hook-a-1080x2348.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -722,7 +722,7 @@
       "collection": "A/B test: Sutherland",
       "voiceover": "Learn spoken French with Podyglot. Don't download Podyglot. Unless you'd like to understand what French people are actually saying. It takes a few minutes a day. Less time than queuing for a croissant. And this Christmas it's our present: ninety days free, with the code Podyglot ninety. Only five hundred. Tap to unwrap yours.",
       "alternate": {
-        "file": "podyglot-december-sutherland-dont-iphone-landscape-812b315f.mp4",
+        "file": "permalinks/podyglot-main-hook-a-2348x1080.mp4",
         "width": 2348,
         "height": 1080
       }
@@ -750,7 +750,7 @@
     {
       "id": "podyglot-december-sutherland-rusty",
       "product": "podyglot",
-      "file": "podyglot-december-sutherland-rusty-iphone-bd012ba2.mp4",
+      "file": "permalinks/podyglot-main-hook-b-1080x2348.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -762,7 +762,7 @@
       "collection": "A/B test: Sutherland",
       "voiceover": "Learn spoken French with Podyglot. The French you learned at school is still in there. It just can't keep up when the French speak at full speed. Podyglot brings it back by ear, a few minutes a day. Our Christmas present to you: ninety days free, with the code Podyglot ninety. Only five hundred, until the thirty first of December.",
       "alternate": {
-        "file": "podyglot-december-sutherland-rusty-iphone-landscape-4c3d6931.mp4",
+        "file": "permalinks/podyglot-main-hook-b-2348x1080.mp4",
         "width": 2348,
         "height": 1080
       }
@@ -790,7 +790,7 @@
     {
       "id": "podyglot-december-sutherland-give",
       "product": "podyglot",
-      "file": "podyglot-december-sutherland-give-iphone-505c7769.mp4",
+      "file": "permalinks/podyglot-main-gift-b-1080x2348.mp4",
       "device": "iphone",
       "width": 1080,
       "height": 2348,
@@ -802,7 +802,7 @@
       "collection": "A/B test: Sutherland",
       "voiceover": "Learn spoken French with Podyglot. Know someone who's off to France next year? Give them a present that costs you nothing: ninety days of Podyglot, free. It trains their ear to understand real French, a few minutes a day. Send them the code Podyglot ninety. Or keep it for yourself. Only five hundred, until the thirty first of December.",
       "alternate": {
-        "file": "podyglot-december-sutherland-give-iphone-landscape-1498aa7c.mp4",
+        "file": "permalinks/podyglot-main-gift-b-2348x1080.mp4",
         "width": 2348,
         "height": 1080
       }
