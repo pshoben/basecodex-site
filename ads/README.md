@@ -195,6 +195,19 @@ Their collection is "December offer: PODYGLOT90". The Advert Viewer lists
 them; no game does yet. PODYGLOT90 runs out at 500 redemptions or on 31 Dec
 2026: take them out of every target by then.
 
+**Replaced by the New Year campaign (21 Dec 2026).** The owner: "make new
+Podyglot videos to replace the December offer and replace the permalinks and
+the manifests on the website. It is a new campaign using Sutherlands style
+and technique, with a new year resolution theme". Every December advert (the
+three above, the four Ogilvy and the four Sutherland, iPhone and iPad) left
+the library and the Advert Viewer, and their files were deleted (they stay
+in the git history). In their place, four New Year adverts, iPhone and iPad,
+in the Advert Viewer under "New Year: 90 days free": the launch offer's 90
+days from the first day, no code and no subscription, so they carry no
+`tap` and a tap goes to the App Store page with the advert's campaign token.
+Made by the Podyglot repo's `wordprep/ads/feature_adverts.py` (`NEWYEAR`,
+its docs/HOUSE_ADS.md section 15). No game lists them yet.
+
 ## A re-made advert gets a new file name (30 Nov 2026)
 
 The owner: "Give it a new name then." This host caches every file for up to
@@ -269,13 +282,18 @@ version, in `permalinks/index.html`.
   address, so the host's 10 minute cache cannot hand it the old one.
 - A permalink whose advert still names a library file is a second copy of its video, so it counts against GitHub Pages' 1 GB (1,000,000,000 bytes; `build.py` fails at it).
 
-The first permalinks (8 Dec 2026), campaign `main`, the four Sutherland adverts
-paired by idea, each in four sizes: iPhone upright (1080x2348) and on its side
-(2348x1080), iPad on its side (2048x1536) and upright (1536x2048), sixteen in all:
+The first permalinks (8 Dec 2026), campaign `main`, were the four December
+Sutherland adverts (gift-a, gift-b, hook-a, hook-b). They were replaced on
+21 Dec 2026 (the owner: "replace the permalinks") and their files deleted.
+
+Campaign `newyear` (21 Dec 2026), the four New Year adverts paired by idea,
+each in four sizes: iPhone upright (1080x2348) and on its side (2348x1080),
+iPad on its side (2048x1536) and upright (1536x2048), sixteen in all, each
+stored once as its permalinks:
 
 | Permalink | Advert |
 |---|---|
-| podyglot-main-gift-a | Sutherland A: smile and nod, a present |
-| podyglot-main-gift-b | Sutherland D: give it to someone off to France |
-| podyglot-main-hook-a | Sutherland B: don't download Podyglot |
-| podyglot-main-hook-b | Sutherland C: your school French is still in there |
+| podyglot-newyear-resolution-a | New Year A: a resolution you'll keep |
+| podyglot-newyear-resolution-b | New Year B: don't make French your resolution |
+| podyglot-newyear-goal-a | New Year C: off to France in 2027 |
+| podyglot-newyear-goal-b | New Year D: GCSE French this summer |
