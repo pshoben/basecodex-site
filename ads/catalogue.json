@@ -809,8 +809,64 @@
     }
   ],
   "permalinks": {
-    "about": "PERMALINKS (owner, 8 Dec 2026: \"I want permalinks. Permalink should be: product-campaign-variant-aorb-dimensions\"), for outside campaigns to download or share directly; no app reads them. build.py copies each cut of the named advert to ads/permalinks/<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4 and lists them in ads/permalinks.json. The address never changes; the video follows its advert (owner: \"If I update the video the permalink will not change, it will point to an actual changes file\"): re-make the advert and the next build copies the new cut over its permalink. Never deleted by the build. Mind GitHub Pages' 1 GB limit (1,000,000,000 bytes): each permalink is a second copy of its video.",
+    "about": "PERMALINKS (owner, 8 Dec 2026: \"I want permalinks. Permalink should be: product-campaign-variant-aorb-dimensions\"), for outside campaigns to download or share directly; no app reads them. build.py copies each cut of the named advert to ads/permalinks/<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4 and lists them in ads/permalinks.json. The address never changes; the video follows its advert (owner: \"If I update the video the permalink will not change, it will point to an actual changes file\"): re-make the advert and the next build copies the new cut over its permalink. Never deleted by the build. Mind GitHub Pages' 1 GB limit (1,000,000,000 bytes): each permalink is a second copy of its video. A PERMALINK IS NEVER DELETED (owner, 21 Dec 2026: \"The entire point of the permalink is that it is permanent. We are going to swap out the content of the permalinks while keeping the URLs pointing to *something*\"): a new campaign's adverts take over the existing addresses (campaign main follows the current campaign: gift-a, gift-b, hook-a and hook-b), and the campaign's own addresses are added beside them.",
     "links": [
+      {
+        "product": "podyglot",
+        "campaign": "main",
+        "variant": "gift",
+        "ab": "a",
+        "ad": "podyglot-newyear-resolution"
+      },
+      {
+        "product": "podyglot",
+        "campaign": "main",
+        "variant": "gift",
+        "ab": "a",
+        "ad": "podyglot-newyear-resolution-ipad"
+      },
+      {
+        "product": "podyglot",
+        "campaign": "main",
+        "variant": "gift",
+        "ab": "b",
+        "ad": "podyglot-newyear-resolution-dont"
+      },
+      {
+        "product": "podyglot",
+        "campaign": "main",
+        "variant": "gift",
+        "ab": "b",
+        "ad": "podyglot-newyear-resolution-dont-ipad"
+      },
+      {
+        "product": "podyglot",
+        "campaign": "main",
+        "variant": "hook",
+        "ab": "a",
+        "ad": "podyglot-newyear-trip"
+      },
+      {
+        "product": "podyglot",
+        "campaign": "main",
+        "variant": "hook",
+        "ab": "a",
+        "ad": "podyglot-newyear-trip-ipad"
+      },
+      {
+        "product": "podyglot",
+        "campaign": "main",
+        "variant": "hook",
+        "ab": "b",
+        "ad": "podyglot-newyear-gcse"
+      },
+      {
+        "product": "podyglot",
+        "campaign": "main",
+        "variant": "hook",
+        "ab": "b",
+        "ad": "podyglot-newyear-gcse-ipad"
+      },
       {
         "product": "podyglot",
         "campaign": "newyear",

@@ -1,9 +1,325 @@
 {
   "format": 2,
-  "about": "PERMALINKS (owner, 8 Dec 2026: \"I want permalinks. Permalink should be: product-campaign-variant-aorb-dimensions\"), for outside campaigns to download or share directly; no app reads them. build.py copies each cut of the named advert to ads/permalinks/<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4 and lists them in ads/permalinks.json. The address never changes; the video follows its advert (owner: \"If I update the video the permalink will not change, it will point to an actual changes file\"): re-make the advert and the next build copies the new cut over its permalink. Never deleted by the build. Mind GitHub Pages' 1 GB limit (1,000,000,000 bytes): each permalink is a second copy of its video.",
+  "about": "PERMALINKS (owner, 8 Dec 2026: \"I want permalinks. Permalink should be: product-campaign-variant-aorb-dimensions\"), for outside campaigns to download or share directly; no app reads them. build.py copies each cut of the named advert to ads/permalinks/<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4 and lists them in ads/permalinks.json. The address never changes; the video follows its advert (owner: \"If I update the video the permalink will not change, it will point to an actual changes file\"): re-make the advert and the next build copies the new cut over its permalink. Never deleted by the build. Mind GitHub Pages' 1 GB limit (1,000,000,000 bytes): each permalink is a second copy of its video. A PERMALINK IS NEVER DELETED (owner, 21 Dec 2026: \"The entire point of the permalink is that it is permanent. We are going to swap out the content of the permalinks while keeping the URLs pointing to *something*\"): a new campaign's adverts take over the existing addresses (campaign main follows the current campaign: gift-a, gift-b, hook-a and hook-b), and the campaign's own addresses are added beside them.",
   "structure": "campaigns[] > variants[] > versions[] (a and b, the A/B test) > videos[] (one per size). Each level has an id that is the start of its permalinks' file names: campaign podyglot-main, variant podyglot-main-gift, version podyglot-main-gift-a, video podyglot-main-gift-a-1080x2348.mp4. What a version's sizes share (title, voiceover, length, tap links) is on the version; what differs (size, device, orientation, bytes, checksum, url) is on each video.",
   "naming": "<product>-<campaign>-<variant>-<a|b>-<width>x<height>.mp4",
   "campaigns": [
+    {
+      "id": "podyglot-main",
+      "product": "podyglot",
+      "productName": "Podyglot",
+      "campaign": "main",
+      "variants": [
+        {
+          "id": "podyglot-main-gift",
+          "variant": "gift",
+          "versions": [
+            {
+              "id": "podyglot-main-gift-a",
+              "ab": "a",
+              "title": "New Year A: a resolution you’ll keep (34 s)",
+              "made": "2026-12-21",
+              "seconds": 33.8,
+              "voiceover": "Learn spoken French with Podyglot. Most New Year's resolutions are gone by February. So make this one small: a few minutes a day, while the kettle boils. A trip to France, G C S E French, or just keeping up at last: make twenty twenty-seven the year you understand spoken French. Your first ninety days are free, from the day you start, because a resolution is easier to keep when it costs nothing. No code, no subscription. Tap to start.",
+              "tapUrl": "https://apps.apple.com/app/id6775258823?ct=podyglot-main-gift-a",
+              "storeUrl": "https://apps.apple.com/app/id6775258823?ct=podyglot-main-gift-a",
+              "sizes": [
+                "1080x2348",
+                "2348x1080",
+                "2048x1536",
+                "1536x2048"
+              ],
+              "videos": [
+                {
+                  "file": "podyglot-main-gift-a-1080x2348.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-a-1080x2348.mp4",
+                  "size": "1080x2348",
+                  "device": "iphone",
+                  "orientation": "portrait",
+                  "width": 1080,
+                  "height": 2348,
+                  "seconds": 33.8,
+                  "bytes": 9053977,
+                  "sha256": "80bf0ea12b954b3386c5efd1556ecaf786dfc1d38e15e90b601bc072a401160e",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-resolution"
+                },
+                {
+                  "file": "podyglot-main-gift-a-2348x1080.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-a-2348x1080.mp4",
+                  "size": "2348x1080",
+                  "device": "iphone",
+                  "orientation": "landscape",
+                  "width": 2348,
+                  "height": 1080,
+                  "seconds": 33.8,
+                  "bytes": 8539580,
+                  "sha256": "676e414379fc4570c17a294862f81c6b25414ad0f84b83a0b3fccb7b14d98d0b",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-resolution"
+                },
+                {
+                  "file": "podyglot-main-gift-a-2048x1536.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-a-2048x1536.mp4",
+                  "size": "2048x1536",
+                  "device": "ipad",
+                  "orientation": "landscape",
+                  "width": 2048,
+                  "height": 1536,
+                  "seconds": 33.8,
+                  "bytes": 10047286,
+                  "sha256": "d46d328fc33c80212e02554b61ede6d256400bd02672af8ea2c2d285cae601d5",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-resolution-ipad"
+                },
+                {
+                  "file": "podyglot-main-gift-a-1536x2048.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-a-1536x2048.mp4",
+                  "size": "1536x2048",
+                  "device": "ipad",
+                  "orientation": "portrait",
+                  "width": 1536,
+                  "height": 2048,
+                  "seconds": 33.8,
+                  "bytes": 9822255,
+                  "sha256": "cb9580e515e9c4d5d3bf7c6091ca9bee648110ae10f2aa9d072b830c7803e853",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-resolution-ipad"
+                }
+              ]
+            },
+            {
+              "id": "podyglot-main-gift-b",
+              "ab": "b",
+              "title": "New Year B: don’t make French your resolution (29 s)",
+              "made": "2026-12-21",
+              "seconds": 28.6,
+              "voiceover": "Learn spoken French with Podyglot. Don't make learning French your New Year's resolution. Make it a habit instead. A few minutes a day, about as long as your morning coffee. You won't be fluent by February. But fast French will start to sound like words, not noise. And the first ninety days are free, from the day you start. No code, no subscription. Tap to start.",
+              "tapUrl": "https://apps.apple.com/app/id6775258823?ct=podyglot-main-gift-b",
+              "storeUrl": "https://apps.apple.com/app/id6775258823?ct=podyglot-main-gift-b",
+              "sizes": [
+                "1080x2348",
+                "2348x1080",
+                "2048x1536",
+                "1536x2048"
+              ],
+              "videos": [
+                {
+                  "file": "podyglot-main-gift-b-1080x2348.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-b-1080x2348.mp4",
+                  "size": "1080x2348",
+                  "device": "iphone",
+                  "orientation": "portrait",
+                  "width": 1080,
+                  "height": 2348,
+                  "seconds": 28.6,
+                  "bytes": 7671389,
+                  "sha256": "30e7857db9abe30955b930f406d890bafe5af41497cf80f3f6b40365c046dbdc",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-resolution-dont"
+                },
+                {
+                  "file": "podyglot-main-gift-b-2348x1080.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-b-2348x1080.mp4",
+                  "size": "2348x1080",
+                  "device": "iphone",
+                  "orientation": "landscape",
+                  "width": 2348,
+                  "height": 1080,
+                  "seconds": 28.6,
+                  "bytes": 7164293,
+                  "sha256": "115da6068bd6e36a8146064f446d2b540049ecf6972547b2be4d4637e3cda6dc",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-resolution-dont"
+                },
+                {
+                  "file": "podyglot-main-gift-b-2048x1536.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-b-2048x1536.mp4",
+                  "size": "2048x1536",
+                  "device": "ipad",
+                  "orientation": "landscape",
+                  "width": 2048,
+                  "height": 1536,
+                  "seconds": 28.6,
+                  "bytes": 8461809,
+                  "sha256": "bafde67f9a1adac69ad206fb6636620658b5aa169abf7b9a27c3eeedb0b52e13",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-resolution-dont-ipad"
+                },
+                {
+                  "file": "podyglot-main-gift-b-1536x2048.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-gift-b-1536x2048.mp4",
+                  "size": "1536x2048",
+                  "device": "ipad",
+                  "orientation": "portrait",
+                  "width": 1536,
+                  "height": 2048,
+                  "seconds": 28.6,
+                  "bytes": 8224714,
+                  "sha256": "cb348c1d8178cf16e44ba8f5a29d328400b462420750c16e50cbf22c422b333b",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-resolution-dont-ipad"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "podyglot-main-hook",
+          "variant": "hook",
+          "versions": [
+            {
+              "id": "podyglot-main-hook-a",
+              "ab": "a",
+              "title": "New Year C: off to France in 2027 (31 s)",
+              "made": "2026-12-21",
+              "seconds": 30.6,
+              "voiceover": "Learn spoken French with Podyglot. Off to France in twenty twenty-seven? Picture it: you ask for directions, and you actually understand the answer. Podyglot won't make you fluent by the summer. But a few minutes a day, starting now, trains your ear to keep up. Start this January, and the first ninety days are free, from the day you start. No code, no subscription. Tap to start.",
+              "tapUrl": "https://apps.apple.com/app/id6775258823?ct=podyglot-main-hook-a",
+              "storeUrl": "https://apps.apple.com/app/id6775258823?ct=podyglot-main-hook-a",
+              "sizes": [
+                "1080x2348",
+                "2348x1080",
+                "2048x1536",
+                "1536x2048"
+              ],
+              "videos": [
+                {
+                  "file": "podyglot-main-hook-a-1080x2348.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-a-1080x2348.mp4",
+                  "size": "1080x2348",
+                  "device": "iphone",
+                  "orientation": "portrait",
+                  "width": 1080,
+                  "height": 2348,
+                  "seconds": 30.6,
+                  "bytes": 8188649,
+                  "sha256": "ba5af50ff619f0856cc71e9505478b3bcfb7af9bdfe971b7c08d205a307e58e4",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-trip"
+                },
+                {
+                  "file": "podyglot-main-hook-a-2348x1080.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-a-2348x1080.mp4",
+                  "size": "2348x1080",
+                  "device": "iphone",
+                  "orientation": "landscape",
+                  "width": 2348,
+                  "height": 1080,
+                  "seconds": 30.6,
+                  "bytes": 6981704,
+                  "sha256": "b400a99180231af195544b78ce9211d24fcfaf3c75a8898566c37ed447ac1d8e",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-trip"
+                },
+                {
+                  "file": "podyglot-main-hook-a-2048x1536.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-a-2048x1536.mp4",
+                  "size": "2048x1536",
+                  "device": "ipad",
+                  "orientation": "landscape",
+                  "width": 2048,
+                  "height": 1536,
+                  "seconds": 30.6,
+                  "bytes": 9090466,
+                  "sha256": "b701c7218add015dae113a7b0ec67da5e60789462f31c9bda3dcf416de3b7886",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-trip-ipad"
+                },
+                {
+                  "file": "podyglot-main-hook-a-1536x2048.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-a-1536x2048.mp4",
+                  "size": "1536x2048",
+                  "device": "ipad",
+                  "orientation": "portrait",
+                  "width": 1536,
+                  "height": 2048,
+                  "seconds": 30.6,
+                  "bytes": 9006188,
+                  "sha256": "dca2cfb0dc385c4874d0268632d08d60c18a3afec4f9f383b85fbb4b17167ef1",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-trip-ipad"
+                }
+              ]
+            },
+            {
+              "id": "podyglot-main-hook-b",
+              "ab": "b",
+              "title": "New Year D: GCSE French this summer (33 s)",
+              "made": "2026-12-21",
+              "seconds": 32.7,
+              "voiceover": "Learn spoken French with Podyglot. G C S E French this summer? The listening paper is where marks slip away. Not for want of words, but because the French come at full speed. Podyglot's mock exams are shaped like the real C C E A papers, and a few minutes of listening a day builds the ear behind every mark. Make it this year's resolution, and the first ninety days are free, from the day you start. No code, no subscription. Tap to start.",
+              "tapUrl": "https://apps.apple.com/app/id6775258823?ct=podyglot-main-hook-b",
+              "storeUrl": "https://apps.apple.com/app/id6775258823?ct=podyglot-main-hook-b",
+              "sizes": [
+                "1080x2348",
+                "2348x1080",
+                "2048x1536",
+                "1536x2048"
+              ],
+              "videos": [
+                {
+                  "file": "podyglot-main-hook-b-1080x2348.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-b-1080x2348.mp4",
+                  "size": "1080x2348",
+                  "device": "iphone",
+                  "orientation": "portrait",
+                  "width": 1080,
+                  "height": 2348,
+                  "seconds": 32.7,
+                  "bytes": 8800494,
+                  "sha256": "9dc6f05c668908410456311e6217614188c29fb767d481618d3ce5075a4c3fb0",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-gcse"
+                },
+                {
+                  "file": "podyglot-main-hook-b-2348x1080.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-b-2348x1080.mp4",
+                  "size": "2348x1080",
+                  "device": "iphone",
+                  "orientation": "landscape",
+                  "width": 2348,
+                  "height": 1080,
+                  "seconds": 32.7,
+                  "bytes": 8271666,
+                  "sha256": "e230ddc2eeb72df669cfb0b5deea891f557b870a70149b8d305109c74a8526e1",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-gcse"
+                },
+                {
+                  "file": "podyglot-main-hook-b-2048x1536.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-b-2048x1536.mp4",
+                  "size": "2048x1536",
+                  "device": "ipad",
+                  "orientation": "landscape",
+                  "width": 2048,
+                  "height": 1536,
+                  "seconds": 32.7,
+                  "bytes": 9531655,
+                  "sha256": "f656858592406fbe196d9a53fdf40a5530b2b97d8c28fcf230dcf5ac29e4779e",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-gcse-ipad"
+                },
+                {
+                  "file": "podyglot-main-hook-b-1536x2048.mp4",
+                  "url": "https://basecodex.com/ads/permalinks/podyglot-main-hook-b-1536x2048.mp4",
+                  "size": "1536x2048",
+                  "device": "ipad",
+                  "orientation": "portrait",
+                  "width": 1536,
+                  "height": 2048,
+                  "seconds": 32.7,
+                  "bytes": 9291545,
+                  "sha256": "fa61824ded92fda2f57937a516e156873129da4627771fa53006b7c1c7fea4bf",
+                  "codec": "HEVC (H.265)",
+                  "advert": "podyglot-newyear-gcse-ipad"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "podyglot-newyear",
       "product": "podyglot",

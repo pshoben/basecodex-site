@@ -200,8 +200,9 @@ Podyglot videos to replace the December offer and replace the permalinks and
 the manifests on the website. It is a new campaign using Sutherlands style
 and technique, with a new year resolution theme". Every December advert (the
 three above, the four Ogilvy and the four Sutherland, iPhone and iPad) left
-the library and the Advert Viewer, and their files were deleted (they stay
-in the git history). In their place, four New Year adverts, iPhone and iPad,
+the library and the Advert Viewer, and their library files were deleted (they stay
+in the git history); their permalinks were kept and now serve the New Year
+adverts (see Permalinks). In their place, four New Year adverts, iPhone and iPad,
 in the Advert Viewer under "New Year: 90 days free": the launch offer's 90
 days from the first day, no code and no subscription, so they carry no
 `tap` and a tap goes to the App Store page with the advert's campaign token.
@@ -270,8 +271,13 @@ version, in `permalinks/index.html`.
   is copied over its permalink; `permalinks.json` gives its new bytes and
   SHA-256. basecodex.com's host may serve the old video for up to 10
   minutes after a push, and a campaign that downloaded a copy keeps its copy.
-- A permalink no longer listed is kept, and reported; remove it by hand only
-  when no campaign uses it.
+- **A permalink is never deleted** (the owner, 21 Dec 2026: "The entire
+  point of the permalink is that it is permanent. We are going to swap out
+  the content of the permalinks while keeping the URLs pointing to
+  *something*"). A new campaign takes over the existing addresses: point
+  their `permalinks.links` at the new adverts, and add the new campaign's
+  own addresses beside them. `build.py` keeps one it no longer lists, and
+  reports it.
 - **Stored once** (the owner, 8 Dec 2026: "rename the adverts that are the
   Sutherland ones ... so we store the video only once"): an advert's
   catalogue `file` (and its `alternate`'s) may be a path under `ads/`, such
@@ -282,18 +288,19 @@ version, in `permalinks/index.html`.
   address, so the host's 10 minute cache cannot hand it the old one.
 - A permalink whose advert still names a library file is a second copy of its video, so it counts against GitHub Pages' 1 GB (1,000,000,000 bytes; `build.py` fails at it).
 
-The first permalinks (8 Dec 2026), campaign `main`, were the four December
-Sutherland adverts (gift-a, gift-b, hook-a, hook-b). They were replaced on
-21 Dec 2026 (the owner: "replace the permalinks") and their files deleted.
+Each version comes in four sizes: iPhone upright (1080x2348) and on its
+side (2348x1080), iPad on its side (2048x1536) and upright (1536x2048).
+Thirty-two permalinks since 21 Dec 2026, two addresses for each of the four
+New Year adverts' sixteen cuts:
 
-Campaign `newyear` (21 Dec 2026), the four New Year adverts paired by idea,
-each in four sizes: iPhone upright (1080x2348) and on its side (2348x1080),
-iPad on its side (2048x1536) and upright (1536x2048), sixteen in all, each
-stored once as its permalinks:
+| Permalink (campaign `main`, follows the current campaign) | Permalink (campaign `newyear`) | Advert |
+|---|---|---|
+| podyglot-main-gift-a | podyglot-newyear-resolution-a | New Year A: a resolution you'll keep |
+| podyglot-main-gift-b | podyglot-newyear-resolution-b | New Year B: don't make French your resolution |
+| podyglot-main-hook-a | podyglot-newyear-goal-a | New Year C: off to France in 2027 |
+| podyglot-main-hook-b | podyglot-newyear-goal-b | New Year D: GCSE French this summer |
 
-| Permalink | Advert |
-|---|---|
-| podyglot-newyear-resolution-a | New Year A: a resolution you'll keep |
-| podyglot-newyear-resolution-b | New Year B: don't make French your resolution |
-| podyglot-newyear-goal-a | New Year C: off to France in 2027 |
-| podyglot-newyear-goal-b | New Year D: GCSE French this summer |
+The `main` addresses date from 8 Dec 2026, when they served the four December
+Sutherland adverts (Sutherland A, D, B and C in that order). The New Year
+adverts are stored once as their `newyear` files, so each `main` file is a
+second copy (the site is 544 MB).
