@@ -544,6 +544,132 @@
       "regions": [
         "GB"
       ]
+    },
+    {
+      "id": "podyglot-lesson-alphabet",
+      "product": "podyglot",
+      "title": "Alphabet 1: A, B, C (2 min 8 s)",
+      "file": "podyglot-lesson-alphabet-iphone-f9ecbf2e.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 128.8,
+      "made": "2026-12-22",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "The Starter Course's alphabet and letter sections for A, B, C, in Supertonic 3's voice F5 (a computer-generated voice, OpenRAIL-M: licensed for commercial use), Fast at 5 steps, each word list read once, no exercises; closing: This lesson was brought to you by Podyglot. In the next video, the letters D, E and F."
+    },
+    {
+      "id": "podyglot-lesson-def",
+      "product": "podyglot",
+      "title": "Alphabet 2: D, E, F (1 min 40 s)",
+      "file": "podyglot-lesson-def-iphone-d527644f.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 100.4,
+      "made": "2026-12-22",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "The Starter Course's alphabet and letter sections for D, E, F, in Supertonic 3's voice F5 (a computer-generated voice, OpenRAIL-M: licensed for commercial use), Fast at 5 steps, each word list read once, no exercises; closing: This lesson was brought to you by Podyglot. In the next video, the letters G, H and I."
+    },
+    {
+      "id": "podyglot-lesson-ghi",
+      "product": "podyglot",
+      "title": "Alphabet 3: G, H, I (1 min 41 s)",
+      "file": "podyglot-lesson-ghi-iphone-f09fb66f.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 101.2,
+      "made": "2026-12-22",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "The Starter Course's alphabet and letter sections for G, H, I, in Supertonic 3's voice F5 (a computer-generated voice, OpenRAIL-M: licensed for commercial use), Fast at 5 steps, each word list read once, no exercises; closing: This lesson was brought to you by Podyglot. In the next video, the letters J, K and L."
+    },
+    {
+      "id": "podyglot-lesson-jkl",
+      "product": "podyglot",
+      "title": "Alphabet 4: J, K, L (1 min 39 s)",
+      "file": "podyglot-lesson-jkl-iphone-ea3be697.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 99.9,
+      "made": "2026-12-22",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "The Starter Course's alphabet and letter sections for J, K, L, in Supertonic 3's voice F5 (a computer-generated voice, OpenRAIL-M: licensed for commercial use), Fast at 5 steps, each word list read once, no exercises; closing: This lesson was brought to you by Podyglot. In the next video, the letters M, N and O."
+    },
+    {
+      "id": "podyglot-lesson-mno",
+      "product": "podyglot",
+      "title": "Alphabet 5: M, N, O (1 min 41 s)",
+      "file": "podyglot-lesson-mno-iphone-d354ced2.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 101.2,
+      "made": "2026-12-22",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "The Starter Course's alphabet and letter sections for M, N, O, in Supertonic 3's voice F5 (a computer-generated voice, OpenRAIL-M: licensed for commercial use), Fast at 5 steps, each word list read once, no exercises; closing: This lesson was brought to you by Podyglot. In the next video, the letters P, Q and R."
+    },
+    {
+      "id": "podyglot-lesson-pqr",
+      "product": "podyglot",
+      "title": "Alphabet 6: P, Q, R (1 min 48 s)",
+      "file": "podyglot-lesson-pqr-iphone-8335a7d5.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 108.6,
+      "made": "2026-12-22",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "The Starter Course's alphabet and letter sections for P, Q, R, in Supertonic 3's voice F5 (a computer-generated voice, OpenRAIL-M: licensed for commercial use), Fast at 5 steps, each word list read once, no exercises; closing: This lesson was brought to you by Podyglot. In the next video, the letters S, T and U."
+    },
+    {
+      "id": "podyglot-lesson-stu",
+      "product": "podyglot",
+      "title": "Alphabet 7: S, T, U (1 min 40 s)",
+      "file": "podyglot-lesson-stu-iphone-4ae27a02.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 100.1,
+      "made": "2026-12-22",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "The Starter Course's alphabet and letter sections for S, T, U, in Supertonic 3's voice F5 (a computer-generated voice, OpenRAIL-M: licensed for commercial use), Fast at 5 steps, each word list read once, no exercises; closing: This lesson was brought to you by Podyglot. In the next video, the letters V, W and X."
+    },
+    {
+      "id": "podyglot-lesson-vwx",
+      "product": "podyglot",
+      "title": "Alphabet 8: V, W, X (1 min 52 s)",
+      "file": "podyglot-lesson-vwx-iphone-d4b2d4de.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 112.1,
+      "made": "2026-12-22",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "The Starter Course's alphabet and letter sections for V, W, X, in Supertonic 3's voice F5 (a computer-generated voice, OpenRAIL-M: licensed for commercial use), Fast at 5 steps, each word list read once, no exercises; closing: This lesson was brought to you by Podyglot. In the next video, the last two letters, Y and Z."
+    },
+    {
+      "id": "podyglot-lesson-yz",
+      "product": "podyglot",
+      "title": "Alphabet 9: Y, Z (1 min 15 s)",
+      "file": "podyglot-lesson-yz-iphone-24e930b9.mp4",
+      "device": "iphone",
+      "width": 1080,
+      "height": 1920,
+      "seconds": 75.7,
+      "made": "2026-12-22",
+      "collection": "Lessons: The Alphabet",
+      "length": "long",
+      "voiceover": "The Starter Course's alphabet and letter sections for Y, Z, in Supertonic 3's voice F5 (a computer-generated voice, OpenRAIL-M: licensed for commercial use), Fast at 5 steps, each word list read once, no exercises; closing: This lesson was brought to you by Podyglot. That completes the French alphabet."
     }
   ],
   "targets": [
@@ -802,6 +928,42 @@
         },
         {
           "ad": "podyglot-newyear-gcse-ipad",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-alphabet",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-def",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-ghi",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-jkl",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-mno",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-pqr",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-stu",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-vwx",
+          "weight": 1
+        },
+        {
+          "ad": "podyglot-lesson-yz",
           "weight": 1
         }
       ],

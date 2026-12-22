@@ -469,7 +469,151 @@
       "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-newyear-gcse-ipad",
       "weight": 1,
       "collection": "New Year: 90 days free"
+    },
+    {
+      "id": "podyglot-lesson-alphabet",
+      "product": "Podyglot",
+      "title": "Alphabet 1: A, B, C (2 min 8 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-alphabet-iphone-f9ecbf2e.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 128.8,
+        "bytes": 27519568
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-alphabet",
+      "weight": 1,
+      "collection": "Lessons: The Alphabet"
+    },
+    {
+      "id": "podyglot-lesson-def",
+      "product": "Podyglot",
+      "title": "Alphabet 2: D, E, F (1 min 40 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-def-iphone-d527644f.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 100.4,
+        "bytes": 22669617
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-def",
+      "weight": 1,
+      "collection": "Lessons: The Alphabet"
+    },
+    {
+      "id": "podyglot-lesson-ghi",
+      "product": "Podyglot",
+      "title": "Alphabet 3: G, H, I (1 min 41 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-ghi-iphone-f09fb66f.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 101.2,
+        "bytes": 22502697
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-ghi",
+      "weight": 1,
+      "collection": "Lessons: The Alphabet"
+    },
+    {
+      "id": "podyglot-lesson-jkl",
+      "product": "Podyglot",
+      "title": "Alphabet 4: J, K, L (1 min 39 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-jkl-iphone-ea3be697.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 99.9,
+        "bytes": 21987588
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-jkl",
+      "weight": 1,
+      "collection": "Lessons: The Alphabet"
+    },
+    {
+      "id": "podyglot-lesson-mno",
+      "product": "Podyglot",
+      "title": "Alphabet 5: M, N, O (1 min 41 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-mno-iphone-d354ced2.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 101.2,
+        "bytes": 23225028
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-mno",
+      "weight": 1,
+      "collection": "Lessons: The Alphabet"
+    },
+    {
+      "id": "podyglot-lesson-pqr",
+      "product": "Podyglot",
+      "title": "Alphabet 6: P, Q, R (1 min 48 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-pqr-iphone-8335a7d5.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 108.6,
+        "bytes": 22894227
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-pqr",
+      "weight": 1,
+      "collection": "Lessons: The Alphabet"
+    },
+    {
+      "id": "podyglot-lesson-stu",
+      "product": "Podyglot",
+      "title": "Alphabet 7: S, T, U (1 min 40 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-stu-iphone-4ae27a02.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 100.1,
+        "bytes": 22506926
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-stu",
+      "weight": 1,
+      "collection": "Lessons: The Alphabet"
+    },
+    {
+      "id": "podyglot-lesson-vwx",
+      "product": "Podyglot",
+      "title": "Alphabet 8: V, W, X (1 min 52 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-vwx-iphone-d4b2d4de.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 112.1,
+        "bytes": 24245267
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-vwx",
+      "weight": 1,
+      "collection": "Lessons: The Alphabet"
+    },
+    {
+      "id": "podyglot-lesson-yz",
+      "product": "Podyglot",
+      "title": "Alphabet 9: Y, Z (1 min 15 s)",
+      "video": {
+        "url": "https://basecodex.com/ads/library/podyglot-lesson-yz-iphone-24e930b9.mp4",
+        "device": "iphone",
+        "width": 1080,
+        "height": 1920,
+        "seconds": 75.7,
+        "bytes": 17278817
+      },
+      "tapUrl": "https://apps.apple.com/app/id6775258823?ct=advert-viewer-podyglot-lesson-yz",
+      "weight": 1,
+      "collection": "Lessons: The Alphabet"
     }
   ],
-  "version": "8fdeaee8fc3f"
+  "version": "7f49fba287d7"
 }
