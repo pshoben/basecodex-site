@@ -15,8 +15,9 @@ served from this repository.
   sound), and loops back to the top for ever.
 - `metalvsdust/index.html`: the page for Metal vs Dust (the iPhone game, in
   the retroarcade repository, apps/terrain3), `metalvsdust/support/` its
-  support page and `metalvsdust/privacy/` its privacy policy; the App Store listing's marketing and support links. One
-  `style.css` for both. The pictures are the game's own.
+  support page and `metalvsdust/privacy/` its privacy policy; the App Store listing's marketing and support links. Its
+  page is its two trailers alone (`media/teaser.mp4`, `gameplay.mp4`: the owner,
+  23 Dec 2026); `style.css` is the support and privacy pages'.
 - The recordings come from the app repository's
   `PodyglotUITests/WebsiteShotTests.swift` (`test_3_stepAndRecord`,
   `test_5_recordEarTraining`), recorded with `xcrun simctl io recordVideo`.
