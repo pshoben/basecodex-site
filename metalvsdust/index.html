@@ -23,9 +23,11 @@
   main { flex: 1; width: min(1080px, 100% - 32px); margin-inline: auto; padding: 28px 0 44px; }
   h1 { margin: 0 0 24px; text-align: center; font: 800 clamp(40px, 9vw, 68px)/.95 "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", sans-serif; letter-spacing: -.015em; }
   h1 small { font-size: .5em; font-weight: 600; }
-  .films { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 40px; }
+  .films { display: flex; flex-wrap: wrap; justify-content: center; gap: 44px 64px; }
+  .films section { width: min(100%, 400px, calc((100svh - 250px) * 886 / 1920)); min-width: min(100%, 270px); }
+  h2 { margin: 0 0 14px; text-align: center; font: 700 27px/1.1 "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", sans-serif; }
   /* each film whole on the screen: as tall as the window leaves, never wider than its column */
-  video { display: block; width: min(100%, 400px, calc((100svh - 190px) * 886 / 1920)); min-width: min(100%, 270px); aspect-ratio: 886 / 1920; background: #000; }
+  video { display: block; width: 100%; aspect-ratio: 886 / 1920; background: #000; }
   video:focus-visible, a:focus-visible { outline: 3px solid var(--hud); outline-offset: 4px; }
   footer { padding: 20px 16px calc(24px + env(safe-area-inset-bottom)); text-align: center; font-size: 13px; color: var(--soft); }
   footer p { margin: 0 0 6px; }
@@ -37,8 +39,14 @@
 <main>
   <h1>Metal <small>vs</small> Dust</h1>
   <div class="films">
-    <video src="/metalvsdust/media/teaser.mp4?v=2" poster="/metalvsdust/media/teaser.jpg?v=3" controls playsinline preload="metadata" aria-label="Teaser trailer, 15 seconds"></video>
-    <video src="/metalvsdust/media/gameplay.mp4?v=2" poster="/metalvsdust/media/gameplay.jpg?v=3" controls playsinline preload="metadata" aria-label="Gameplay trailer, 25 seconds"></video>
+    <section aria-labelledby="teaser">
+      <h2 id="teaser">Teaser Trailer</h2>
+      <video src="/metalvsdust/media/teaser.mp4?v=2" poster="/metalvsdust/media/teaser.jpg?v=3" controls playsinline preload="metadata" aria-label="Teaser trailer, 15 seconds"></video>
+    </section>
+    <section aria-labelledby="gameplay">
+      <h2 id="gameplay">Gameplay Trailer</h2>
+      <video src="/metalvsdust/media/gameplay.mp4?v=2" poster="/metalvsdust/media/gameplay.jpg?v=3" controls playsinline preload="metadata" aria-label="Gameplay trailer, 25 seconds"></video>
+    </section>
   </div>
 </main>
 <footer>
