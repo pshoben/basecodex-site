@@ -13,6 +13,10 @@ served from this repository.
   saying each one's spiel (Serena Premium, rendered on an iPhone:
   `podyglot/voice/*.m4a`, shown as a caption until the visitor taps for
   sound), and loops back to the top for ever.
+- `metalvsdust/index.html`: the page for Metal vs Dust (the iPhone game, in
+  the retroarcade repository, apps/terrain3), and `metalvsdust/support/` its
+  support page; the App Store listing's marketing and support links. One
+  `style.css` for both. The pictures are the game's own.
 - The recordings come from the app repository's
   `PodyglotUITests/WebsiteShotTests.swift` (`test_3_stepAndRecord`,
   `test_5_recordEarTraining`), recorded with `xcrun simctl io recordVideo`.
